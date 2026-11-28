@@ -1,0 +1,45 @@
+{
+  "version": "6bf1838",
+  "version_date": "2026-11-28",
+  "previous_version": "8181c69",
+  "summary": {
+    "new_cards": 0,
+    "modified_cards": 1
+  },
+  "new_cards": [],
+  "modified_cards": [
+    {
+      "id": "1916",
+      "name": "Dragon Princess [Halloween]",
+      "rarity": 5,
+      "image_url": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1791990949/otogi/cards_hd/101916_hd_397de4ba262fbf67684ae4be66815798.png",
+      "changes": [
+        {
+          "category": "ability",
+          "category_label": "Ability",
+          "field": "abilities.1.parsed.target.filter",
+          "field_label": "Filter",
+          "old": "type<3>",
+          "new": "type<2>",
+          "display": "Filter: type<3> → type<2>"
+        },
+        {
+          "category": "ability",
+          "category_label": "Ability",
+          "field": "abilities.1.tags.1",
+          "field_label": "Tag #2",
+          "old": "Anima",
+          "new": "Phantasma",
+          "display": "Tag #2: Anima → Phantasma"
+        }
+      ]
+    }
+  ],
+  "section_changes": {
+    "monsterAbility": {
+      "old_count": 1201,
+      "new_count": 1201,
+      "diff": 0
+    }
+  }
+}

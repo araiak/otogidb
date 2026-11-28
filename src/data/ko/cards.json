@@ -71810,7 +71810,7 @@
             ],
             "target": {
               "count": 5,
-              "filter": "type<3>",
+              "filter": "type<2>",
               "side": "ally",
               "type": "attribute"
             },
@@ -71820,7 +71820,7 @@
           "synergy_partners": [],
           "tags": [
             "Team",
-            "Anima",
+            "Phantasma",
             "AoE",
             "Crit Rate"
           ],
@@ -71976,12 +71976,28 @@
             ],
             "date": "2026-10-18",
             "version": "6117a12"
+          },
+          {
+            "changes": [
+              {
+                "field": "abilities.1.parsed.target.filter",
+                "new": "type<2>",
+                "old": "type<3>"
+              },
+              {
+                "field": "abilities.1.tags.1",
+                "new": "Phantasma",
+                "old": "Anima"
+              }
+            ],
+            "date": "2026-11-28",
+            "version": "6bf1838"
           }
         ],
         "first_seen": "2026-10-14T15:15:57.954172+00:00",
         "first_seen_version": "8194262",
-        "last_modified": "2026-10-18T04:18:40.897919+00:00",
-        "last_modified_version": "6117a12"
+        "last_modified": "2026-11-28T18:25:10.924383+00:00",
+        "last_modified_version": "6bf1838"
       },
       "id": "1916",
       "image_urls": {
@@ -207017,5 +207033,5 @@
   },
   "locale": "ko_KR",
   "total_cards": 1049,
-  "version": "8181c69"
+  "version": "6bf1838"
 }
