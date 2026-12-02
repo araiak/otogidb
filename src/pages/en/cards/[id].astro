@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { formatDescription, formatNumber, formatDate, formatSkillDescription, getSkillPlaceholderValues, parseValue, parseDelay } from '../../../lib/formatters';
-import { MLB_MAX_LEVELS, computeMlbStats } from '../../../lib/lb';
+import { MLB_MAX_LEVELS, computeMlbStats, levelStatOptions } from '../../../lib/lb';
 import { getAttributeIconUrl, getTypeIconUrl, getStarIconUrl } from '../../../lib/icons';
 import { getImageUrl, getAndroidImageWithFallback, getPlaceholderHD, getPlaceholderCircle } from '../../../lib/images';
 import { getSimilarityReason } from '../../../lib/similarity';
@@ -168,6 +168,8 @@ const skillPlaceholders = getSkillPlaceholderValues(skillData, card.stats.rarity
 const mlbStatsResult = computeMlbStats(card.stats);
 const mlbAtk = mlbStatsResult?.mlb_atk ?? card.stats.max_atk;
 const mlbHp = mlbStatsResult?.mlb_hp ?? card.stats.max_hp;
+// Level picker: LB0 / MLB / MLB + level boosts (Mira, Sola, bonds...). Formatted at build time.
+const levelOptions = levelStatOptions(card.stats).map(o => ({ label: o.label, atk: formatNumber(o.atk), hp: formatNumber(o.hp) }));
 
 // Compute skill value range (LB0 → MLB)
 const lb0Level = card.stats.max_level;
@@ -393,16 +395,23 @@ const jsonLd = {
           </div>
 
           <!-- Quick Stats (Mobile/Tablet only) -->
-          <div class="lg:hidden mt-3 sm:mt-4 grid grid-cols-4 gap-1.5 sm:gap-2 text-xs sm:text-sm">
+          <div class="lg:hidden mt-3 flex justify-end">
+            {levelOptions.length > 0 && (
+            <select data-stat-level aria-label="Card level" class="text-xs rounded px-1.5 py-0.5 border">
+              {levelOptions.map((o, i) => <option value={i} selected={i === 1}>{o.label}</option>)}
+            </select>
+          )}
+          </div>
+          <div class="lg:hidden mt-1.5 sm:mt-4 grid grid-cols-4 gap-1.5 sm:gap-2 text-xs sm:text-sm">
             <div class="text-center p-1.5 sm:p-2 rounded" style="background-color: var(--color-surface);">
-              <div class="text-secondary text-[10px] sm:text-xs">ATK (MLB)</div>
-              <div class="font-bold font-mono text-sm sm:text-base">{formatNumber(mlbAtk)}</div>
+              <div class="text-secondary text-[10px] sm:text-xs">ATK (<span data-stat-label>MLB</span>)</div>
+              <div class="font-bold font-mono text-sm sm:text-base" data-stat-atk>{formatNumber(mlbAtk)}</div>
               <div class="text-[10px] text-secondary">LB0: {formatNumber(card.stats.max_atk)}</div>
               <div class="text-[10px] text-secondary">Base: {formatNumber(card.stats.base_atk)}</div>
             </div>
             <div class="text-center p-1.5 sm:p-2 rounded" style="background-color: var(--color-surface);">
-              <div class="text-secondary text-[10px] sm:text-xs">HP (MLB)</div>
-              <div class="font-bold font-mono text-sm sm:text-base">{formatNumber(mlbHp)}</div>
+              <div class="text-secondary text-[10px] sm:text-xs">HP (<span data-stat-label>MLB</span>)</div>
+              <div class="font-bold font-mono text-sm sm:text-base" data-stat-hp>{formatNumber(mlbHp)}</div>
               <div class="text-[10px] text-secondary">LB0: {formatNumber(card.stats.max_hp)}</div>
               <div class="text-[10px] text-secondary">Base: {formatNumber(card.stats.base_hp)}</div>
             </div>
@@ -519,17 +528,24 @@ const jsonLd = {
 
         <!-- Stats (Desktop only - mobile shows quick stats under image) -->
         <div class="hidden lg:block card p-4">
-          <h2 class="font-semibold mb-4">Stats</h2>
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-semibold">Stats</h2>
+            {levelOptions.length > 0 && (
+            <select data-stat-level aria-label="Card level" class="text-sm rounded px-2 py-1 border">
+              {levelOptions.map((o, i) => <option value={i} selected={i === 1}>{o.label}</option>)}
+            </select>
+          )}
+          </div>
           <div class="grid grid-cols-4 gap-4">
             <div>
-              <div class="text-secondary text-sm">ATK (MLB)</div>
-              <div class="text-xl font-bold font-mono">{formatNumber(mlbAtk)}</div>
+              <div class="text-secondary text-sm">ATK (<span data-stat-label>MLB</span>)</div>
+              <div class="text-xl font-bold font-mono" data-stat-atk>{formatNumber(mlbAtk)}</div>
               <div class="text-xs text-secondary">LB0: {formatNumber(card.stats.max_atk)}</div>
               <div class="text-xs text-secondary">Base: {formatNumber(card.stats.base_atk)}</div>
             </div>
             <div>
-              <div class="text-secondary text-sm">HP (MLB)</div>
-              <div class="text-xl font-bold font-mono">{formatNumber(mlbHp)}</div>
+              <div class="text-secondary text-sm">HP (<span data-stat-label>MLB</span>)</div>
+              <div class="text-xl font-bold font-mono" data-stat-hp>{formatNumber(mlbHp)}</div>
               <div class="text-xs text-secondary">LB0: {formatNumber(card.stats.max_hp)}</div>
               <div class="text-xs text-secondary">Base: {formatNumber(card.stats.base_hp)}</div>
             </div>
@@ -1233,6 +1249,19 @@ const jsonLd = {
       selector=".synergy-card"
     />
   )}
+
+  <!-- Level picker: swap the ATK/HP numbers, keep both selects in sync -->
+  <script is:inline define:vars={{ levelOptions }}>
+  document.querySelectorAll('[data-stat-level]').forEach(function(sel) {
+    sel.addEventListener('change', function() {
+      var o = levelOptions[sel.value];
+      document.querySelectorAll('[data-stat-level]').forEach(function(s) { s.value = sel.value; });
+      document.querySelectorAll('[data-stat-atk]').forEach(function(el) { el.textContent = o.atk; });
+      document.querySelectorAll('[data-stat-hp]').forEach(function(el) { el.textContent = o.hp; });
+      document.querySelectorAll('[data-stat-label]').forEach(function(el) { el.textContent = o.label.replace(/^Lv \d+ \((.*)\)$/, '$1'); });
+    });
+  });
+  </script>
 
   <!-- Client-side i18n: patch translatable fields without rebuilding pages -->
   <script is:inline define:vars={{ cardId: card.id, localeIndexPaths, skillPlaceholders }}>

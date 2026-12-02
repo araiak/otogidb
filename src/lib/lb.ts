@@ -67,6 +67,40 @@ export function computeMlbStats(stats: MlbComputeInput): { mlb_atk: number; mlb_
   };
 }
 
+export interface LevelStatOption {
+  label: string;
+  atk: number;
+  hp: number;
+}
+
+/**
+ * ATK/HP at LB0 max, MLB max, and MLB + level boosts (+5..+30).
+ *
+ * Boosts follow the game's LEVEL ability (mirrors otogi_sim/abilities.py
+ * _apply_level_bonus): bonus = round(per-level slope x levels), uncapped, added
+ * to the MLB value. ATK is boosted on the internal scale (display / 10).
+ */
+export function levelStatOptions(stats: MlbComputeInput): LevelStatOption[] {
+  const mlb = computeMlbStats(stats);
+  if (!mlb || !isExtendedCardStats(stats)) return [];
+  const lb0Max = stats.max_level;
+  const mlbMax = MLB_MAX_LEVELS[stats.rarity] ?? lb0Max;
+  const atkSlope = (Math.floor(stats.max_atk / 10) - Math.floor(stats.base_atk / 10)) / (lb0Max - 1);
+  const hpSlope = (stats.max_hp - stats.base_hp) / (lb0Max - 1);
+  const opts: LevelStatOption[] = [
+    { label: `Lv ${lb0Max} (LB0)`, atk: stats.max_atk, hp: stats.max_hp },
+    { label: `Lv ${mlbMax} (MLB)`, atk: mlb.mlb_atk, hp: mlb.mlb_hp },
+  ];
+  for (let b = 5; b <= 30; b += 5) {
+    opts.push({
+      label: `Lv ${mlbMax + b} (MLB +${b})`,
+      atk: (Math.floor(mlb.mlb_atk / 10) + Math.round(atkSlope * b)) * 10,
+      hp: mlb.mlb_hp + Math.round(hpSlope * b),
+    });
+  }
+  return opts;
+}
+
 /**
  * Substitute {value}, {probability}, {delay1} placeholders in a skill description template.
  *
