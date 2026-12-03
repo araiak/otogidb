@@ -395,12 +395,13 @@ const jsonLd = {
           </div>
 
           <!-- Quick Stats (Mobile/Tablet only) -->
-          <div class="lg:hidden mt-3 flex justify-end">
-            {levelOptions.length > 0 && (
-            <select data-stat-level aria-label="Card level" class="text-xs rounded px-1.5 py-0.5 border">
+          <div class="lg:hidden mt-3 flex items-center justify-end gap-2">
+            {levelOptions.length > 0 && (<>
+            <span class="text-[10px] sm:text-xs text-secondary">Ability/bond level boosts not included</span>
+            <select data-stat-level aria-label="Card level" title="Level boosts from abilities and bonds are not included: pick the total yourself." class="text-xs rounded px-1.5 py-0.5 border">
               {levelOptions.map((o, i) => <option value={i} selected={i === 1}>{o.label}</option>)}
             </select>
-          )}
+          </>)}
           </div>
           <div class="lg:hidden mt-1.5 sm:mt-4 grid grid-cols-4 gap-1.5 sm:gap-2 text-xs sm:text-sm">
             <div class="text-center p-1.5 sm:p-2 rounded" style="background-color: var(--color-surface);">
@@ -528,13 +529,14 @@ const jsonLd = {
 
         <!-- Stats (Desktop only - mobile shows quick stats under image) -->
         <div class="hidden lg:block card p-4">
-          <div class="flex items-center justify-between mb-4">
-            <h2 class="font-semibold">Stats</h2>
-            {levelOptions.length > 0 && (
-            <select data-stat-level aria-label="Card level" class="text-sm rounded px-2 py-1 border">
+          <div class="flex items-center gap-3 mb-4">
+            <h2 class="font-semibold mr-auto">Stats</h2>
+            {levelOptions.length > 0 && (<>
+            <span class="text-[10px] sm:text-xs text-secondary">Ability/bond level boosts not included</span>
+            <select data-stat-level aria-label="Card level" title="Level boosts from abilities and bonds are not included: pick the total yourself." class="text-sm rounded px-2 py-1 border">
               {levelOptions.map((o, i) => <option value={i} selected={i === 1}>{o.label}</option>)}
             </select>
-          )}
+          </>)}
           </div>
           <div class="grid grid-cols-4 gap-4">
             <div>
