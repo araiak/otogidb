@@ -20258,5 +20258,396 @@
       "ATK Speed"
     ],
     "synergy_partners": []
+  },
+  "200901": {
+    "id": "200901",
+    "name": "Fortune Bringer",
+    "description": "Increases 38% Crit DMG to skill targets.(only take effect once to the team)",
+    "card_id": "2009",
+    "card_name": "Bamboo Decoration",
+    "er": "attack_skill",
+    "ts": "none",
+    "de": "CHIT_ATK<38.00%,0%,8>",
+    "o": false,
+    "tags": [
+      "On Skill",
+      "Crit DMG"
+    ],
+    "synergy_partners": []
+  },
+  "201201": {
+    "id": "201201",
+    "name": "Christmas Blessing",
+    "description": "Increases 8% of DMG dealt at the start of each wave.(only take effect once to the team)",
+    "card_id": "2012",
+    "card_name": "Miss Santa",
+    "er": "entry_wave",
+    "ts": "self_ime",
+    "de": "ATK<8.00%,0%>",
+    "o": false,
+    "tags": [
+      "Wave Start",
+      "Self",
+      "DMG Boost"
+    ],
+    "synergy_partners": []
+  },
+  "202401": {
+    "id": "202401",
+    "name": "Gilded Splendor",
+    "description": "Increases the number of soulstones received from battle by 23%.(only take effect once to the team)",
+    "card_id": "2024",
+    "card_name": "Kin Byobu [New Year]",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "COIN<23.00%,0%>",
+    "o": false,
+    "tags": [
+      "Self",
+      "Soulstone Boost"
+    ],
+    "synergy_partners": []
+  },
+  "202001": {
+    "id": "202001",
+    "name": "Every Second Counts",
+    "description": "All allies take 5% less DMG.(only take effect once to the team)",
+    "card_id": "2020",
+    "card_name": "Mechanical Orange",
+    "er": "entry",
+    "ts": "self;count<5>",
+    "de": "SHIELD<5.00%,0%>",
+    "o": false,
+    "tags": [
+      "Team",
+      "AoE",
+      "DMG Reduction"
+    ],
+    "synergy_partners": []
+  },
+  "201801": {
+    "id": "201801",
+    "name": "Minor Heal",
+    "description": "Increases 14% of DMG dealt and 7% of max HP.(only take effect once to the team)",
+    "card_id": "2018",
+    "card_name": "Little Witch [Xmas]",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "ATK<14.00%,0%>;HP<7.00%,0%>",
+    "o": false,
+    "tags": [
+      "Self",
+      "DMG Boost",
+      "Max HP"
+    ],
+    "synergy_partners": []
+  },
+  "201301": {
+    "id": "201301",
+    "name": "Pure Heart",
+    "description": "Restores 14% HP to Phantasma team members at the start of each wave.",
+    "card_id": "2013",
+    "card_name": "Unicorn [Xmas]",
+    "er": "entry_wave",
+    "ts": "self;type<2>;count<5>",
+    "de": "HEAL<14.00%,0%,1>",
+    "o": true,
+    "tags": [
+      "Wave Start",
+      "Team",
+      "Phantasma",
+      "AoE",
+      "Heal"
+    ],
+    "synergy_partners": []
+  },
+  "201501": {
+    "id": "201501",
+    "name": "Myth Made Real",
+    "description": "Skill attacks have 50% chances of inflicting Burn.",
+    "card_id": "2015",
+    "card_name": "Mizunotomi",
+    "er": "attack_skill",
+    "ts": "none",
+    "de": "HIT<50.00%,0%>;BURN<5.00%,0%,5>",
+    "o": true,
+    "tags": [
+      "On Skill",
+      "Burn"
+    ],
+    "synergy_partners": []
+  },
+  "201502": {
+    "id": "201502",
+    "name": "Twelve Zodiac",
+    "description": "Reduces 40% of DMG taken, increases 60% of Crit DMG and slowly restores HP over time when HP is 1/2 or below.",
+    "card_id": "2015",
+    "card_name": "Mizunotomi",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "HPP_IN<0.00%,50.00%>;HEAL_DOT<10.00%,0%,5>;SHIELD<40.00%,0%>;CHIT_ATK<60.00%,0%>",
+    "o": true,
+    "tags": [
+      "Self",
+      "Conditional",
+      "Heal",
+      "DMG Reduction",
+      "Crit DMG"
+    ],
+    "synergy_partners": []
+  },
+  "201401": {
+    "id": "201401",
+    "name": "Through Wind and Snow",
+    "description": "Increases 35% of skill DMG of Phantasma team members.",
+    "card_id": "2014",
+    "card_name": "Holly the Reindeer",
+    "er": "entry",
+    "ts": "self;type<2>;count<5>",
+    "de": "SKILL_ATK<35.00%,0%>",
+    "o": true,
+    "tags": [
+      "Team",
+      "Phantasma",
+      "AoE",
+      "Skill DMG"
+    ],
+    "synergy_partners": []
+  },
+  "201402": {
+    "id": "201402",
+    "name": "Best Partner",
+    "description": "Increases 40% of Crit Rate and increases 20% of battle reward drop rate.",
+    "card_id": "2014",
+    "card_name": "Holly the Reindeer",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "CHIT<40.00%,0%>;ITEM<20.00%,0%>",
+    "o": true,
+    "tags": [
+      "Self",
+      "Crit Rate",
+      "Drop Rate"
+    ],
+    "synergy_partners": []
+  },
+  "201001": {
+    "id": "201001",
+    "name": "Special Bodyguard",
+    "description": "Increases 20% of Crit Rate of Phantasma allies.",
+    "card_id": "2010",
+    "card_name": "Pipe Fox [Focused]",
+    "er": "entry",
+    "ts": "self;type<2>;count<5>",
+    "de": "CHIT<20.00%,0%>",
+    "o": true,
+    "tags": [
+      "Team",
+      "Phantasma",
+      "AoE",
+      "Crit Rate"
+    ],
+    "synergy_partners": []
+  },
+  "201002": {
+    "id": "201002",
+    "name": "Number One Fan",
+    "description": "Increases 10% of DMG of Phantasma team members at the start of each wave.",
+    "card_id": "2010",
+    "card_name": "Pipe Fox [Focused]",
+    "er": "entry_wave",
+    "ts": "self;type<2>;count<5>",
+    "de": "ATK<10.00%,0%>",
+    "o": true,
+    "tags": [
+      "Wave Start",
+      "Team",
+      "Phantasma",
+      "AoE",
+      "DMG Boost"
+    ],
+    "synergy_partners": []
+  },
+  "202201": {
+    "id": "202201",
+    "name": "First Mt. Fuji",
+    "description": "Increases own level by 20 when one of the Five Swords under Heaven is on the team.",
+    "card_id": "2022",
+    "card_name": "Dojigiri [Mt. Fuji]",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "LEVEL<20,0>",
+    "o": true,
+    "tags": [
+      "Self",
+      "Level Boost"
+    ],
+    "synergy_partners": [
+      "73",
+      "114",
+      "172",
+      "193",
+      "281",
+      "301",
+      "341",
+      "476",
+      "1498"
+    ]
+  },
+  "202202": {
+    "id": "202202",
+    "name": "Five Swords Under Heaven",
+    "description": "Increases 60% of Crit Rate and 60% Crit DMG at the start of the final wave.",
+    "card_id": "2022",
+    "card_name": "Dojigiri [Mt. Fuji]",
+    "er": "last_wave",
+    "ts": "self_ime",
+    "de": "CHIT<60.00%,0%>;CHIT_ATK<60.00%,0%>",
+    "o": true,
+    "tags": [
+      "Final Wave",
+      "Self",
+      "Crit Rate",
+      "Crit DMG"
+    ],
+    "synergy_partners": []
+  },
+  "202301": {
+    "id": "202301",
+    "name": "Second Hawk",
+    "description": "Increases 50% of DMG dealt.(only take effect once to the team)",
+    "card_id": "2023",
+    "card_name": "Alice [Hawk]",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "ATK<50.00%,0%>",
+    "o": false,
+    "tags": [
+      "Self",
+      "DMG Boost"
+    ],
+    "synergy_partners": []
+  },
+  "202302": {
+    "id": "202302",
+    "name": "Soaring Hawk Wings",
+    "description": "Increases 15% of battle time limit. (only take effect once to the team)",
+    "card_id": "2023",
+    "card_name": "Alice [Hawk]",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "TIME<15.00%,0%>",
+    "o": false,
+    "tags": [
+      "Self",
+      "Time Limit"
+    ],
+    "synergy_partners": []
+  },
+  "201101": {
+    "id": "201101",
+    "name": "Prosperous Trade",
+    "description": "Increases 45% of DMG dealt by the 2 Anima allies with the highest ATK.",
+    "card_id": "2011",
+    "card_name": "Tendo Hidari-uma",
+    "er": "entry",
+    "ts": "self;type<3>;count<2>;max_atk",
+    "de": "ATK<45.00%,0%>",
+    "o": true,
+    "tags": [
+      "Team",
+      "Anima",
+      "Multi",
+      "DMG Boost"
+    ],
+    "synergy_partners": []
+  },
+  "201102": {
+    "id": "201102",
+    "name": "Impartial Resolve",
+    "description": "Increases 10% of Crit Rate of Anima allies at the start of each wave.",
+    "card_id": "2011",
+    "card_name": "Tendo Hidari-uma",
+    "er": "entry_wave",
+    "ts": "self;type<3>;count<5>",
+    "de": "CHIT<10.00%,0%>",
+    "o": true,
+    "tags": [
+      "Wave Start",
+      "Team",
+      "Anima",
+      "AoE",
+      "Crit Rate"
+    ],
+    "synergy_partners": []
+  },
+  "202101": {
+    "id": "202101",
+    "name": "Third Eggplant",
+    "description": "Increases 25% of Crit DMG by the 2 allies with the highest ATK at the start of every wave.",
+    "card_id": "2021",
+    "card_name": "Lunar Hare [Eggplant]",
+    "er": "entry_wave",
+    "ts": "self;count<2>;max_atk",
+    "de": "CHIT_ATK<25.00%,0%>",
+    "o": true,
+    "tags": [
+      "Wave Start",
+      "Team",
+      "Multi",
+      "Crit DMG"
+    ],
+    "synergy_partners": []
+  },
+  "202102": {
+    "id": "202102",
+    "name": "New Year's Good Omen",
+    "description": "Increases 40% of DMG of all allies at the start of final wave.",
+    "card_id": "2021",
+    "card_name": "Lunar Hare [Eggplant]",
+    "er": "last_wave",
+    "ts": "self;count<5>",
+    "de": "ATK<40.00%,0%>",
+    "o": true,
+    "tags": [
+      "Final Wave",
+      "Team",
+      "AoE",
+      "DMG Boost"
+    ],
+    "synergy_partners": []
+  },
+  "201701": {
+    "id": "201701",
+    "name": "Mature Daemon",
+    "description": "Increases 30% of Skill DMG.",
+    "card_id": "2017",
+    "card_name": "Befana",
+    "er": "entry",
+    "ts": "self_ime",
+    "de": "SKILL_ATK<30.00%,0%>",
+    "o": true,
+    "tags": [
+      "Self",
+      "Skill DMG"
+    ],
+    "synergy_partners": []
+  },
+  "201702": {
+    "id": "201702",
+    "name": "Hearth Embers",
+    "description": "25% chances of inflicting Freeze on all foes at the start of each wave.",
+    "card_id": "2017",
+    "card_name": "Befana",
+    "er": "entry_wave",
+    "ts": "enemy;count<5>",
+    "de": "HIT<25.00%,0%>;FROZEN<5>",
+    "o": true,
+    "tags": [
+      "Wave Start",
+      "AoE",
+      "Freeze"
+    ],
+    "synergy_partners": []
   }
 }

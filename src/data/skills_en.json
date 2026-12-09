@@ -15690,6 +15690,231 @@
       "Debuff"
     ]
   },
+  "2009": {
+    "id": "2009",
+    "name": "Scrape Attack",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2009",
+    "card_name": "Bamboo Decoration",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-135,-5,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2012": {
+    "id": "2012",
+    "name": "Noel Heart",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2012",
+    "card_name": "Miss Santa",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-135,-5,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2024": {
+    "id": "2024",
+    "name": "New Year's Hues",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2024",
+    "card_name": "Kin Byobu [New Year]",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-135,-5,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2020": {
+    "id": "2020",
+    "name": "Clockwork",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2020",
+    "card_name": "Mechanical Orange",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-100,-4,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2018": {
+    "id": "2018",
+    "name": "Witch's Broom",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2018",
+    "card_name": "Little Witch [Xmas]",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-135,-5,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2013": {
+    "id": "2013",
+    "name": "Radiant Spirit",
+    "description": "Restores {value} HP to all allies.",
+    "card_id": "2013",
+    "card_name": "Unicorn [Xmas]",
+    "ie": "HEAL<650,22>",
+    "ts": "self;count<5>",
+    "de": "none",
+    "tn": 5,
+    "tags": [
+      "Heal",
+      "AoE"
+    ]
+  },
+  "2015": {
+    "id": "2015",
+    "name": "Serpent Interference",
+    "description": "Deals {value} DMG to 3 enemy (melee priority). Target take {delay1} more DMG for a limited time.",
+    "card_id": "2015",
+    "card_name": "Mizunotomi",
+    "ie": "ATK<630,18>",
+    "ts": "enemy;count<3>;prof<1,2,3>",
+    "de": "SHIELD<-10.00%,-0.29%,8>",
+    "tn": 3,
+    "tags": [
+      "DMG",
+      "Multi",
+      "DMG Up"
+    ]
+  },
+  "2014": {
+    "id": "2014",
+    "name": "Dynamic Delivery",
+    "description": "Deals {value} DMG to the 3 enemies with the highest ATK, with a {probability} of inflicting Freeze.",
+    "card_id": "2014",
+    "card_name": "Holly the Reindeer",
+    "ie": "ATK<800,23>",
+    "ts": "enemy;count<3>;max_atk",
+    "de": "FROZEN<5>;HIT<22.00%,0.64%>",
+    "tn": 3,
+    "tags": [
+      "DMG",
+      "Multi",
+      "Freeze",
+      "Debuff"
+    ]
+  },
+  "2010": {
+    "id": "2010",
+    "name": "Enchanting Amaryllis",
+    "description": "Deals {value} DMG to current target, and removes all buffs from the target.",
+    "card_id": "2010",
+    "card_name": "Pipe Fox [Focused]",
+    "ie": "ATK<1400,41>;ERASE_BUFF<0>",
+    "ts": "current_target",
+    "de": "",
+    "tn": 1,
+    "tags": [
+      "DMG",
+      "Dispel",
+      "Single"
+    ]
+  },
+  "2022": {
+    "id": "2022",
+    "name": "Eternal Flash 1",
+    "description": "Deals {value} DMG to the enemy with the most HP. Targets take {delay1} more DMG for a limited time.",
+    "card_id": "2022",
+    "card_name": "Dojigiri [Mt. Fuji]",
+    "ie": "ATK<2100,61>",
+    "ts": "enemy;count<1>;max_hp",
+    "de": "SHIELD<-25.00%,-0.72%,8>",
+    "tn": 1,
+    "tags": [
+      "DMG",
+      "Single",
+      "DMG Up"
+    ]
+  },
+  "2023": {
+    "id": "2023",
+    "name": "Beyond the Blue Sky",
+    "description": "Can be used as bond and in guild conquest.",
+    "card_id": "2023",
+    "card_name": "Alice [Hawk]",
+    "ie": "none",
+    "ts": "enemy;count<5>",
+    "de": "DEFENSE<-200,-6,8>",
+    "tn": 5,
+    "tags": [
+      "AoE",
+      "DEF Down",
+      "Debuff"
+    ]
+  },
+  "2011": {
+    "id": "2011",
+    "name": "Simple Fortitude",
+    "description": "Restores {value} HP to 2 allies with the highest ATK. Targets deal {delay1} more DMG for a limited time.",
+    "card_id": "2011",
+    "card_name": "Tendo Hidari-uma",
+    "ie": "HEAL<500,14>",
+    "ts": "self;count<2>;max_atk",
+    "de": "ATK<30.00%,0.87%,8>",
+    "tn": 2,
+    "tags": [
+      "Heal",
+      "Multi",
+      "DMG Boost"
+    ]
+  },
+  "2021": {
+    "id": "2021",
+    "name": "Fanciful Sorcery",
+    "description": "Deals {value} DMG to the 3 enemies with the highest ATK. Target deals {delay1} less DMG for a limited time.",
+    "card_id": "2021",
+    "card_name": "Lunar Hare [Eggplant]",
+    "ie": "ATK<1000,29>",
+    "ts": "enemy;count<3>;max_atk",
+    "de": "ATK<-20.00%,-0.58%,8>",
+    "tn": 3,
+    "tags": [
+      "DMG",
+      "Multi",
+      "DMG Down",
+      "Debuff"
+    ]
+  },
+  "2017": {
+    "id": "2017",
+    "name": "Witchy Whisperings",
+    "description": "Deals {value} DMG to current target, with a {probability} of inflicting Freeze.",
+    "card_id": "2017",
+    "card_name": "Befana",
+    "ie": "ATK<949,28>",
+    "ts": "current_target",
+    "de": "FROZEN<5>;HIT<25.00%,0.85%>",
+    "tn": 1,
+    "tags": [
+      "DMG",
+      "Single",
+      "Freeze"
+    ]
+  },
   "20001": {
     "id": "20001",
     "name": "",

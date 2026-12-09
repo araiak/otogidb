@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { computeMlbStats, substituteSkillTemplate, MLB_MAX_LEVELS } from './lb';
+import { computeMlbStats, levelStatOptions, substituteSkillTemplate, MLB_MAX_LEVELS } from './lb';
 import type { CardStats } from '../types/card';
 
 // Helper to build a minimal CardStats-compatible object with LB fields
@@ -186,5 +186,23 @@ describe('substituteSkillTemplate', () => {
   it('leaves template unchanged when no values provided', () => {
     const result = substituteSkillTemplate('Deals {value} DMG', {});
     expect(result).toBe('Deals {value} DMG');
+  });
+});
+
+describe('levelStatOptions', () => {
+  it('lists LB0, MLB and MLB +5..+30 with the sim LEVEL-boost formula', () => {
+    const opts = levelStatOptions(makeStats(5, 2830, 8500, 3265, 9800, 70));
+    expect(opts.map(o => o.label)).toEqual([
+      'Lv 70 (LB0)', 'Lv 90 (MLB)', 'Lv 95 (MLB +5)', 'Lv 100 (MLB +10)',
+      'Lv 105 (MLB +15)', 'Lv 110 (MLB +20)', 'Lv 115 (MLB +25)', 'Lv 120 (MLB +30)',
+    ]);
+    expect(opts[0]).toMatchObject({ atk: 8500, hp: 9800 });
+    expect(opts[1]).toMatchObject({ atk: 10143, hp: 11694 });
+    // internal ATK 1014 + round((850-283)/69 * 15) = 1014 + 123; HP 11694 + round(6535/69 * 15)
+    expect(opts[4]).toMatchObject({ atk: 11370, hp: 13115 });
+  });
+
+  it('is empty when base stats are missing', () => {
+    expect(levelStatOptions({ max_atk: 8500, max_hp: 9800, rarity: 5 })).toEqual([]);
   });
 });

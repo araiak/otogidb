@@ -23205,6 +23205,67 @@
         "type_name": "Melee"
       }
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "特技の対象のクリティカルダメージ値が38%に増加（助っ人以外、味方陣容一回有効）",
+          "name": "招財進宝",
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "門松 お竹",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "そぎ落とし",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -23256,6 +23317,430 @@
         "rarity": 3,
         "speed": 1300,
         "type_name": "Ranged"
+      }
+    },
+    "2010": {
+      "abilities": [
+        {
+          "description": "怪異属性の味方式神のクリティカル率20%上昇",
+          "name": "特別ボディーガード",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、怪異属性の味方式神のダメージ値が10%増加",
+          "name": "一番のファン",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "管狐[本気]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "目の前の敵に{value}のダメージを与え、対象のすべてのバフ効果を解除する。",
+        "name": "幻惑曼珠沙華",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "4,229",
+        "slv_mlb": "5,049",
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "最も攻撃力が高い付喪属性の味方２体の与ダメージ値が45%増加",
+          "name": "商売繁盛",
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、付喪属性の味方式神のクリティカル率10%上昇",
+          "name": "厳正無私",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": [
+          "gacha"
+        ]
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "name": "左馬 天童",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "90.03%",
+        "delay_mlb": "107.43%",
+        "description": "最も攻撃力が高い味方２体のＨＰを{value}回復し、一時的に攻撃力を{delay1}上昇させる",
+        "name": "質実剛健",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,466",
+        "slv_mlb": "1,746",
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、自身の与ダメージ値が8%増加（助っ人以外、味方陣容一回有効）",
+          "name": "クリスマスの祝福",
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "サンタガール",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "ホーリーナイトハート",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、怪異属性の味方式神全体のＨＰを14%回復",
+          "name": "清らかな心",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "一角獣[Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "味方全体のＨＰを{value}回復する",
+        "name": "光の心",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,948",
+        "slv_mlb": "2,388",
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "怪異属性の味方式神の特技ダメージ値が35%増加",
+          "name": "風雪無阻",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "クリティカル率が40%増加し、ボーナスのドロップ率が20%上昇",
+          "name": "最高の相棒",
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "ホーリーレインディア",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "最も攻撃力が高い敵３体に{value}のダメージを与え、対象を{probability}で凍結状態にする",
+        "name": "ハイパワーデリバリー",
+        "prob_lb0": "66.16%",
+        "prob_mlb": "78.96%",
+        "slv_lb0": "2,387",
+        "slv_mlb": "2,847",
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "50%で特技の対象を火傷状態にする",
+          "name": "虚実顕現",
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "残ったHPが50％以下の時、被ダメージ値を40%に軽減し、ＨＰ自動回復（ゆっくり）、クリティカルダメージ値が60%増加",
+          "name": "十二支",
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "大白蛇ミズノトミ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "30.01%",
+        "delay_mlb": "35.81%",
+        "description": "敵3体（近接型優先）に{value}のダメージを与え、対象の被ダメージ値を一時的に{delay1}増加させる",
+        "name": "大白蛇の邪魔",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,872",
+        "slv_mlb": "2,232",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
       }
     },
     "2016": {
@@ -23318,6 +23803,139 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "特技の威力が30%向上",
+          "name": "成熟妖怪",
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、25%で敵全体を凍結状態にする",
+          "name": "暖炉の炭火",
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "ベファーナ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "目の前の対象に{value}のダメージを与え、対象を{probability}で凍結状態にする",
+        "name": "魔女の囁き",
+        "prob_lb0": "83.65%",
+        "prob_mlb": "100.65%",
+        "slv_lb0": "2,881",
+        "slv_mlb": "3,441",
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "与ダメージ値が14%増加し、最大ＨＰを7%増加（助っ人以外、味方陣容一回有効）",
+          "name": "ミニヒール",
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "リトルウィッチ[Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "魔女の箒術",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type_name": "Assist"
       }
@@ -23385,6 +24003,346 @@
         "rarity": 4,
         "speed": 1300,
         "type_name": "Melee"
+      }
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "味方式神の被ダメージを5%軽減（助っ人以外、味方陣容一回有効）",
+          "name": "一刻千金",
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "仕掛け時計オレンジ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "296",
+        "delay_mlb": "376",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "クロックワーク",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、最も攻撃力が高い味方２体のクリティカルダメージ値25%上昇",
+          "name": "三茄子",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最終のＷＡＶＥに、味方式神全体のダメージ値が40%増加",
+          "name": "新春の吉兆",
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "月のうさぎ姫[三茄子]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "60.02%",
+        "delay_mlb": "71.62%",
+        "description": "最も攻撃力が高い敵３体に{value}のダメージを与え、対象の攻撃力を一時的に{delay1}低下させる",
+        "name": "夢想妖術",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "3,001",
+        "slv_mlb": "3,581",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "「天下五剣」のいずれかと同じ陣容だと、自身のレベル＋20",
+          "name": "一富士",
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最終のＷＡＶＥに、自身のクリティカル率が60%増加、クリティカルダメージ値が60%に増加",
+          "name": "天下五剣",
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "童子切[一富士]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "74.68%",
+        "delay_mlb": "89.08%",
+        "description": "残ＨＰが最も高い敵１体に{value}のダメージを与え、対象の被ダメージ値を一時的に{delay1}増加させる",
+        "name": "不死の閃き・壱式",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "6,309",
+        "slv_mlb": "7,529",
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
+      }
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "与ダメージ値が50%増加（助っ人以外、味方陣容一回有効）",
+          "name": "二鷹",
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "戦闘制限時間15%延長（助っ人以外、味方陣容一回有効）",
+          "name": "翔鷹の翼",
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "アリス[二鷹]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "614",
+        "delay_mlb": "734",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "幻想超えし天穹",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "妖石清算ボーナス23%増加（助っ人以外、味方陣容一回有効）",
+          "name": "金碧輝煌",
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "金屏風[正月]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "機関特務と協力関係に使用できる",
+        "name": "描かれし新年",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
       }
     },
     "203": {
@@ -68600,8 +69558,8 @@
       }
     }
   },
-  "data_hash": "0d281867",
+  "data_hash": "a0641075",
   "locale": "ja",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }

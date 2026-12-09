@@ -23205,6 +23205,67 @@
         "type_name": "Melee"
       }
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "使技能目标暴击伤害38%增加(除助战外，己方全体仅生效1次)",
+          "name": "招财进宝",
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "门松之竹",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "戳戳攻击",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -23256,6 +23317,430 @@
         "rarity": 3,
         "speed": 1300,
         "type_name": "Ranged"
+      }
+    },
+    "2010": {
+      "abilities": [
+        {
+          "description": "己方全体怪属性队员暴击率20%增加",
+          "name": "特别保镖",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "每回合开始时，己方全体怪属性队员战斗伤害10%增加",
+          "name": "头号粉丝",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "管狐[全力形态]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "对当前目标造成{value}点伤害，并解除目标所有增益效果",
+        "name": "孤挺花精灵",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "4,229",
+        "slv_mlb": "5,049",
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "使己方攻击力最高的2名付属性队员战斗伤害45%增加",
+          "name": "商运亨通",
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "每回合开始时，己方全体付属性队员暴击率10%增加",
+          "name": "铁面无私",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": [
+          "gacha"
+        ]
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "name": "左马天童",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "90.03%",
+        "delay_mlb": "107.43%",
+        "description": "恢复己方2名攻击力最高的队员{value}点血量，并使目标一定时间内伤害提升{delay1}",
+        "name": "坚忍刚直",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,466",
+        "slv_mlb": "1,746",
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "每回合开始时，自身战斗伤害8%增加(除助战外，己方全体仅生效1次)",
+          "name": "圣诞祝福",
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "圣诞小姐",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "圣诞之心",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "每回合开始时，己方全体怪属性队员血量14%回复",
+          "name": "纯洁之心",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "独角兽[圣诞节]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "恢复己方全体队员{value}点血量",
+        "name": "耀眼灵力",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,948",
+        "slv_mlb": "2,388",
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "己方全体怪属性队员技能伤害35%增加",
+          "name": "风雪无阻",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "暴击率40%增加，同时奖励掉落概率20%增加",
+          "name": "最佳搭档",
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "荷莉驯鹿",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "对3名攻击最高的敌人造成{value}点伤害，并使目标{probability}冻结",
+        "name": "全力投递",
+        "prob_lb0": "66.16%",
+        "prob_mlb": "78.96%",
+        "slv_lb0": "2,387",
+        "slv_mlb": "2,847",
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "使技能目标50%概率灼伤",
+          "name": "由虚入实",
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "血量低于1/2时，血量每5秒回复10%，同时暴击伤害60%增加，所受伤害40%减少",
+          "name": "十二生肖",
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "癸巳",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "30.01%",
+        "delay_mlb": "35.81%",
+        "description": "对3名敌方（近战优先）造成{value}点伤害,并使目标一定时间内所受伤害提升{delay1}",
+        "name": "群蛇掩护",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,872",
+        "slv_mlb": "2,232",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
       }
     },
     "2016": {
@@ -23318,6 +23803,139 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "技能伤害30%增加",
+          "name": "成熟妖怪",
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "每回合开始时，敌方全体25%概率冻结",
+          "name": "壁炉炭火",
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "贝芳娜",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "对当前目标造成{value}点伤害，并使目标{probability}冻结",
+        "name": "女巫细语",
+        "prob_lb0": "83.65%",
+        "prob_mlb": "100.65%",
+        "slv_lb0": "2,881",
+        "slv_mlb": "3,441",
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "战斗伤害14%增加，同时血量上限7%增加(除助战外，己方全体仅生效1次)",
+          "name": "小型治愈",
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "小女巫[圣诞节]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "女巫扫帚",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type_name": "Assist"
       }
@@ -23385,6 +24003,346 @@
         "rarity": 4,
         "speed": 1300,
         "type_name": "Melee"
+      }
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "己方全体队员所受伤害5%减少(除助战外，己方全体仅生效1次)",
+          "name": "分秒必争",
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "发条橘子",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "296",
+        "delay_mlb": "376",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "发条",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "每回合开始时，己方2名攻击最高的队员暴击伤害25%增加",
+          "name": "三茄子",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最终回合，己方全体队员战斗伤害40%增加",
+          "name": "新春好兆头",
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "月兔姬[茄子]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "60.02%",
+        "delay_mlb": "71.62%",
+        "description": "对3名攻击最高的敌人造成{value}点伤害，并使目标一定时间内伤害降低{delay1}",
+        "name": "绚丽巫术",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "3,001",
+        "slv_mlb": "3,581",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "有其他“天下五剑”在场时，自身等级+20",
+          "name": "一富士",
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最终回合，自身暴击率60%增加，同时暴击伤害60%增加",
+          "name": "天下五剑",
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "童子切[富士山]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "74.68%",
+        "delay_mlb": "89.08%",
+        "description": "对1名血量最高的敌人造成{value}点伤害，并使目标一定时间内所受伤害提升{delay1}",
+        "name": "永恒闪光·壹式",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "6,309",
+        "slv_mlb": "7,529",
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
+      }
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "战斗伤害50%增加(除助战外，己方全体仅生效1次)",
+          "name": "二老鹰",
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "战斗时间15%增加。(除助战外，己方全体仅生效1次)",
+          "name": "翔鹰之翼",
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "爱丽丝[老鹰]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "614",
+        "delay_mlb": "734",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "超越天穹",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "妖石结算奖励23%增加(除助战外，己方全体仅生效1次)",
+          "name": "金碧辉煌",
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "金屏风[新年]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "可用于羁绊和公会讨伐",
+        "name": "新年之彩",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
       }
     },
     "203": {
@@ -68600,8 +69558,8 @@
       }
     }
   },
-  "data_hash": "0d281867",
+  "data_hash": "a0641075",
   "locale": "zh-cn",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }
