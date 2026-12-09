@@ -23629,7 +23629,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -23646,7 +23646,7 @@
             {
               "currency": "gApple",
               "end": "2026-11-30 23:59:59",
-              "is_current": true,
+              "is_current": false,
               "limit": 0,
               "price": 65,
               "start": "2026-10-01 00:00:00"
@@ -38655,7 +38655,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -38743,12 +38743,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.892254+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.227040+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "159",
       "image_urls": {
@@ -39210,7 +39221,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -39290,12 +39301,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.894155+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.228946+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "160",
       "image_urls": {
@@ -41459,7 +41481,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -41539,12 +41561,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.461313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.895949+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.230745+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "161",
       "image_urls": {
@@ -52036,7 +52069,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -52135,12 +52168,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.462312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.911769+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.247577+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "170",
       "image_urls": {
@@ -64283,7 +64327,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64295,7 +64339,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -64695,7 +64739,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64707,28 +64751,28 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -64741,7 +64785,7 @@
               "floors": [
                 16
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65021,7 +65065,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65033,7 +65077,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65045,7 +65089,7 @@
               "floors": [
                 80
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65256,7 +65300,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65268,7 +65312,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65543,7 +65587,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65555,42 +65599,42 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 5,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 4,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 3,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             }
@@ -66013,7 +66057,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66025,49 +66069,49 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66080,7 +66124,7 @@
               "floors": [
                 32
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66358,7 +66402,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66370,49 +66414,49 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66425,7 +66469,7 @@
               "floors": [
                 48
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66697,7 +66741,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66709,7 +66753,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66952,7 +66996,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66964,7 +67008,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66976,7 +67020,7 @@
               "floors": [
                 64
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -67221,7 +67265,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67233,7 +67277,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67244,7 +67288,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67255,7 +67299,7 @@
           "featured_banners": [
             {
               "end": "2026-11-29 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 100,
               "start": "2026-11-25 15:00:00"
             }
@@ -67515,7 +67559,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67527,7 +67571,7 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67538,7 +67582,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67981,7 +68025,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67993,56 +68037,56 @@
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "천하제일 무기회",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             }
@@ -69393,7 +69437,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -69465,12 +69509,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.431281+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.671651+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.002406+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "19",
       "image_urls": {
@@ -81387,6 +81442,155 @@
       },
       "synergies": []
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "스킬 대상의 치명타 데미지가 38% 증가한다(조력자이외 아군파티 1회유효)",
+          "id": "200901",
+          "name": "초재진보",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 8,
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 38.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "200901",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"대나무에 찔려보지 않겠어? 행운을 가져다 주거든! 선착순 5명에 한해서 무료로 찔러주겠어!\"</color><br/>일본의 전통 신년 장식에 있는 대나무 부분의 귀신. 신년 행사가 진행되는 동안 고양이와 함께 편히 쉬는 것을 좋아한다. 하지만 그녀는 돈을 더 좋아한다. 새해에 받는 팁을 모아 한 줄로 세워 놓고 쳐다보는 것만큼 더 좋아하는 일은 없다. <color=#ef9843>그걸 가져가려는 사람들을 쫓기 위한 날카로운 대나무 가지도 유명하다!</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907171+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907171+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "200901"
+        ],
+        "generation": 0
+      },
+      "name": "대나무 장식",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2009",
+        "name": "궁지의 공격",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -81511,6 +81715,1076 @@
       },
       "synergies": []
     },
+    "2010": {
+      "abilities": [
+        {
+          "description": "모든 요괴 속성의 파티원의 치명타율이 20% 증가한다",
+          "id": "201001",
+          "name": "특별 경호원",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "WAVE 시작 시마다 모든 요괴 속성 파티원의 데미지가 10% 증가한다",
+          "id": "201002",
+          "name": "열혈 팬",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201001",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"좋아! 이번에는 다 막도록 하겠어!\"</color><br/>관호는 대형 뱀과의 전투에서 특별 경호원으로서 불려 왔다. 하지만 음양료을 통하지 않았기에 미타마와 그의 주인을 봤을 때 자신에 대한 정확한 역할에 대해 의문을 품었다. 하지만 결국에는 자신의 역할을 찾아 좋은 인상을 남길 수 있었고 크리스마스의 위기는 안전히 해결되었다. 당시에는 표현하지 않았지만 미스 산타를 만나게 되어서 매우 들떠있다. 사인을 부탁 할 수 있는 완벽한 기회를 기다리고 있다. 며칠 후에 미타마의 도움을 받아 색종이에 미스 산타의 사인을 받고야 만다. <color=#ef9843>관호는 이 늦은 특별 크리스마스 선물을 얻어서 너무 좋은 나머지 그 자리에서 행복의 춤을 추었다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909633+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909633+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201001"
+        ],
+        "generation": 0
+      },
+      "name": "관호 [집중]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "현재 대상에게 {value}의 데미지를 입히고 대상의 모든 버프를 해제한다。",
+        "id": "2010",
+        "name": "매혹의 아마릴리스",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 1400.0,
+            "scale": 41.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1501,
+          "slvup": 44,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "공격력이 가장 높은 영물 속성 아군 2명의 전투 데미지가 45% 증가한다",
+          "id": "201101",
+          "name": "상운 형통",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 45.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "WAVE 시작시 마다 모든 영물 속성의 파티원의 치명타율이 10% 증가한다",
+          "id": "201102",
+          "name": "철면무사",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<3>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": true,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [
+            {
+              "end": "2026-12-19 15:00:00",
+              "is_current": true,
+              "pity": 100,
+              "start": "2026-12-09 15:00:00"
+            }
+          ],
+          "in_standard_pool": true,
+          "standard_pool_start": null
+        },
+        "sources": [
+          "gacha"
+        ],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "HP<5.0%,0.0%>",
+          "id": "201101",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>\"규칙은 규칙이야. 예외란 없다!\"</color><br/>사업에 행운과 재물운을 가져다 준다고 하는 일본식 장기 말의 귀신. 겉모습에서도 기품이 넘쳐흐르며 진지함의 최고봉이다. 너무 진지한 나머지 약간의 농담이나 장난도 용납치 않는다. <color=#ef9843>믿음직한 성격으로 신년 행사에서 중요한 역할을 맡았다. 항상 최선을 다하는 이에게 관대함을 베풀어 왔으며 이는 그녀의 최대 장점이다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910588+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910588+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201101"
+        ],
+        "generation": 0
+      },
+      "name": "히다리우마 텐도",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "공격력이 가장 높은 아군 2명의 HP를 {value} 회복시키고 일정 시간 동안 대상이 입히는 데미지를 {delay1} 증가시킨다",
+        "id": "2011",
+        "name": "단순한 인내",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": 0.87,
+              "type": "ATK",
+              "unit": "percent",
+              "value": 30.0
+            }
+          ],
+          "immediate": {
+            "base": 500.0,
+            "scale": 14.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 1618,
+          "slvup": 42,
+          "target": {
+            "count": 2,
+            "filter": "max_atk",
+            "side": "ally",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 자신의 전투 데미지가 8% 증가한다(조력자이외 아군파티 1회유효)",
+          "id": "201201",
+          "name": "크리스마스 축복",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 8.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "SKILL_ATK<4.0%,0.0%>",
+          "id": "201201",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"좋지 않아! 좋지 않다고! 이런 속도로는 절대 크리스마스가 끝나지 않을 것이야!\"</color><br/>전세계의 아이들이 사랑하는 산타 후계자의 귀신이다. 일한지는 오래 되지 않았으나 산타처럼 크리스마스를 최고로 만들기 위해 기울이는 노력은 대단하다. 크리스마스 시즌을 마치고 그녀의 모든 친구들과 큰 잔치를 열 생각에 기대에 부풀어 있다. <color=#ef9843>하지만 올해는 크리스마스 후에 정리하는 작업이 상당히 걸릴 것 같다...</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907493+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907493+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201201"
+        ],
+        "generation": 0
+      },
+      "name": "미스 산타",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2012",
+        "name": "노엘 하트",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 모든 요괴 속성 파티원의 HP를 14% 회복한다",
+          "id": "201301",
+          "name": "순수한 마음",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 1,
+                "scale": 0.0,
+                "type": "HEAL",
+                "unit": "percent",
+                "value": 14.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "HP<4.0%,0.0%>",
+          "id": "201301",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>\"순수한 마음을 가진 어린이만이 내 뿔을 만질 수 있어.\"</color><br/>성스러운 크리스마스 행사를 돕기 위해 불려진 신비한 생물. 그녀의 뿔을 만진 자는 거의 없지만 이번에는 어린이들이 다 순수한 마음을 가지고 있어 모두에게 기회를 주기로 했다. <color=#ef9843>보통은 유니콘이 이런 접촉을 좋아하지 않는다고 생각할 수 있으나 놀랍게도 그다지 싫은 기색이 아니다. 아이들을 좋아하는 것이 분명하다. 누가 알았을까?</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908677+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908677+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201301"
+        ],
+        "generation": 0
+      },
+      "name": "유니콘 [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "모든 아군의 HP를 {value} 회복시킨다",
+        "id": "2013",
+        "name": "빛의 마음",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 650.0,
+            "scale": 22.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "ally",
+            "type": "ally"
+          }
+        },
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "모든 요괴 속성 파티원의 스킬 데미지가 35% 증가한다",
+          "id": "201401",
+          "name": "눈보라 돌파",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 35.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "치명타율이 40% 증가와 동시에 보상의 드랍률이 20% 상승한다",
+          "id": "201402",
+          "name": "최고의 파트너",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "ITEM",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201401",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"준비 다 했어? 그래? 그럼 가자!\"</color><br/>산타와 함께 12월 밤하늘을 날아다니는 귀신이다. 현재의 산타인 미스 산타와는 오랫동안 알아온 사이이며 함께 일해온 시간들을 자랑스럽게 생각한다. 홀리의 강점은 그 어떤 힘든 일이나 조건속에서도 불만 없이 일을 수행한다는 것이다. <color=#ef9843>그녀가 가장 간절히 바라는 것은 아이들이 웃는 세상이다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909316+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909316+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201401"
+        ],
+        "generation": 0
+      },
+      "name": "사슴 홀리",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "공격력이 가장 높은 적 3명에게 {value}의 데미지를 입히고 {probability}로 동결 상태로 만든다",
+        "id": "2014",
+        "name": "다이나믹 공격",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 800.0,
+            "scale": 23.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1255,
+          "slvup": 40,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "50%로 스킬 대상을 화상 상태로 만든다",
+          "id": "201501",
+          "name": "허실구현",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 5,
+                "proc_rate": 50.0,
+                "scale": 0.0,
+                "type": "BURN",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "남은 HP가 50%이하일때 받는 데미지가 40% 감소하고 시간 경과에 따라 HP가 조금씩 회복된다 치명타 데미지가 60% 증가한다.",
+          "id": "201502",
+          "name": "십이지신",
+          "parsed": {
+            "conditions": {
+              "hpp_threshold": 50.0,
+              "hpp_type": "hpp_in"
+            },
+            "effects": [
+              {
+                "duration": 5,
+                "scale": 0.0,
+                "type": "HEAL_DOT",
+                "unit": "percent",
+                "value": 10.0
+              },
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "201501",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"쉬익! 쉬익! 쉬익!\"</color><br/>중국 점성술의 미즈노토미 뱀의 화신. 그는 사람들이 믿는 점성술의 심볼에 대한 과장된 이미지와 환상의 상념체이다. 마법에 의해 태어났으며, 또 마법에 의해 이 세상에 오게 되었다. <color=#ef9843>이러한 비범한 탄생 방법은 오직 중국 황도대에 있는 뱀의 형태에게만 가능한 일이다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909004+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909004+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201501"
+        ],
+        "generation": 0
+      },
+      "name": "미즈노토미",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "적 3명(근접형 우선)에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 받는 데미지를 {delay1} 증가시킨다",
+        "id": "2015",
+        "name": "대백사의 방해",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.29,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -10.0
+            }
+          ],
+          "immediate": {
+            "base": 630.0,
+            "scale": 18.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 1406,
+          "slvup": 48,
+          "target": {
+            "count": 3,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": []
+    },
     "2016": {
       "abilities": [
         {
@@ -81551,7 +82825,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -81568,7 +82842,7 @@
             {
               "currency": "gApple",
               "end": "2027-01-31 23:59:59",
-              "is_current": false,
+              "is_current": true,
               "limit": 0,
               "price": 65,
               "start": "2026-12-01 00:00:00"
@@ -81699,6 +82973,345 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "스킬 데미지 30% 증가한다",
+          "id": "201701",
+          "name": "성숙 요괴",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 30.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "WAVE 시작 시마다 25% 확률로 모든 적을 동결 상태로 만든다",
+          "id": "201702",
+          "name": "벽난로 숯불",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "proc_rate": 25.0,
+                "scale": 0.0,
+                "type": "FROZEN",
+                "unit": "flat",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "enemy",
+              "type": "enemy"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201701",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"그저 간단한 경비 업무라고 들었는데 말이지.. 아이 참...\"</color><br/>이탈리아 동화에 나오는 마녀 귀신. 일부러 부드럽고 자상한 여인으로 행세해 '성숙한 귀신'이라는 신조어를 만들어 내고 싶어한다. <color=#ef9843>하지만 자신이 조언하는 다른 귀신들로부터 이미 전성기가 지났다라는 평을 듣기에 어떻게 보면 쓸데 없는 고생을 하고 있다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.911242+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.911242+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201701"
+        ],
+        "generation": 0
+      },
+      "name": "베파나",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "현재 대상에게 {value}의 데미지를 입히고 {probability}로 동결 상태로 만든다",
+        "id": "2017",
+        "name": "마녀의 속삭임",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 949.0,
+            "scale": 28.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 3245,
+          "slvup": 45,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "전투 데미지가 14% 증가하고 최대 HP가 7% 증가한다(조력자이외 아군파티 1회유효)",
+          "id": "201801",
+          "name": "소형 치유",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 14.0
+              },
+              {
+                "scale": 0.0,
+                "type": "HP",
+                "unit": "percent",
+                "value": 7.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "201801",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"모두들, 비켜! 조심해!\"</color><br/>서투른 어린 마녀. 주특기는 하늘을 나는 것과 가벼운 회복 마법이다. 하지만 빗자루 마법에 딱히 자신이 없고 짧은 주문을 외우다가 빗자루를 던지는 모습을 자주 연출한다. 이끌기 보다는 따라가는 성격으로 유명한 귀신의 사인을 빗자루에 받는 것을 좋아한다. 지금까지 자신이 받았던 가장 귀중한 사인은 T-rex의 사인이라고 한다. <color=#ef9843>(사실 그 사인에 대해서는 사기를 당한 것 같지만 아무도 그녀에게 선뜻 이야기를 해 주지 않고 있다.)</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908377+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908377+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201801"
+        ],
+        "generation": 0
+      },
+      "name": "작은 마녀 [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2018",
+        "name": "마녀의 빗자루",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type": 4,
         "type_name": "Assist"
@@ -81899,6 +83512,893 @@
         "171",
         "286"
       ]
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "모든 아군이 받는 데미지가 5% 감소한다(조력자이외 아군파티 1회유효)",
+          "id": "202001",
+          "name": "분초 다툼",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "bonus_percent": 3.0,
+          "effect": "NORM_ATK<3.0%,0.0%>",
+          "id": "202001",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"마감은 마감이야! 변명은 듣지 않겠어!\"</color><br/>항상 시간에 대해 생각하고 있으므로 지각하는 사람을 보면 참지 못한다. 이에 그 누구라도 말대답을 하면 시간 약속에 대한 폭력적인 연설을 듣게 된다. 하지만 이상하게도 친구가 그녀에게 부탁을 하면 늦게 들어주는 것에 대한 아무런 가책이 없다. <color=#ef9843>남에게는 엄격하지만 자신에게는 그렇지 않아 친구가 많이 없다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908087+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908087+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202001"
+        ],
+        "generation": 0
+      },
+      "name": "장치 시계 오렌지",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2020",
+        "name": "시계태엽",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -4.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -100.0
+            }
+          ],
+          "ml": 50,
+          "slv1": 400,
+          "slvup": 16,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 공격력이 가장 높은 아군 2명의 치명타 데미지가 25% 증가한다",
+          "id": "202101",
+          "name": "삼나스비",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 25.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "최종 WAVE 시 모든 아군의 전투 데미지가 40% 증가한다",
+          "id": "202102",
+          "name": "신춘 길조",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 40.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "202101",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"히히! 드디어 가지도 극복했어!\"</color><br/>일본에서는 새해 전날에 가지 꿈을 꾸면 행운이라고 여겨진다. 옥토끼는 꿈에서 야채에 대한 자신의 혐오를 극복하고 심지어는 의상으로도 입을 수 있게 되었다. 하지만 슬프게도 그건 꿈일 뿐이었고 현실에서는 여전히 가지를 싫어한다. 하지만 이는 가지에 대한 과민 반응이 있기 때문이니 어쩔 수 없다고 해야겠다... <color=#ef9843>이러한 문제가 새해에는 더 나아질지도?</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910942+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910942+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202101"
+        ],
+        "generation": 0
+      },
+      "name": "옥토끼 [가지]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "공격력이 가장 높은 적 3명에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 입히는 데미지를 {delay1} 감소시킨다",
+        "id": "2021",
+        "name": "몽상 요술",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.58,
+              "type": "ATK",
+              "unit": "percent",
+              "value": -20.0
+            }
+          ],
+          "immediate": {
+            "base": 1000.0,
+            "scale": 29.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1935,
+          "slvup": 51,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "파티에 '천하오검' 중 한 명이 있으면 자신 레벨 +20",
+          "id": "202201",
+          "name": "일후지",
+          "parsed": {
+            "conditions": {
+              "mns_ids": [
+                "73",
+                "114",
+                "172",
+                "193",
+                "281",
+                "301",
+                "341",
+                "476",
+                "1498"
+              ],
+              "mns_type": "OR"
+            },
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "LEVEL",
+                "unit": "flat",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [
+            "73",
+            "114",
+            "172",
+            "193",
+            "281",
+            "301",
+            "341",
+            "476",
+            "1498"
+          ],
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "최종 WAVE시 자신의 치명타율이 60% 증가하고 치명타 데미지가 60% 증가한다",
+          "id": "202202",
+          "name": "천하오검",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 60.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "202201",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"올해도 멋진 해를 보내 보자 (중얼, 중얼)... 드르렁...\"</color><br/>일본에서는 새해 전날에 후지산 꿈을 꾸면 행운이라고 여겨진다. 동자절은 꿈에서 멀리 후지산이 보이는 맑은 겨울 하늘 아래에서 친구를 만났다. 이미 새해에 얻은 길조에 대해 아주 흥분하고 있다: <color=#ef9843>\"올해는 뭔가 대단한 일이 생길 거야. 느껴져!\"</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909952+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909952+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202201"
+        ],
+        "generation": 0
+      },
+      "name": "동자절 [후지산]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "HP가 가장 높은 적 1명에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 받는 데미지를 {delay1} 증가시킨다",
+        "id": "2022",
+        "name": "영원의 섬광 1",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.72,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -25.0
+            }
+          ],
+          "immediate": {
+            "base": 2100.0,
+            "scale": 61.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 2705,
+          "slvup": 79,
+          "target": {
+            "count": 1,
+            "filter": "max_hp",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": [
+        "73",
+        "114",
+        "172",
+        "193",
+        "281",
+        "301",
+        "341",
+        "476",
+        "1498"
+      ]
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "전투 데미지가 50% 증가한다(조력자이외 아군파티 1회유효)",
+          "id": "202301",
+          "name": "이타카",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 50.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "전투 제한시간을 15% 증가시킨다(조력자이외 아군파티 1회유효)",
+          "id": "202302",
+          "name": "비상하는 매의 날개",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "TIME",
+                "unit": "percent",
+                "value": 15.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "bonus_percent": 7.000000000000001,
+          "effect": "NORM_ATK<7.0%,0.0%>",
+          "id": "202301",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"아! 하늘에서의 모험이라! 신기한 걸!\"</color><br/>일본에서는 새해 전날에 매 꿈을 꾸면 행운이라고 여겨진다. 앨리스는 꿈에서 하늘을 나는 매가 되어 세계를 돌아다니며 모험을 했다. 자신이 나는 것을 좋아할 것이라고 생각했지만 중력에 반해 몸이 떠다니는 느낌이 불편해 속이 좋지 않다고 한다. <color=#ef9843>앨리스는 신나는 모험을 어디서라도 할 수 있는 것 같다...</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910250+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910250+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202301"
+        ],
+        "generation": 0
+      },
+      "name": "앨리스 [매]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2023",
+        "name": "푸른 하늘 너머",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -6.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -200.0
+            }
+          ],
+          "ml": 70,
+          "slv1": 800,
+          "slvup": 23,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "영혼석 보상이 23% 증가한다(조력자이외 아군파티 1회유효)",
+          "id": "202401",
+          "name": "금벽휘황",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "COIN",
+                "unit": "percent",
+                "value": 23.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "202401",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"새해가 왔어. 준비를 해야겠어...\"</color><br/>오히나를 돌보는 자로 새해는 금 병풍에게 있어 그다지 평안한 날이 아니다. 3월에 있을 큰 행사에 대한 준비를 이 즈음에 시작해야 하기 때문이다. <color=#ef9843>올해는 오히나와 오다이리의 연회가 차질 없이 진행되기를 바라지만 불길한 예감이 자꾸 들고 있다.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907777+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907777+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202401"
+        ],
+        "generation": 0
+      },
+      "name": "금 병풍 [새해]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "길드 토벌과 결속시 사용가능",
+        "id": "2024",
+        "name": "새해의 색상",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
     },
     "203": {
       "abilities": [
@@ -120733,7 +123233,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -120821,12 +123321,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.497938+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.258888+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.599284+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "361",
       "image_urls": {
@@ -130541,7 +133052,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -130614,12 +133125,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.507450+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.351331+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.694277+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "411",
       "image_urls": {
@@ -138037,7 +140559,7 @@
       "abilities": [],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -138136,12 +140658,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.436288+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.708830+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.040375+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "45",
       "image_urls": {
@@ -143565,7 +146098,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -143661,12 +146194,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.521513+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.477125+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.821123+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "478",
       "image_urls": {
@@ -188550,7 +191094,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188665,12 +191209,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.893017+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.250851+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "700",
       "image_urls": {
@@ -188774,7 +191329,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188889,12 +191444,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.894931+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.252872+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "701",
       "image_urls": {
@@ -188998,7 +191564,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -189113,12 +191679,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.896857+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.255107+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "702",
       "image_urls": {
@@ -207032,6 +209609,6 @@
     }
   },
   "locale": "ko_KR",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }

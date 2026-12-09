@@ -23205,6 +23205,67 @@
         "type_name": "Melee"
       }
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "스킬 대상의 치명타 데미지가 38% 증가한다(조력자이외 아군파티 1회유효)",
+          "name": "초재진보",
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "대나무 장식",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "궁지의 공격",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -23256,6 +23317,430 @@
         "rarity": 3,
         "speed": 1300,
         "type_name": "Ranged"
+      }
+    },
+    "2010": {
+      "abilities": [
+        {
+          "description": "모든 요괴 속성의 파티원의 치명타율이 20% 증가한다",
+          "name": "특별 경호원",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "WAVE 시작 시마다 모든 요괴 속성 파티원의 데미지가 10% 증가한다",
+          "name": "열혈 팬",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "관호 [집중]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "현재 대상에게 {value}의 데미지를 입히고 대상의 모든 버프를 해제한다。",
+        "name": "매혹의 아마릴리스",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "4,229",
+        "slv_mlb": "5,049",
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "공격력이 가장 높은 영물 속성 아군 2명의 전투 데미지가 45% 증가한다",
+          "name": "상운 형통",
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "WAVE 시작시 마다 모든 영물 속성의 파티원의 치명타율이 10% 증가한다",
+          "name": "철면무사",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": [
+          "gacha"
+        ]
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "name": "히다리우마 텐도",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "90.03%",
+        "delay_mlb": "107.43%",
+        "description": "공격력이 가장 높은 아군 2명의 HP를 {value} 회복시키고 일정 시간 동안 대상이 입히는 데미지를 {delay1} 증가시킨다",
+        "name": "단순한 인내",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,466",
+        "slv_mlb": "1,746",
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 자신의 전투 데미지가 8% 증가한다(조력자이외 아군파티 1회유효)",
+          "name": "크리스마스 축복",
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "미스 산타",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "노엘 하트",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 모든 요괴 속성 파티원의 HP를 14% 회복한다",
+          "name": "순수한 마음",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "type": "HP"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "유니콘 [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "모든 아군의 HP를 {value} 회복시킨다",
+        "name": "빛의 마음",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,948",
+        "slv_mlb": "2,388",
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type_name": "Healer"
+      }
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "모든 요괴 속성 파티원의 스킬 데미지가 35% 증가한다",
+          "name": "눈보라 돌파",
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "치명타율이 40% 증가와 동시에 보상의 드랍률이 20% 상승한다",
+          "name": "최고의 파트너",
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "사슴 홀리",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "공격력이 가장 높은 적 3명에게 {value}의 데미지를 입히고 {probability}로 동결 상태로 만든다",
+        "name": "다이나믹 공격",
+        "prob_lb0": "66.16%",
+        "prob_mlb": "78.96%",
+        "slv_lb0": "2,387",
+        "slv_mlb": "2,847",
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "50%로 스킬 대상을 화상 상태로 만든다",
+          "name": "허실구현",
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "남은 HP가 50%이하일때 받는 데미지가 40% 감소하고 시간 경과에 따라 HP가 조금씩 회복된다 치명타 데미지가 60% 증가한다.",
+          "name": "십이지신",
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "미즈노토미",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "30.01%",
+        "delay_mlb": "35.81%",
+        "description": "적 3명(근접형 우선)에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 받는 데미지를 {delay1} 증가시킨다",
+        "name": "대백사의 방해",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "1,872",
+        "slv_mlb": "2,232",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
       }
     },
     "2016": {
@@ -23318,6 +23803,139 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "스킬 데미지 30% 증가한다",
+          "name": "성숙 요괴",
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "WAVE 시작 시마다 25% 확률로 모든 적을 동결 상태로 만든다",
+          "name": "벽난로 숯불",
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "베파나",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": null,
+        "delay_mlb": null,
+        "description": "현재 대상에게 {value}의 데미지를 입히고 {probability}로 동결 상태로 만든다",
+        "name": "마녀의 속삭임",
+        "prob_lb0": "83.65%",
+        "prob_mlb": "100.65%",
+        "slv_lb0": "2,881",
+        "slv_mlb": "3,441",
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "전투 데미지가 14% 증가하고 최대 HP가 7% 증가한다(조력자이외 아군파티 1회유효)",
+          "name": "소형 치유",
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "작은 마녀 [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "마녀의 빗자루",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type_name": "Assist"
       }
@@ -23385,6 +24003,346 @@
         "rarity": 4,
         "speed": 1300,
         "type_name": "Melee"
+      }
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "모든 아군이 받는 데미지가 5% 감소한다(조력자이외 아군파티 1회유효)",
+          "name": "분초 다툼",
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "장치 시계 오렌지",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "296",
+        "delay_mlb": "376",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "시계태엽",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "WAVE 시작 시마다 공격력이 가장 높은 아군 2명의 치명타 데미지가 25% 증가한다",
+          "name": "삼나스비",
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "최종 WAVE 시 모든 아군의 전투 데미지가 40% 증가한다",
+          "name": "신춘 길조",
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "type": "Skill"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "옥토끼 [가지]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "60.02%",
+        "delay_mlb": "71.62%",
+        "description": "공격력이 가장 높은 적 3명에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 입히는 데미지를 {delay1} 감소시킨다",
+        "name": "몽상 요술",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "3,001",
+        "slv_mlb": "3,581",
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Ranged"
+      }
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "파티에 '천하오검' 중 한 명이 있으면 자신 레벨 +20",
+          "name": "일후지",
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "최종 WAVE시 자신의 치명타율이 60% 증가하고 치명타 데미지가 60% 증가한다",
+          "name": "천하오검",
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "동자절 [후지산]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "74.68%",
+        "delay_mlb": "89.08%",
+        "description": "HP가 가장 높은 적 1명에게 {value}의 데미지를 입히고 일정 시간 동안 대상이 받는 데미지를 {delay1} 증가시킨다",
+        "name": "영원의 섬광 1",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": "6,309",
+        "slv_mlb": "7,529",
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Melee"
+      }
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "전투 데미지가 50% 증가한다(조력자이외 아군파티 1회유효)",
+          "name": "이타카",
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "전투 제한시간을 15% 증가시킨다(조력자이외 아군파티 1회유효)",
+          "name": "비상하는 매의 날개",
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "앨리스 [매]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "614",
+        "delay_mlb": "734",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "푸른 하늘 너머",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type_name": "Assist"
+      }
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "영혼석 보상이 23% 증가한다(조력자이외 아군파티 1회유효)",
+          "name": "금벽휘황",
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "has_tower_drops": false,
+        "sources": []
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "type": "Attack"
+        }
+      ],
+      "gives_special_bond": false,
+      "has_bugs": false,
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "name": "금 병풍 [새해]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "delay_lb0": "430",
+        "delay_mlb": "530",
+        "description": "길드 토벌과 결속시 사용가능",
+        "name": "새해의 색상",
+        "prob_lb0": null,
+        "prob_mlb": null,
+        "slv_lb0": null,
+        "slv_mlb": null,
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type_name": "Assist"
       }
     },
     "203": {
@@ -68600,8 +69558,8 @@
       }
     }
   },
-  "data_hash": "0d281867",
+  "data_hash": "a0641075",
   "locale": "ko",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }

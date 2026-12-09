@@ -23629,7 +23629,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -23646,7 +23646,7 @@
             {
               "currency": "gApple",
               "end": "2026-11-30 23:59:59",
-              "is_current": true,
+              "is_current": false,
               "limit": 0,
               "price": 65,
               "start": "2026-10-01 00:00:00"
@@ -38655,7 +38655,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -38743,12 +38743,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.892254+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.227040+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "159",
       "image_urls": {
@@ -39210,7 +39221,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -39290,12 +39301,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.894155+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.228946+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "160",
       "image_urls": {
@@ -41459,7 +41481,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -41539,12 +41561,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.461313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.895949+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.230745+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "161",
       "image_urls": {
@@ -52036,7 +52069,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -52135,12 +52168,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.462312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.911769+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.247577+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "170",
       "image_urls": {
@@ -64283,7 +64327,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64295,7 +64339,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -64695,7 +64739,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64707,28 +64751,28 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -64741,7 +64785,7 @@
               "floors": [
                 16
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65021,7 +65065,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65033,7 +65077,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65045,7 +65089,7 @@
               "floors": [
                 80
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65256,7 +65300,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65268,7 +65312,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65543,7 +65587,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65555,42 +65599,42 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 5,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 4,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 3,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             }
@@ -66013,7 +66057,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66025,49 +66069,49 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66080,7 +66124,7 @@
               "floors": [
                 32
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66358,7 +66402,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66370,49 +66414,49 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66425,7 +66469,7 @@
               "floors": [
                 48
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66697,7 +66741,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66709,7 +66753,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66952,7 +66996,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66964,7 +67008,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66976,7 +67020,7 @@
               "floors": [
                 64
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -67221,7 +67265,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67233,7 +67277,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67244,7 +67288,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67255,7 +67299,7 @@
           "featured_banners": [
             {
               "end": "2026-11-29 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 100,
               "start": "2026-11-25 15:00:00"
             }
@@ -67515,7 +67559,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67527,7 +67571,7 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67538,7 +67582,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67981,7 +68025,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67993,56 +68037,56 @@
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "Wondrous World of Weaponry",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             }
@@ -69393,7 +69437,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -69465,12 +69509,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.431281+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.671651+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.002406+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "19",
       "image_urls": {
@@ -81387,6 +81442,155 @@
       },
       "synergies": []
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "Increases 38% Crit DMG to skill targets.(only take effect once to the team)",
+          "id": "200901",
+          "name": "Fortune Bringer",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 8,
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 38.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "200901",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Want to get poked by my bamboo? It will bring you good fortune! I'm giving away free pokes to the first five lucky volunteers!\"</color><br/>The ghost of the bamboo part of a traditional Japanese New Year decoration. She loves to curl up with a cat and relax over the New Year holiday. But she likes getting cash even more. Nothing makes her more supremely happy than lining up and admiring all of her New Year tips. <color=#ef9843>And a sharp bamboo stick greets anyone who tries to take them away!</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907171+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907171+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "200901"
+        ],
+        "generation": 0
+      },
+      "name": "Bamboo Decoration",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2009",
+        "name": "Scrape Attack",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -81511,6 +81715,1076 @@
       },
       "synergies": []
     },
+    "2010": {
+      "abilities": [
+        {
+          "description": "Increases 20% of Crit Rate of Phantasma allies.",
+          "id": "201001",
+          "name": "Special Bodyguard",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "Increases 10% of DMG of Phantasma team members at the start of each wave.",
+          "id": "201002",
+          "name": "Number One Fan",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201001",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"All right! I'm pulling out all the stops this time!\"</color><br/>Pipe Fox was called in as a special bodyguard in the battle against the giant serpents. But it wasn't through the Guild, so when he saw Sola and her master there, he felt a little unsure of his precise role in things. In the end, however, he was able to play his part and make a good impression, and the Christmas crisis was safely resolved. He didn't let it show at the time, but he was super-psyched to meet Miss Santa. He was just waiting for the right time to ask for her autograph. A few days later, with Sola's help, he received a signed, full-color glossy of Miss Santa. <color=#ef9843>Pipe Fox was so excited to get this special, albeit late, Christmas present, that he did a little happy dance on the spot.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909633+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909633+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201001"
+        ],
+        "generation": 0
+      },
+      "name": "Pipe Fox [Focused]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Causa {value} de daño al objetivo actual y reduce temporalmente su velocidad un {delay1}.",
+        "id": "2010",
+        "name": "Enchanting Amaryllis",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 1400.0,
+            "scale": 41.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1501,
+          "slvup": 44,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "Increases 45% of DMG dealt by the 2 Anima allies with the highest ATK.",
+          "id": "201101",
+          "name": "Prosperous Trade",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 45.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "Increases 10% of Crit Rate of Anima allies at the start of each wave.",
+          "id": "201102",
+          "name": "Impartial Resolve",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<3>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": true,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [
+            {
+              "end": "2026-12-19 15:00:00",
+              "is_current": true,
+              "pity": 100,
+              "start": "2026-12-09 15:00:00"
+            }
+          ],
+          "in_standard_pool": true,
+          "standard_pool_start": null
+        },
+        "sources": [
+          "gacha"
+        ],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "HP<5.0%,0.0%>",
+          "id": "201101",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Rules are rules. No exceptions!\"</color><br/>The ghost of a shogi game piece supposed to bring good luck and prosperity in business. Ever dignified in her appearance, she is the epitome of seriousness. So serious is she, in fact, that she doesn't allow any sort of laxness or tomfoolery. <color=#ef9843>Her dependable nature has earned her an important role in the New Year festivities. She is always magnanimous toward those who try their best, and this may be one of her best features.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910588+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910588+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201101"
+        ],
+        "generation": 0
+      },
+      "name": "Tendo Hidari-uma",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "eda7ec4",
+        "id": "2011",
+        "name": "Simple Fortitude",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": 0.87,
+              "type": "ATK",
+              "unit": "percent",
+              "value": 30.0
+            }
+          ],
+          "immediate": {
+            "base": 500.0,
+            "scale": 14.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 1618,
+          "slvup": 42,
+          "target": {
+            "count": 2,
+            "filter": "max_atk",
+            "side": "ally",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "Increases 8% of DMG dealt at the start of each wave.(only take effect once to the team)",
+          "id": "201201",
+          "name": "Christmas Blessing",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 8.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "SKILL_ATK<4.0%,0.0%>",
+          "id": "201201",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"This is not good! Not good, I tell you! Christmas will NEVER end at this rate!\"</color><br/>The ghost of the successor of Santa, a figure loved by children around the world. She hasn't been on the job very long, but she is just as determined as her predecessor to make Christmas the best it can be. She's really looking forward to getting through the Christmas season and then having a big party with all of her friends. <color=#ef9843>But the Christmas cleanup is looking like it will stand in her way this year...</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907493+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907493+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201201"
+        ],
+        "generation": 0
+      },
+      "name": "Miss Santa",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2012",
+        "name": "Noel Heart",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "Restores 14% HP to Phantasma team members at the start of each wave.",
+          "id": "201301",
+          "name": "Pure Heart",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 1,
+                "scale": 0.0,
+                "type": "HEAL",
+                "unit": "percent",
+                "value": 14.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "HP<4.0%,0.0%>",
+          "id": "201301",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Only children with pure hearts may touch my horn.\"</color><br/>A mythical creature called upon to assist with the sacred Christmas celebrations. Few are ever allowed to touch her horn, but, this time, all of the children had such pure hearts that everyone was given the chance. <color=#ef9843>One would think the Unicorn would be put off by all of this contact, but, surprisingly, she didn't seem to be totally adverse to it. Apparently, she likes children. Who knew?</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908677+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908677+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201301"
+        ],
+        "generation": 0
+      },
+      "name": "Unicorn [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Restores {value} HP to all allies.",
+        "id": "2013",
+        "name": "Radiant Spirit",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 650.0,
+            "scale": 22.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "ally",
+            "type": "ally"
+          }
+        },
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "Increases 35% of skill DMG of Phantasma team members.",
+          "id": "201401",
+          "name": "Through Wind and Snow",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 35.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "Increases 40% of Crit Rate and increases 20% of battle reward drop rate.",
+          "id": "201402",
+          "name": "Best Partner",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "ITEM",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201401",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Are you all set? You are? Then let's go!\"</color><br/>A ghost who can be seen flying through the sky with Santa on December nights. She's known the current Claus, Miss Santa, for a long time, and prides herself on their good working relationship. The great thing about Holly is that she'll work under any conditions, suffering any hardship without complaint. <color=#ef9843>All she cares about is making children the world over smile.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909316+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909316+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201401"
+        ],
+        "generation": 0
+      },
+      "name": "Holly the Reindeer",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Causa {value} de daño a los 3 rivales con más ATQ.",
+        "id": "2014",
+        "name": "Dynamic Delivery",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 800.0,
+            "scale": 23.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1255,
+          "slvup": 40,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "Skill attacks have 50% chances of inflicting Burn.",
+          "id": "201501",
+          "name": "Myth Made Real",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 5,
+                "proc_rate": 50.0,
+                "scale": 0.0,
+                "type": "BURN",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "Reduces 40% of DMG taken, increases 60% of Crit DMG and slowly restores HP over time when HP is 1/2 or below.",
+          "id": "201502",
+          "name": "Twelve Zodiac",
+          "parsed": {
+            "conditions": {
+              "hpp_threshold": 50.0,
+              "hpp_type": "hpp_in"
+            },
+            "effects": [
+              {
+                "duration": 5,
+                "scale": 0.0,
+                "type": "HEAL_DOT",
+                "unit": "percent",
+                "value": 10.0
+              },
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "201501",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Ssssss! Ssssss! Sssss!\"</color><br/>An incarnation of the Mizunotomi serpent of Chinese astrology. He is the embodiment of a fantasy, an exaggerated image of what people believe the astrological symbol to be like. He has been brought magically to life and emerged into our world. <color=#ef9843>This extraordinary manner of coming into being could only be possible for a figure of the zodiac.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909004+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909004+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201501"
+        ],
+        "generation": 0
+      },
+      "name": "Mizunotomi",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Deals {value} DMG to 3 enemy (melee priority). Target take {delay1} more DMG for a limited time.",
+        "id": "2015",
+        "name": "Serpent Interference",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.29,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -10.0
+            }
+          ],
+          "immediate": {
+            "base": 630.0,
+            "scale": 18.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 1406,
+          "slvup": 48,
+          "target": {
+            "count": 3,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": []
+    },
     "2016": {
       "abilities": [
         {
@@ -81551,7 +82825,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -81568,7 +82842,7 @@
             {
               "currency": "gApple",
               "end": "2027-01-31 23:59:59",
-              "is_current": false,
+              "is_current": true,
               "limit": 0,
               "price": 65,
               "start": "2026-12-01 00:00:00"
@@ -81699,6 +82973,345 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "Sube enormemente el daño de destrezas.",
+          "id": "201701",
+          "name": "Mature Daemon",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 30.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "Otorga alguna probabilidad de envenenar a los rivales al iniciar una ronda.",
+          "id": "201702",
+          "name": "Hearth Embers",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "proc_rate": 25.0,
+                "scale": 0.0,
+                "type": "FROZEN",
+                "unit": "flat",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "enemy",
+              "type": "enemy"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201701",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"I was told this was just going to be simple guard duty. Ah, well...\"</color><br/>The ghost of a witch from Italian folklore. She is trying to create the new category of \"mature ghost\" by intentionally putting on the air of a gentle, mild-mannered old woman. <color=#ef9843>But she really doesn't need to go to all that trouble, because she is already considered to be over the hill by the other ghosts, to whom she gives advice.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.911242+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.911242+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201701"
+        ],
+        "generation": 0
+      },
+      "name": "Befana",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Causa {value} de daño al objetivo actual, con {probability} de congelarlos.",
+        "id": "2017",
+        "name": "Witchy Whisperings",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 949.0,
+            "scale": 28.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 3245,
+          "slvup": 45,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "Increases 14% of DMG dealt and 7% of max HP.(only take effect once to the team)",
+          "id": "201801",
+          "name": "Minor Heal",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 14.0
+              },
+              {
+                "scale": 0.0,
+                "type": "HP",
+                "unit": "percent",
+                "value": 7.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "201801",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Everybody, clear out of the way! Look out!\"</color><br/>A young witch who is a bit of a klutz. Her specialties are flying through the air and minor healing spells. She's particularly confident about her broom spells, and can often be seen hurling her broom around while mouthing short incantations. A devoted follower of others by nature, she likes to get famous ghosts to sign her broom. She claims her most valuable autograph so far is that of a T-rex. <color=#ef9843>(She was probably swindled on that one, but who has the heart to tell her?)</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908377+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908377+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201801"
+        ],
+        "generation": 0
+      },
+      "name": "Little Witch [Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2018",
+        "name": "Witch's Broom",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type": 4,
         "type_name": "Assist"
@@ -81899,6 +83512,893 @@
         "171",
         "286"
       ]
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "All allies take 5% less DMG.(only take effect once to the team)",
+          "id": "202001",
+          "name": "Every Second Counts",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "bonus_percent": 3.0,
+          "effect": "NORM_ATK<3.0%,0.0%>",
+          "id": "202001",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"A deadline is a deadline! I won't listen to any excuses!\"</color><br/>Because time is always on her mind, she really can't stand anyone who is late. If anyone dares to cross her, she teaches them a violent lesson on punctuality. Oddly enough, if a friend asks her to do them a favor, she doesn't have any compunction at all about arriving late, however. <color=#ef9843>She's hard on others but easy on herself, and that's why she doesn't have many friends.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908087+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908087+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202001"
+        ],
+        "generation": 0
+      },
+      "name": "Mechanical Orange",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2020",
+        "name": "Clockwork",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -4.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -100.0
+            }
+          ],
+          "ml": 50,
+          "slv1": 400,
+          "slvup": 16,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "Increases 25% of Crit DMG by the 2 allies with the highest ATK at the start of every wave.",
+          "id": "202101",
+          "name": "Third Eggplant",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 25.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "Increases 40% of DMG of all allies at the start of final wave.",
+          "id": "202102",
+          "name": "New Year's Good Omen",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 40.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "202101",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Hee hee! I finally got over my eggplant issues!\"</color><br/>In Japan, dreaming of eggplants on New Year's Eve is considered lucky. In Lunar Hare's dream, she conquered her aversion to the vegetable and even incorporated it into her outfit. Sadly, though, it was only a dream, and she is still just as icked out by eggplant as ever. In fairness, she IS allergic to it, so I guess it can't be helped... <color=#ef9843>But maybe she'll have better luck in the New Year?</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910942+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910942+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202101"
+        ],
+        "generation": 0
+      },
+      "name": "Lunar Hare [Eggplant]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Deals {value} DMG to the 3 enemies with the highest ATK. Target deals {delay1} less DMG for a limited time.",
+        "id": "2021",
+        "name": "Fanciful Sorcery",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.58,
+              "type": "ATK",
+              "unit": "percent",
+              "value": -20.0
+            }
+          ],
+          "immediate": {
+            "base": 1000.0,
+            "scale": 29.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1935,
+          "slvup": 51,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "Sube 15 niveles con otro miembro de Shinsengumi en el equipo.",
+          "id": "202201",
+          "name": "First Mt. Fuji",
+          "parsed": {
+            "conditions": {
+              "mns_ids": [
+                "73",
+                "114",
+                "172",
+                "193",
+                "281",
+                "301",
+                "341",
+                "476",
+                "1498"
+              ],
+              "mns_type": "OR"
+            },
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "LEVEL",
+                "unit": "flat",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [
+            "73",
+            "114",
+            "172",
+            "193",
+            "281",
+            "301",
+            "341",
+            "476",
+            "1498"
+          ],
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "Increases 60% of Crit Rate and 60% Crit DMG at the start of the final wave.",
+          "id": "202202",
+          "name": "Five Swords Under Heaven",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 60.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "202201",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Let's make this another great year (mumble, mumble)... Zzz...\"</color><br/>In Japan, dreaming of Mt. Fuji on New Year's Eve is considered lucky. In Dojigiri's dream, she greeted her friends under a clear winter sky, with Mt. Fuji in the distance. She can hardly contain her excitement at this auspicious start to the new year: <color=#ef9843>\"Something big is going to happen this year. I can just feel it!\"</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909952+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909952+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202201"
+        ],
+        "generation": 0
+      },
+      "name": "Dojigiri [Mt. Fuji]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Causa {value} de daño al rival con más PS. Los objetivos sufren un +{delay1} de daño temporalmente.",
+        "id": "2022",
+        "name": "Eternal Flash 1",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.72,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -25.0
+            }
+          ],
+          "immediate": {
+            "base": 2100.0,
+            "scale": 61.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 2705,
+          "slvup": 79,
+          "target": {
+            "count": 1,
+            "filter": "max_hp",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": [
+        "73",
+        "114",
+        "172",
+        "193",
+        "281",
+        "301",
+        "341",
+        "476",
+        "1498"
+      ]
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "Increases 50% of DMG dealt.(only take effect once to the team)",
+          "id": "202301",
+          "name": "Second Hawk",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 50.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "Increases 15% of battle time limit. (only take effect once to the team)",
+          "id": "202302",
+          "name": "Soaring Hawk Wings",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "TIME",
+                "unit": "percent",
+                "value": 15.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "bonus_percent": 7.000000000000001,
+          "effect": "NORM_ATK<7.0%,0.0%>",
+          "id": "202301",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"Oh! An adventure in the sky! How curious!\"</color><br/>In Japan, dreaming of a hawk on New Year's Eve is considered lucky. In Alice's dream, she became a soaring hawk and flew around the world on a journey filled with adventure. She thought she would enjoy flying, but she reports that the sense of floating unfettered by gravity actually made her feel nauseous. <color=#ef9843>It seems Alice could have an exciting adventure just about anywhere...</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910250+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910250+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202301"
+        ],
+        "generation": 0
+      },
+      "name": "Alice [Hawk]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2023",
+        "name": "Beyond the Blue Sky",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -6.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -200.0
+            }
+          ],
+          "ml": 70,
+          "slv1": 800,
+          "slvup": 23,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "Increases the number of soulstones received from battle by 23%.(only take effect once to the team)",
+          "id": "202401",
+          "name": "Gilded Splendor",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "COIN",
+                "unit": "percent",
+                "value": 23.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "202401",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>\"The New Year has arrived. I must begin the preparations...\"</color><br/>As Ohina's personal carer, the New Year is anything but peaceful for Kin Byobu. That's because he must start getting ready during this time for the great festival in March. <color=#ef9843>He hopes Ohina and Odairi's banquet will go off without a hitch this year, but he has a bad premonition.</color>",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907777+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907777+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202401"
+        ],
+        "generation": 0
+      },
+      "name": "Kin Byobu [New Year]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "Can be used as bond and in guild conquest.",
+        "id": "2024",
+        "name": "New Year's Hues",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
     },
     "203": {
       "abilities": [
@@ -120733,7 +123233,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -120821,12 +123321,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.497938+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.258888+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.599284+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "361",
       "image_urls": {
@@ -130541,7 +133052,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -130614,12 +133125,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.507450+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.351331+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.694277+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "411",
       "image_urls": {
@@ -138037,7 +140559,7 @@
       "abilities": [],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -138136,12 +140658,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.436288+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.708830+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.040375+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "45",
       "image_urls": {
@@ -143565,7 +146098,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -143661,12 +146194,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.521513+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.477125+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.821123+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "478",
       "image_urls": {
@@ -188550,7 +191094,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188665,12 +191209,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.893017+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.250851+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "700",
       "image_urls": {
@@ -188774,7 +191329,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188889,12 +191444,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.894931+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.252872+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "701",
       "image_urls": {
@@ -188998,7 +191564,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -189113,12 +191679,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.896857+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.255107+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "702",
       "image_urls": {
@@ -207032,6 +209609,6 @@
     }
   },
   "locale": "es_ES",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }

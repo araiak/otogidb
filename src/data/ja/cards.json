@@ -23629,7 +23629,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -23646,7 +23646,7 @@
             {
               "currency": "gApple",
               "end": "2026-11-30 23:59:59",
-              "is_current": true,
+              "is_current": false,
               "limit": 0,
               "price": 65,
               "start": "2026-10-01 00:00:00"
@@ -38655,7 +38655,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -38743,12 +38743,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.892254+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.227040+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "159",
       "image_urls": {
@@ -39210,7 +39221,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -39290,12 +39301,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.460313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.894155+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.228946+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "160",
       "image_urls": {
@@ -41459,7 +41481,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -41539,12 +41561,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.461313+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.895949+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.230745+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "161",
       "image_urls": {
@@ -52036,7 +52069,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -52135,12 +52168,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.462312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.911769+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.247577+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "170",
       "image_urls": {
@@ -64283,7 +64327,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64295,7 +64339,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -64695,7 +64739,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -64707,28 +64751,28 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -64741,7 +64785,7 @@
               "floors": [
                 16
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65021,7 +65065,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65033,7 +65077,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65045,7 +65089,7 @@
               "floors": [
                 80
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -65256,7 +65300,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65268,7 +65312,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -65543,7 +65587,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -65555,42 +65599,42 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 5,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 4,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 3,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             }
@@ -66013,7 +66057,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66025,49 +66069,49 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66080,7 +66124,7 @@
               "floors": [
                 32
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66358,7 +66402,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66370,49 +66414,49 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "4"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "5"
             }
@@ -66425,7 +66469,7 @@
               "floors": [
                 48
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -66697,7 +66741,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66709,7 +66753,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66952,7 +66996,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -66964,7 +67008,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -66976,7 +67020,7 @@
               "floors": [
                 64
               ],
-              "is_current": true
+              "is_current": false
             }
           ]
         },
@@ -67221,7 +67265,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67233,7 +67277,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67244,7 +67288,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67255,7 +67299,7 @@
           "featured_banners": [
             {
               "end": "2026-11-29 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 100,
               "start": "2026-11-25 15:00:00"
             }
@@ -67515,7 +67559,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67527,7 +67571,7 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [],
@@ -67538,7 +67582,7 @@
             {
               "currency": "gApple",
               "end": "2026-12-04 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "limit": 1,
               "price": 200,
               "start": "2026-11-25 15:00:00"
@@ -67981,7 +68025,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": true,
+        "currently_available": false,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -67993,56 +68037,56 @@
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true
+              "is_current": false
             }
           ],
           "reward_tiers": [
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 2,
               "tier": "1"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "2"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "3"
             },
             {
               "event_id": "189",
               "event_name": "天下一武具会",
-              "is_current": true,
+              "is_current": false,
               "quantity": 1,
               "tier": "1"
             }
@@ -69393,7 +69437,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -69465,12 +69509,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.431281+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.671651+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.002406+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "19",
       "image_urls": {
@@ -81387,6 +81442,155 @@
       },
       "synergies": []
     },
+    "2009": {
+      "abilities": [
+        {
+          "description": "特技の対象のクリティカルダメージ値が38%に増加（助っ人以外、味方陣容一回有効）",
+          "id": "200901",
+          "name": "招財進宝",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 8,
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 38.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102009",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "200901",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「めでたい竹で突けば、あなたも幸せに！今なら先着５名様無料！」</color><br/>門松の竹のあやかし。正月は猫と一緒にまったりするのが大好き。でも現ナマの方がもっと好き。お年玉を畳の上に並べてはニヤニヤするのがたまらない至福の時。<color=#ef9843>邪魔する者は竹でツンツン、チクチクしちゃうぞ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907171+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907171+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2009",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "200901"
+        ],
+        "generation": 0
+      },
+      "name": "門松 お竹",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2009",
+        "name": "そぎ落とし",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
     "201": {
       "abilities": [],
       "acquisition": {
@@ -81511,6 +81715,1076 @@
       },
       "synergies": []
     },
+    "2010": {
+      "abilities": [
+        {
+          "description": "怪異属性の味方式神のクリティカル率20%上昇",
+          "id": "201001",
+          "name": "特別ボディーガード",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 77
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、怪異属性の味方式神のダメージ値が10%増加",
+          "id": "201002",
+          "name": "一番のファン",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102010",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201001",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>「今回ばかりは、リミッターを外さなければなりませんね」</color><br/>用心棒として、大蛇討伐に参加していた管狐。陰陽寮経由ではなく、別ルートからの依頼だったようで、ミタマたちが居て、干されやしないかと内心ひやひやしていた。結局の所、管狐の活躍もあり無事クリスマス問題を解決したので、管狐の評価は上がった。なお、顔にはまったく出ていなかったが憧れていたサンタとの対面は本当に嬉しかったらしく、実はサインをもらおうと画策していた。後日、ミタマ経由でサンタガールのサイン色紙が送られた。<color=#ef9843>遅れてきたクリスマスプレゼントに小躍りしたのは内緒だ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909633+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909633+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2010",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201001"
+        ],
+        "generation": 0
+      },
+      "name": "管狐[本気]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "目の前の敵に{value}のダメージを与え、対象のすべてのバフ効果を解除する。",
+        "id": "2010",
+        "name": "幻惑曼珠沙華",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 1400.0,
+            "scale": 41.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1501,
+          "slvup": 44,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Dispel",
+          "Single"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4600,
+        "base_hp": 3600,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13800,
+        "max_hp": 10800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2011": {
+      "abilities": [
+        {
+          "description": "最も攻撃力が高い付喪属性の味方２体の与ダメージ値が45%増加",
+          "id": "201101",
+          "name": "商売繁盛",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 45.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Anima",
+            "Multi",
+            "DMG Boost"
+          ],
+          "unlock_level": 76
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、付喪属性の味方式神のクリティカル率10%上昇",
+          "id": "201102",
+          "name": "厳正無私",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 10.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<3>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Anima",
+            "AoE",
+            "Crit Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": true,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [
+            {
+              "end": "2026-12-19 15:00:00",
+              "is_current": true,
+              "pity": 100,
+              "start": "2026-12-09 15:00:00"
+            }
+          ],
+          "in_standard_pool": true,
+          "standard_pool_start": null
+        },
+        "sources": [
+          "gacha"
+        ],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102011",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "HP<5.0%,0.0%>",
+          "id": "201101",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>「ルールはルール。例外は認めませんから」</color><br/>福を招く、めでたい商売繁盛とされている守り駒のあやかし。凛とした出で立ちで大変真面目な性格。真面目すぎるがゆえ、おふざけやサボりを許さないという厳しさ満点。<color=#ef9843>その厳しさゆえに、正月の祭り事に関しては毎年要職に就いている。なんだかんだ言って、一生懸命な人たちには寛大な心を見せるのが、彼女の真骨頂かもしれない</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910588+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910588+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2011",
+      "image_urls": {
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/android/102011_77094e6494350ba50487cd8ba345572d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1796811418/otogi/cards_hd/102011_hd_7197883b81ee81962dfc8e5a137b8942.png"
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201101"
+        ],
+        "generation": 0
+      },
+      "name": "左馬 天童",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "最も攻撃力が高い味方２体のＨＰを{value}回復し、一時的に攻撃力を{delay1}上昇させる",
+        "id": "2011",
+        "name": "質実剛健",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": 0.87,
+              "type": "ATK",
+              "unit": "percent",
+              "value": 30.0
+            }
+          ],
+          "immediate": {
+            "base": 500.0,
+            "scale": 14.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 1618,
+          "slvup": 42,
+          "target": {
+            "count": 2,
+            "filter": "max_atk",
+            "side": "ally",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "Heal",
+          "Multi",
+          "DMG Boost"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 3665,
+        "base_hp": 4000,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11000,
+        "max_hp": 12000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2012": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、自身の与ダメージ値が8%増加（助っ人以外、味方陣容一回有効）",
+          "id": "201201",
+          "name": "クリスマスの祝福",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 8.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 73
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102012",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "SKILL_ATK<4.0%,0.0%>",
+          "id": "201201",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>「やばい！クリスマス終わらないんですけどー！」</color><br/>世界中の子供たちが待ちわびる、「サンタ」を襲名したあやかし。まだまだ経験は浅いが、クリスマスを最高のものにしたいという想いは先代には負けない。仲間と一緒にクリスマスを乗り切ることをとても楽しみにしており、クリスマス後の打ち上げがとても楽しみ。<color=#ef9843>だが、今回は片付けでそれどころではなかったようだ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907493+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907493+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2012",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201201"
+        ],
+        "generation": 0
+      },
+      "name": "サンタガール",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2012",
+        "name": "ホーリーナイトハート",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2013": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、怪異属性の味方式神全体のＨＰを14%回復",
+          "id": "201301",
+          "name": "清らかな心",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 1,
+                "scale": 0.0,
+                "type": "HEAL",
+                "unit": "percent",
+                "value": 14.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Heal"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102013",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "HP<4.0%,0.0%>",
+          "id": "201301",
+          "name": "",
+          "target_id": "",
+          "type": "HP"
+        }
+      ],
+      "description": "<color=#f4e48e>「ワタシの角に触れていいのは心が綺麗なコドモだけデス…」</color><br/>クリスマスという神聖な行事にお手伝いとしてよばれた一角獣。普段は角を触らせないのだが、今回は心が清らかな子供ばかり集まったので、みんな角を触って楽しんでいた。<color=#ef9843>一角獣は嫌がると思ったが、意外や意外に子供好きらしく、まんざらでもない表情をしていた</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908677+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908677+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2013",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201301"
+        ],
+        "generation": 0
+      },
+      "name": "一角獣[Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "味方全体のＨＰを{value}回復する",
+        "id": "2013",
+        "name": "光の心",
+        "parsed": {
+          "effects": [],
+          "immediate": {
+            "base": 650.0,
+            "scale": 22.0,
+            "type": "HEAL"
+          },
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "ally",
+            "type": "ally"
+          }
+        },
+        "tags": [
+          "Heal",
+          "AoE"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2230,
+        "base_hp": 2300,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 6700,
+        "max_hp": 6900,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 2300,
+        "type": 3,
+        "type_name": "Healer"
+      },
+      "synergies": []
+    },
+    "2014": {
+      "abilities": [
+        {
+          "description": "怪異属性の味方式神の特技ダメージ値が35%増加",
+          "id": "201401",
+          "name": "風雪無阻",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 35.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": "type<2>",
+              "side": "ally",
+              "type": "attribute"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "Phantasma",
+            "AoE",
+            "Skill DMG"
+          ],
+          "unlock_level": 78
+        },
+        {
+          "description": "クリティカル率が40%増加し、ボーナスのドロップ率が20%上昇",
+          "id": "201402",
+          "name": "最高の相棒",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "ITEM",
+                "unit": "percent",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Crit Rate",
+            "Drop Rate"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102014",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201401",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>「いるー？いるね！よーし、今いくよー！」</color><br/>サンタとともに１２月の夜空を所狭しと駆け回るあやかし。現在のサンタであるサンタガールとは長い付き合いであり、最高のパートナーであると自負している。どんな労働条件でも受け入れる所存とは彼女の弁。<color=#ef9843>なにより、子供たちの眩しい笑顔の為ならば、どんなにツライこともへっちゃらなようだ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909316+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909316+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2014",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201401"
+        ],
+        "generation": 0
+      },
+      "name": "ホーリーレインディア",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "最も攻撃力が高い敵３体に{value}のダメージを与え、対象を{probability}で凍結状態にする",
+        "id": "2014",
+        "name": "ハイパワーデリバリー",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 800.0,
+            "scale": 23.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1255,
+          "slvup": 40,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "Freeze",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4530,
+        "base_hp": 3100,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 13600,
+        "max_hp": 9300,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2015": {
+      "abilities": [
+        {
+          "description": "50%で特技の対象を火傷状態にする",
+          "id": "201501",
+          "name": "虚実顕現",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "duration": 5,
+                "proc_rate": 50.0,
+                "scale": 0.0,
+                "type": "BURN",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "attack_skill"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "On Skill",
+            "Burn"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "残ったHPが50％以下の時、被ダメージ値を40%に軽減し、ＨＰ自動回復（ゆっくり）、クリティカルダメージ値が60%増加",
+          "id": "201502",
+          "name": "十二支",
+          "parsed": {
+            "conditions": {
+              "hpp_threshold": 50.0,
+              "hpp_type": "hpp_in"
+            },
+            "effects": [
+              {
+                "duration": 5,
+                "scale": 0.0,
+                "type": "HEAL_DOT",
+                "unit": "percent",
+                "value": 10.0
+              },
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 40.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Conditional",
+            "Heal",
+            "DMG Reduction",
+            "Crit DMG"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102015",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "201501",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「シュルルルルルル～！」</color><br/>干支に名を連ねるミズノトミの想念体。ひらたく言えば妄想具現化。「こうだったらいいのに」という願いを極限まで膨らませたミズノトミの想いに対し、結界が答えたということらしい。<color=#ef9843>そんな芸当ができてしまうのも、干支という特別な存在だからこそなのかもしれない</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909004+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909004+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2015",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201501"
+        ],
+        "generation": 0
+      },
+      "name": "大白蛇ミズノトミ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "敵3体（近接型優先）に{value}のダメージを与え、対象の被ダメージ値を一時的に{delay1}増加させる",
+        "id": "2015",
+        "name": "大白蛇の邪魔",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.29,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -10.0
+            }
+          ],
+          "immediate": {
+            "base": 630.0,
+            "scale": 18.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 1406,
+          "slvup": 48,
+          "target": {
+            "count": 3,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 3830,
+        "base_hp": 4500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 11500,
+        "max_hp": 13500,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": []
+    },
     "2016": {
       "abilities": [
         {
@@ -81551,7 +82825,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -81568,7 +82842,7 @@
             {
               "currency": "gApple",
               "end": "2027-01-31 23:59:59",
-              "is_current": false,
+              "is_current": true,
               "limit": 0,
               "price": 65,
               "start": "2026-12-01 00:00:00"
@@ -81699,6 +82973,345 @@
         "max_hp": 8600,
         "max_level": 70,
         "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2017": {
+      "abilities": [
+        {
+          "description": "特技の威力が30%向上",
+          "id": "201701",
+          "name": "成熟妖怪",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SKILL_ATK",
+                "unit": "percent",
+                "value": 30.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Skill DMG"
+          ],
+          "unlock_level": 70
+        },
+        {
+          "description": "ＷＡＶＥ開始ごとに、25%で敵全体を凍結状態にする",
+          "id": "201702",
+          "name": "暖炉の炭火",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "proc_rate": 25.0,
+                "scale": 0.0,
+                "type": "FROZEN",
+                "unit": "flat",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "enemy",
+              "type": "enemy"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "AoE",
+            "Freeze"
+          ],
+          "unlock_level": 85
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102017",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "201701",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>「簡単な護衛任務と聞いていたんだな…仕方ない」</color><br/>イタリアに伝わる魔女のあやかし。彼女はしっとりとした雰囲気を意図的につくり出し、「オトナあやかし」というイチジャンルを築こうとしているらしい。<color=#ef9843>そんなことをしなくても、普段から多くのあやかしの相談に乗るなどして、オトナとして頼りにされてはいるのだが</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.911242+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.911242+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2017",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201701"
+        ],
+        "generation": 0
+      },
+      "name": "ベファーナ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "目の前の対象に{value}のダメージを与え、対象を{probability}で凍結状態にする",
+        "id": "2017",
+        "name": "魔女の囁き",
+        "parsed": {
+          "effects": [
+            {
+              "scale": 0.0,
+              "type": "FROZEN",
+              "unit": "flat",
+              "value": 5.0
+            }
+          ],
+          "immediate": {
+            "base": 949.0,
+            "scale": 28.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 3245,
+          "slvup": 45,
+          "target": {
+            "count": 1,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "Freeze"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4130,
+        "base_hp": 3000,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 12400,
+        "max_hp": 9000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2018": {
+      "abilities": [
+        {
+          "description": "与ダメージ値が14%増加し、最大ＨＰを7%増加（助っ人以外、味方陣容一回有効）",
+          "id": "201801",
+          "name": "ミニヒール",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 14.0
+              },
+              {
+                "scale": 0.0,
+                "type": "HP",
+                "unit": "percent",
+                "value": 7.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost",
+            "Max HP"
+          ],
+          "unlock_level": 76
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102018",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "201801",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「みんなどいてどいて！危なーーい！」</color><br/>ほんのちょっとドジな魔女っ娘あやかし。空を飛ぶこととちょっとした回復魔法が得意。特に箒を使った魔法は自信があるようで、チチンプイプイと言いながら箒を投げたりする。みいちゃんはあちゃん根性満点で、ちょっと有名なあやかしがいると箒にサインを入れてもらっている。もっとも価値あるサインは、ティラノサウルスらしい。<color=#ef9843>絶対に騙されているとは思うが、そっとしておいている</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908377+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908377+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2018",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "201801"
+        ],
+        "generation": 0
+      },
+      "name": "リトルウィッチ[Xmas]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2018",
+        "name": "魔女の箒術",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
         "speed": 1300,
         "type": 4,
         "type_name": "Assist"
@@ -81899,6 +83512,893 @@
         "171",
         "286"
       ]
+    },
+    "2020": {
+      "abilities": [
+        {
+          "description": "味方式神の被ダメージを5%軽減（助っ人以外、味方陣容一回有効）",
+          "id": "202001",
+          "name": "一刻千金",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "SHIELD",
+                "unit": "percent",
+                "value": 5.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Team",
+            "AoE",
+            "DMG Reduction"
+          ],
+          "unlock_level": 63
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102020",
+      "bonds": [
+        {
+          "bonus_percent": 3.0,
+          "effect": "NORM_ATK<3.0%,0.0%>",
+          "id": "202001",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「締めきり厳守だ！言い訳はきかねえぞ！」</color><br/>常に時間のことばかり気にしてるため、時間を守れない人を極端に嫌う。それでも守れない人には暴力をもって厳しさを教え込む。だけど、人から頼まれごとすると平気で遅刻をしてくる自由なあやかし。<color=#ef9843>他人に厳しく自分に甘いので友達は少ない</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.908087+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.908087+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2020",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202001"
+        ],
+        "generation": 0
+      },
+      "name": "仕掛け時計オレンジ",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2020",
+        "name": "クロックワーク",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -4.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -100.0
+            }
+          ],
+          "ml": 50,
+          "slv1": 400,
+          "slvup": 16,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 1965,
+        "base_hp": 1500,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 5900,
+        "max_hp": 4500,
+        "max_level": 50,
+        "rarity": 3,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2021": {
+      "abilities": [
+        {
+          "description": "ＷＡＶＥ開始ごとに、最も攻撃力が高い味方２体のクリティカルダメージ値25%上昇",
+          "id": "202101",
+          "name": "三茄子",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 25.0
+              }
+            ],
+            "target": {
+              "count": 2,
+              "filter": "max_atk",
+              "side": "ally",
+              "type": "ranked"
+            },
+            "trigger": "entry_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Wave Start",
+            "Team",
+            "Multi",
+            "Crit DMG"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最終のＷＡＶＥに、味方式神全体のダメージ値が40%増加",
+          "id": "202102",
+          "name": "新春の吉兆",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 40.0
+              }
+            ],
+            "target": {
+              "count": 5,
+              "filter": null,
+              "side": "ally",
+              "type": "team"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Team",
+            "AoE",
+            "DMG Boost"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102021",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "SKILL_ATK<5.0%,0.0%>",
+          "id": "202101",
+          "name": "",
+          "target_id": "",
+          "type": "Skill"
+        }
+      ],
+      "description": "<color=#f4e48e>「ふふふ、茄子さえも乗り越えたわ！」</color><br/>新しい年を迎えた月のうさぎ姫。初夢は、大の苦手だった茄子を克服し、服装にまで取り入れた姿だった。まぁもちろんそれは夢なので、実際には茄子を見るだけで背筋がゾクゾクしてしまうことに変わりはない。食べたらお腹を壊してしまうのだから仕方がないのだが。<color=#ef9843>新しい一年で克服できると良いですね</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910942+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910942+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2021",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202101"
+        ],
+        "generation": 0
+      },
+      "name": "月のうさぎ姫[三茄子]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "最も攻撃力が高い敵３体に{value}のダメージを与え、対象の攻撃力を一時的に{delay1}低下させる",
+        "id": "2021",
+        "name": "夢想妖術",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.58,
+              "type": "ATK",
+              "unit": "percent",
+              "value": -20.0
+            }
+          ],
+          "immediate": {
+            "base": 1000.0,
+            "scale": 29.0,
+            "type": "ATK"
+          },
+          "ml": 70,
+          "slv1": 1935,
+          "slvup": 51,
+          "target": {
+            "count": 3,
+            "filter": "max_atk",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Multi",
+          "DMG Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 2,
+        "attribute_name": "Phantasma",
+        "base_atk": 4930,
+        "base_hp": 3265,
+        "cost": 1,
+        "crit": 2250,
+        "max_atk": 14800,
+        "max_hp": 9800,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 2,
+        "type_name": "Ranged"
+      },
+      "synergies": []
+    },
+    "2022": {
+      "abilities": [
+        {
+          "description": "「天下五剣」のいずれかと同じ陣容だと、自身のレベル＋20",
+          "id": "202201",
+          "name": "一富士",
+          "parsed": {
+            "conditions": {
+              "mns_ids": [
+                "73",
+                "114",
+                "172",
+                "193",
+                "281",
+                "301",
+                "341",
+                "476",
+                "1498"
+              ],
+              "mns_type": "OR"
+            },
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "LEVEL",
+                "unit": "flat",
+                "value": 20.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": true,
+          "synergy_partners": [
+            "73",
+            "114",
+            "172",
+            "193",
+            "281",
+            "301",
+            "341",
+            "476",
+            "1498"
+          ],
+          "tags": [
+            "Self",
+            "Level Boost"
+          ],
+          "unlock_level": 75
+        },
+        {
+          "description": "最終のＷＡＶＥに、自身のクリティカル率が60%増加、クリティカルダメージ値が60%に増加",
+          "id": "202202",
+          "name": "天下五剣",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "CHIT",
+                "unit": "percent",
+                "value": 60.0
+              },
+              {
+                "scale": 0.0,
+                "type": "CHIT_ATK",
+                "unit": "percent",
+                "value": 60.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "last_wave"
+          },
+          "stackable": true,
+          "synergy_partners": [],
+          "tags": [
+            "Final Wave",
+            "Self",
+            "Crit Rate",
+            "Crit DMG"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102022",
+      "bonds": [
+        {
+          "bonus_percent": 5.0,
+          "effect": "NORM_ATK<5.0%,0.0%>",
+          "id": "202201",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「今年も良き一年にしようではないか…ムニャムニャ」</color><br/>新しい年を迎えた童子切。初夢は、気持ち良い冬晴れの下、霊峰富士を望み、乾布摩擦をするところだったという。幸先の良いスタートにワクワクが止まらないらしい。<color=#ef9843>本人曰く、「今年はなにかが起こる気がする」そうだ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.909952+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.909952+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2022",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202201"
+        ],
+        "generation": 0
+      },
+      "name": "童子切[一富士]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "残ＨＰが最も高い敵１体に{value}のダメージを与え、対象の被ダメージ値を一時的に{delay1}増加させる",
+        "id": "2022",
+        "name": "不死の閃き・壱式",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -0.72,
+              "type": "SHIELD",
+              "unit": "percent",
+              "value": -25.0
+            }
+          ],
+          "immediate": {
+            "base": 2100.0,
+            "scale": 61.0,
+            "type": "ATK"
+          },
+          "ml": 60,
+          "slv1": 2705,
+          "slvup": 79,
+          "target": {
+            "count": 1,
+            "filter": "max_hp",
+            "side": "enemy",
+            "type": "ranked"
+          }
+        },
+        "tags": [
+          "DMG",
+          "Single",
+          "DMG Up"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 4900,
+        "base_hp": 3330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 14700,
+        "max_hp": 10000,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 1,
+        "type_name": "Melee"
+      },
+      "synergies": [
+        "73",
+        "114",
+        "172",
+        "193",
+        "281",
+        "301",
+        "341",
+        "476",
+        "1498"
+      ]
+    },
+    "2023": {
+      "abilities": [
+        {
+          "description": "与ダメージ値が50%増加（助っ人以外、味方陣容一回有効）",
+          "id": "202301",
+          "name": "二鷹",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "ATK",
+                "unit": "percent",
+                "value": 50.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "DMG Boost"
+          ],
+          "unlock_level": 80
+        },
+        {
+          "description": "戦闘制限時間15%延長（助っ人以外、味方陣容一回有効）",
+          "id": "202302",
+          "name": "翔鷹の翼",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "TIME",
+                "unit": "percent",
+                "value": 15.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Time Limit"
+          ],
+          "unlock_level": 90
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102023",
+      "bonds": [
+        {
+          "bonus_percent": 7.000000000000001,
+          "effect": "NORM_ATK<7.0%,0.0%>",
+          "id": "202301",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「空の冒険か、憧れちゃうな！」</color><br/>新しい年を迎えたアリス。初夢では天高く舞う鷹となって、世界中を旅したのだという。不思議には慣れているつもりだったが、重力に解き放たれた浮遊感は病みつきになりそうだ、とのこと。<color=#ef9843>彼女なら、空だって冒険の舞台にしてしまいそうだ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.910250+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.910250+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2023",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202301"
+        ],
+        "generation": 0
+      },
+      "name": "アリス[二鷹]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2023",
+        "name": "幻想超えし天穹",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -6.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -200.0
+            }
+          ],
+          "ml": 70,
+          "slv1": 800,
+          "slvup": 23,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 1,
+        "attribute_name": "Divina",
+        "base_atk": 4265,
+        "base_hp": 2865,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 12800,
+        "max_hp": 8600,
+        "max_level": 70,
+        "rarity": 5,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
+    },
+    "2024": {
+      "abilities": [
+        {
+          "description": "妖石清算ボーナス23%増加（助っ人以外、味方陣容一回有効）",
+          "id": "202401",
+          "name": "金碧輝煌",
+          "parsed": {
+            "conditions": {},
+            "effects": [
+              {
+                "scale": 0.0,
+                "type": "COIN",
+                "unit": "percent",
+                "value": 23.0
+              }
+            ],
+            "target": {
+              "count": 1,
+              "filter": null,
+              "side": "ally",
+              "type": "self"
+            },
+            "trigger": "entry"
+          },
+          "stackable": false,
+          "synergy_partners": [],
+          "tags": [
+            "Self",
+            "Soulstone Boost"
+          ],
+          "unlock_level": 80
+        }
+      ],
+      "acquisition": {
+        "auction": {
+          "available": false,
+          "price_max": null,
+          "price_min": null
+        },
+        "currently_available": false,
+        "daily": {
+          "available": false,
+          "battle_id": null,
+          "drop_rate": null,
+          "schedule": []
+        },
+        "event": {
+          "from_description": [],
+          "reward_tiers": [],
+          "tower_drops": []
+        },
+        "exchange": {
+          "entries": []
+        },
+        "gacha": {
+          "featured_banners": [],
+          "in_standard_pool": false,
+          "standard_pool_start": null
+        },
+        "sources": [],
+        "stock_level": "unavailable"
+      },
+      "asset_id": "102024",
+      "bonds": [
+        {
+          "bonus_percent": 4.0,
+          "effect": "NORM_ATK<4.0%,0.0%>",
+          "id": "202401",
+          "name": "",
+          "target_id": "",
+          "type": "Attack"
+        }
+      ],
+      "description": "<color=#f4e48e>「年が明けましたか、ではそろそろ準備を始めねば」</color><br/>おヒナ様の世話役である彼にとって、正月は安寧の時間ではない。３月に控えている一大イベントに向け、準備が佳境に差し掛かるからだ。<color=#ef9843>おヒナ様とお内裏さまの祝宴、今年は何のハプニングも起きずに粛々と進めば良いのだが、嫌な予感は止まらないようだ</color>。",
+      "gives_special_bond": false,
+      "history": {
+        "changelog": [],
+        "first_seen": "2026-12-09T10:17:00.907777+00:00",
+        "first_seen_version": "8844721",
+        "last_modified": "2026-12-09T10:17:00.907777+00:00",
+        "last_modified_version": "8844721"
+      },
+      "id": "2024",
+      "image_urls": {
+        "android": null,
+        "hd": null
+      },
+      "meta": {
+        "album": true,
+        "art_id": "",
+        "artist_name": null,
+        "artist_name_jp": null,
+        "cv_id": "",
+        "entanglement_ids": [
+          "202401"
+        ],
+        "generation": 0
+      },
+      "name": "金屏風[正月]",
+      "playable": true,
+      "receives_special_bond": false,
+      "skill": {
+        "description": "機関特務と協力関係に使用できる",
+        "id": "2024",
+        "name": "描かれし新年",
+        "parsed": {
+          "effects": [
+            {
+              "duration": 8,
+              "scale": -5.0,
+              "type": "DEFENSE",
+              "unit": "flat",
+              "value": -135.0
+            }
+          ],
+          "ml": 60,
+          "slv1": 540,
+          "slvup": 18,
+          "target": {
+            "count": 5,
+            "filter": null,
+            "side": "enemy",
+            "type": "enemy"
+          }
+        },
+        "tags": [
+          "AoE",
+          "DEF Down",
+          "Debuff"
+        ]
+      },
+      "stats": {
+        "attribute": 3,
+        "attribute_name": "Anima",
+        "base_atk": 2500,
+        "base_hp": 2330,
+        "cost": 1,
+        "crit": 750,
+        "max_atk": 7500,
+        "max_hp": 7000,
+        "max_level": 60,
+        "rarity": 4,
+        "speed": 1300,
+        "type": 4,
+        "type_name": "Assist"
+      },
+      "synergies": []
     },
     "203": {
       "abilities": [
@@ -120733,7 +123233,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -120821,12 +123321,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.497938+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.258888+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.599284+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "361",
       "image_urls": {
@@ -130541,7 +133052,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -130614,12 +133125,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.507450+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.351331+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.694277+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "411",
       "image_urls": {
@@ -138037,7 +140559,7 @@
       "abilities": [],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -138136,12 +140658,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.436288+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:30.708830+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.040375+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "45",
       "image_urls": {
@@ -143565,7 +146098,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -143661,12 +146194,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.521513+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.477125+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:16:59.821123+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "478",
       "image_urls": {
@@ -188550,7 +191094,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188665,12 +191209,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.893017+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.250851+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "700",
       "image_urls": {
@@ -188774,7 +191329,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -188889,12 +191444,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.894931+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.252872+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "701",
       "image_urls": {
@@ -188998,7 +191564,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-11-29 15:00:00",
           "is_time_limited": true,
@@ -189113,12 +191679,23 @@
             ],
             "date": "2026-11-25",
             "version": "8181c69"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-09",
+            "version": "8844721"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.565657+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-11-25T14:13:31.896857+00:00",
-        "last_modified_version": "8181c69"
+        "last_modified": "2026-12-09T10:17:00.255107+00:00",
+        "last_modified_version": "8844721"
       },
       "id": "702",
       "image_urls": {
@@ -207032,6 +209609,6 @@
     }
   },
   "locale": "ja_JP",
-  "total_cards": 1049,
-  "version": "6bf1838"
+  "total_cards": 1063,
+  "version": "8844721"
 }
