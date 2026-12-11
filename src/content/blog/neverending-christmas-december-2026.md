@@ -62,15 +62,15 @@ I doubt this gets fixed, since changing the order the game applies abilities in 
 
 ## 5★ Cards
 
-:card[2010] is another version of :card[1916] and similar to :card[1669].
+:card[2010] is another 20% crit Phantasma buffer, joining :card[1916] and :card[1669].  They're similar enough that you only really need one, so it comes down to which fits you best.
 
-| Card | Crit Rate | Extra | Skill |
-|---|---|---|---|
-| :card[2010] | 20% static | 10% DMG to phantasma per wave | 1 target moderate damage (dispel) |
-| :card[1916] | 20% static | 15% DMG to 2 random phantasma per wave | 2 target with damage amp |
-| :card[1669] | 25% final wave | 15% skill to phantasma per wave | AoE |
+| Card | Crit Rate | Extra | Skill | Best for |
+|---|---|---|---|---|
+| :card[2010] | 20% | 10% DMG to all Phantasma each wave | 1 target (dispel) | most reliable DMG buff |
+| :card[1916] | 20% | 15% DMG to 2 random Phantasma each wave | 2 target with damage amp | the damage amp |
+| :card[1669] | 25%, final wave | 15% skill DMG to all Phantasma each wave | AoE | world boss reserve |
 
-I think each has their niche.  :card[2010] is the most reliable %DMG buffer per wave, where :card[1916] buffs are more random but the damage amp can be useful and the damage is still competitive with :card[2010] even in single target.  :card[1669] is the best world boss reserve (and coming to auction soon), she just gives more crit and the skill damage is interchangeable with any of the other extra abilities.  She's also useful as a wave clearer but her crit is much less useful in that role.  There is probably some space to try and combine them, but their additional abilities are a bit too weak to justify it.  :card[2010] might have been a notable pick on her own, but with so many similar options you only really need one.  If you don't have or want to buy :card[1669] in auction, feel free to grab :card[2010] if you don't already have :card[1916].  Likely a LJS card, grab the mochi copy.  **Grab the mochi copy** — another 20% crit Phantasma buffer; skip it if you already have :card[1916] or plan to buy :card[1669].
+:card[1669] is the best world boss reserve and is coming to auction soon.  She's also a decent wave clearer, though her crit only lands in the final wave there.  :card[1916]'s buff is random, but the damage amp is useful and her damage is still competitive with :card[2010] even on a single target.  Combining them doesn't really pay, since their extra abilities are a bit too weak.  :card[2010] might have been a notable pick on her own, but if you don't have :card[1916] and don't want to buy :card[1669] in auction, grab the mochi copy.  She's likely a LJS card.  **Grab the mochi copy** — another 20% crit Phantasma buffer; skip it if you already have :card[1916] or plan to buy :card[1669].
 
 :card[2014] is a pretty decent support/wave clearer but she struggles to find a specific niche and does a little bit of everything.  But none of the pieces here are all that bad.  40% crit is nice for damage, 20% drop is nice for farming but not required anywhere, and the 3 target freeze skill is useful similar to :card[2248] for wave clearing but she needs external damage or progressive skill damage sources.  I don't think this is a card you reach for, but if you get a copy it's not bad.  **Not bad if you get a copy** — 40% crit, drop rate and a 3 target freeze, but no clear niche.
 
