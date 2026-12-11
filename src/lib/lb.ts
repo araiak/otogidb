@@ -74,7 +74,7 @@ export interface LevelStatOption {
 }
 
 /**
- * ATK/HP at LB0 max, MLB max, and MLB + level boosts (+5..+30).
+ * ATK/HP at LB0 max, MLB max, and MLB + level boosts (+5..+55).
  *
  * Boosts follow the game's LEVEL ability (mirrors otogi_sim/abilities.py
  * _apply_level_bonus): bonus = round(per-level slope x levels), uncapped, added
@@ -91,7 +91,7 @@ export function levelStatOptions(stats: MlbComputeInput): LevelStatOption[] {
     { label: `Lv ${lb0Max} (LB0)`, atk: stats.max_atk, hp: stats.max_hp },
     { label: `Lv ${mlbMax} (MLB)`, atk: mlb.mlb_atk, hp: mlb.mlb_hp },
   ];
-  for (let b = 5; b <= 30; b += 5) {
+  for (let b = 5; b <= 55; b += 5) {
     opts.push({
       label: `Lv ${mlbMax + b} (MLB +${b})`,
       atk: (Math.floor(mlb.mlb_atk / 10) + Math.round(atkSlope * b)) * 10,
