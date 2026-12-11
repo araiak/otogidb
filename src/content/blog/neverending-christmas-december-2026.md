@@ -65,6 +65,7 @@ I doubt this gets fixed, since changing the order the game applies abilities in 
 :card[2010] is another version of :card[1916] and similar to :card[1669].
 
 | Card | Crit Rate | Extra | Skill |
+|---|---|---|---|
 | :card[2010] | 20% static | 10% DMG to phantasma per wave | 1 target moderate damage (dispel) |
 | :card[1916] | 20% static | 15% DMG to 2 random phantasma per wave | 2 target with damage amp |
 | :card[1669] | 25% final wave | 15% skill to phantasma per wave | AoE |
