@@ -190,11 +190,12 @@ describe('substituteSkillTemplate', () => {
 });
 
 describe('levelStatOptions', () => {
-  it('lists LB0, MLB and MLB +5..+30 with the sim LEVEL-boost formula', () => {
+  it('lists LB0, MLB and MLB +5..+55 with the sim LEVEL-boost formula', () => {
     const opts = levelStatOptions(makeStats(5, 2830, 8500, 3265, 9800, 70));
     expect(opts.map(o => o.label)).toEqual([
       'Lv 70 (LB0)', 'Lv 90 (MLB)', 'Lv 95 (MLB +5)', 'Lv 100 (MLB +10)',
-      'Lv 105 (MLB +15)', 'Lv 110 (MLB +20)', 'Lv 115 (MLB +25)', 'Lv 120 (MLB +30)',
+      'Lv 105 (MLB +15)', 'Lv 110 (MLB +20)', 'Lv 115 (MLB +25)', 'Lv 120 (MLB +30)', 'Lv 125 (MLB +35)', 'Lv 130 (MLB +40)',
+      'Lv 135 (MLB +45)', 'Lv 140 (MLB +50)', 'Lv 145 (MLB +55)',
     ]);
     expect(opts[0]).toMatchObject({ atk: 8500, hp: 9800 });
     expect(opts[1]).toMatchObject({ atk: 10143, hp: 11694 });
