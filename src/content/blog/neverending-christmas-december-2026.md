@@ -62,7 +62,7 @@ I doubt this gets fixed, since changing the order the game applies abilities in 
 
 ## 5★ Cards
 
-:card[2010] is another 20% crit Phantasma buffer, joining :card[1916] and :card[1669].  They're similar enough that you only really need one, so it comes down to which fits you best.
+:card[2010] is another 20% crit Phantasma buffer, joining :card[1916] and :card[1669].  They're similar enough that I'd recommend just one.  You can run two to push crit toward the cap, but that costs a slot that could be adding other stats, and with diminishing returns it may not work out, so it mostly comes down to which one fits you best.
 
 | Card | Crit Rate | Extra | Skill | Best for |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ I doubt this gets fixed, since changing the order the game applies abilities in 
 | :card[1916] | 20% | 15% DMG to 2 random Phantasma each wave | 2 target with damage amp | the damage amp |
 | :card[1669] | 25%, final wave | 15% skill DMG to all Phantasma each wave | AoE | world boss reserve |
 
-:card[1669] is the best world boss reserve and is coming to auction soon.  She's also a decent wave clearer, though her crit only lands in the final wave there.  :card[1916]'s buff is random, but the damage amp is useful and her damage is still competitive with :card[2010] even on a single target.  Combining them doesn't really pay, since their extra abilities are a bit too weak.  :card[2010] might have been a notable pick on her own, but if you don't have :card[1916] and don't want to buy :card[1669] in auction, grab the mochi copy.  She's likely a LJS card.  **Grab the mochi copy** — another 20% crit Phantasma buffer; skip it if you already have :card[1916] or plan to buy :card[1669].
+:card[1669] is the best world boss reserve and is coming to auction soon.  She's also a decent wave clearer, though her crit only lands in the final wave there.  :card[1916]'s buff is random, but the damage amp is useful and her damage is still competitive with :card[2010] even on a single target.  Combining them doesn't really pay, since their extra abilities are a bit too weak.  :card[2010] might have been a notable pick on her own, and she can sit on the field next to a reserve :card[1669], so grab the mochi copy.  She's likely a LJS card.  **Grab the mochi copy** — another 20% crit Phantasma buffer; one is usually enough, but she can sit on the field next to a reserve :card[1669].
 
 :card[2014] is a pretty decent support/wave clearer but she struggles to find a specific niche and does a little bit of everything.  But none of the pieces here are all that bad.  40% crit is nice for damage, 20% drop is nice for farming but not required anywhere, and the 3 target freeze skill is useful similar to :card[2248] for wave clearing but she needs external damage or progressive skill damage sources.  I don't think this is a card you reach for, but if you get a copy it's not bad.  **Not bad if you get a copy** — 40% crit, drop rate and a 3 target freeze, but no clear niche.
 
@@ -101,7 +101,7 @@ Notable Picks:
 - :card[2022] — **Mochi copy** — a competitive Anima carry and 3rd attacker flex; hard to run alongside :card[1526], so best for Anima players without the :card[1526] pairing; don't count on a future Five Swords partner.
 
 5★ Cards:
-- :card[2010] — **Grab the mochi copy** — another 20% crit Phantasma buffer; skip it if you already have :card[1916] or plan to buy :card[1669].
+- :card[2010] — **Grab the mochi copy** — another 20% crit Phantasma buffer; one is usually enough, but she can sit on the field next to a reserve :card[1669].
 - :card[2014] — **Not bad if you get a copy** — 40% crit, drop rate and a 3 target freeze, but no clear niche.
 - :card[2015] — **Sell for :card[738]** — :card[738] is still the better cheap Phantasma tank; the burn and damage amp don't make up for low damage.
 - :card[2017] — **Cheap filler** — single target CC you'll need to line up; :card[1399] is the better Divina ranged CC option in auction for now.
