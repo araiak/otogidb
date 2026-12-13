@@ -38260,9 +38260,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 500,
+          "price_min": 30,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -38294,7 +38298,8 @@
           "standard_pool_start": null
         },
         "sources": [
-          "exchange"
+          "exchange",
+          "auction"
         ],
         "stock_level": "unavailable"
       },
@@ -38345,12 +38350,63 @@
             ],
             "date": "2026-03-27",
             "version": "d26cea5"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "auction",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 500,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 30,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-03-19T23:44:10.157640+00:00",
         "first_seen_version": "eaf7a7e",
-        "last_modified": "2026-03-27T07:17:57.948166+00:00",
-        "last_modified_version": "d26cea5"
+        "last_modified": "2026-12-13T18:21:55.527842+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1582",
       "image_urls": {
@@ -47220,17 +47276,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2026-12-18 15:00:00",
+          "is_time_limited": true,
+          "price_max": 50000,
+          "price_min": 500,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -47277,6 +47329,7 @@
         "sources": [
           "gacha",
           "exchange",
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -47378,12 +47431,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.3",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 50000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 500,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.301489+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.565516+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.559537+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1660",
       "image_urls": {
@@ -47487,17 +47596,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2026-12-18 15:00:00",
+          "is_time_limited": true,
+          "price_max": 50000,
+          "price_min": 500,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -47544,6 +47649,7 @@
         "sources": [
           "gacha",
           "exchange",
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -47645,12 +47751,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.3",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 50000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 500,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.301803+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.567100+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.561140+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1662",
       "image_urls": {
@@ -47754,17 +47916,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 5,
+          "price_min": 2,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -47805,6 +47963,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -47961,12 +48120,68 @@
             ],
             "date": "2026-06-27",
             "version": "5ff9a63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 5,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 2,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.302324+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-06-27T07:06:28.943550+00:00",
-        "last_modified_version": "5ff9a63"
+        "last_modified": "2026-12-13T18:21:55.564346+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1663",
       "image_urls": {
@@ -48069,17 +48284,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 50,
+          "price_min": 5,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -48121,6 +48332,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -48344,12 +48556,68 @@
             ],
             "date": "2026-06-27",
             "version": "5ff9a63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 50,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 5,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.302572+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-06-27T07:06:28.944718+00:00",
-        "last_modified_version": "5ff9a63"
+        "last_modified": "2026-12-13T18:21:55.565916+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1664",
       "image_urls": {
@@ -48452,17 +48720,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2026-12-18 15:00:00",
+          "is_time_limited": true,
+          "price_max": 50000,
+          "price_min": 500,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -48509,6 +48773,7 @@
         "sources": [
           "gacha",
           "exchange",
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -48610,12 +48875,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.3",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 50000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 500,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.302055+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.568645+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.562720+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1665",
       "image_urls": {
@@ -48937,17 +49258,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 500,
+          "price_min": 30,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -48990,6 +49307,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -49066,12 +49384,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 500,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 30,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.303091+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.575800+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.569241+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1667",
       "image_urls": {
@@ -49212,17 +49586,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2026-12-18 15:00:00",
+          "is_time_limited": true,
+          "price_max": 100000,
+          "price_min": 1000,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -49269,6 +49639,7 @@
         "sources": [
           "gacha",
           "exchange",
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -49370,12 +49741,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.3",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 100000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 1000,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.303885+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.581701+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.574567+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1668",
       "image_urls": {
@@ -49511,17 +49938,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2026-12-18 15:00:00",
+          "is_time_limited": true,
+          "price_max": 100000,
+          "price_min": 1000,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -49568,6 +49991,7 @@
         "sources": [
           "gacha",
           "exchange",
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -49669,12 +50093,68 @@
             ],
             "date": "2026-05-29",
             "version": "3c627c0"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.3",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 100000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 1000,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.304142+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-05-29T16:04:29.583531+00:00",
-        "last_modified_version": "3c627c0"
+        "last_modified": "2026-12-13T18:21:55.576421+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1669",
       "image_urls": {
@@ -50006,17 +50486,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 1000,
+          "price_min": 30,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -50045,6 +50521,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -50269,12 +50746,68 @@
             ],
             "date": "2026-06-27",
             "version": "5ff9a63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 1000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 30,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.303372+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-06-27T07:06:28.948333+00:00",
-        "last_modified_version": "5ff9a63"
+        "last_modified": "2026-12-13T18:21:55.570919+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1670",
       "image_urls": {
@@ -50576,17 +51109,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 1000,
+          "price_min": 30,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -50615,6 +51144,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -50795,12 +51325,68 @@
             ],
             "date": "2026-06-27",
             "version": "5ff9a63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 1000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 30,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.303627+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-06-27T07:06:28.949633+00:00",
-        "last_modified_version": "5ff9a63"
+        "last_modified": "2026-12-13T18:21:55.572743+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1672",
       "image_urls": {
@@ -50909,17 +51495,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-30",
-            "event_id": "180",
-            "event_name": "Dragon's Roar - Summer Breeze Superstar",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 50,
+          "price_min": 5,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -50961,6 +51543,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -51211,12 +51794,68 @@
             ],
             "date": "2026-06-27",
             "version": "5ff9a63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 50,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 5,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.302828+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-06-27T07:06:28.945867+00:00",
-        "last_modified_version": "5ff9a63"
+        "last_modified": "2026-12-13T18:21:55.567468+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "1673",
       "image_urls": {
@@ -184174,9 +184813,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -184246,11 +184885,28 @@
       "description": "<color=#f4e48e>“只要努力，梦想就一定会实现！”</color><br/><color=#ef9843>对工业革命有偌大贡献的伟大机械技师化身的妖怪。</color>对研究有热诚，在旅途中也会想出种种不同点子的工作狂。有只要想到什么就会作笔记的坏习惯。一旦着手开发，就会废寝忘食，一周都足不出户也是常有的事…如果要评价他，应该说他不只是单纯的天才，而是无论失败几次都能够继续挑战的天才。<br/><color=#f45d68>[活动]银河铁道与神袐的信号</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.271542+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.187974+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "665",
       "image_urls": {
@@ -184354,9 +185010,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -184426,11 +185082,28 @@
       "description": "<color=#f4e48e>“人只要有行动就一定会有轨迹……而预测那些轨迹则是我的工作……”</color><br/><color=#ef9843>侍奉酒吞童子的鬼化身的妖怪。</color>与其他的四天王相比个性比较安分，不常开口，就算开口也只会说最低限度的内容。比起个体的武力更重视解读多数人的行动，以鬼族而言，是少见的能够率领军队发挥力量的知性派。在推崇力量至上的鬼族中，只凭借智略就能位居酒吞四天王第一席这件事，也能显现她的实力深不可测。与茨木童子之间，因为某种兴趣相同，而有许多相处时间，因此被谣传为情侣关系，但好像被她果断地以“我对轻浮男没有兴趣……”，又好像没有这件事……<br/><color=#f45d68>[活动]银河铁道与神袐的信号</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.273627+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.189486+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "666",
       "image_urls": {
@@ -184533,9 +185206,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -184605,11 +185278,28 @@
       "description": "<color=#f4e48e>“我最近对节约很有兴趣唷！”</color><br/><color=#ef9843>从地球抵达最遥远距离的无人太空探测器化身的妖怪。</color>在无限扩张，空无一物的宇宙空间中独自一人前进的身影，与她被称为“旅人”的名号相符。只要与他人相遇就会很开心，但因为长期都独自一人，好像忘了说话的方法，要是越紧张就越会讲出方言，导致沟通起来更加困难。虽然在宇宙中也有众多妖怪，但偶然的相遇是非常少有的事情，所以她一定很孤单吧。与苏联卫星感情很好，但两人在这数十年来都没见到面。<br/><color=#f45d68>[活动]银河铁道与神袐的信号</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.275654+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.190957+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "667",
       "image_urls": {
@@ -185753,9 +186443,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -185825,11 +186515,28 @@
       "description": "<color=#f4e48e>“你说女人与铁道，要我选一个？　这可真是个难回答的问题啊……”</color><br/><color=#ef9843>酒吞童子的右腕。在鬼界中也算是满有名的妖怪。</color>虽然他是个有名的花花公子，曾对许多女人出手，但他意外地有作为“铁道宅”的这种狂热的一面。他非常钟爱铁道，喜欢搭火车旅行（旅轨）跟享受汽笛声与引擎驱动的声音（音轨）的心情，他有着不会输给任何人的自信……与一样都是铁道迷的星熊童子之间，有着超越男女的领域的灵魂联系，但彼此之间似乎恋爱情感。",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.558609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.288554+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.200175+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "673",
       "image_urls": {
@@ -185970,9 +186677,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -186042,11 +186749,28 @@
       "description": "<color=#f4e48e>“一切都在必然的流动当中……对……你也是……”</color><br/><color=#ef9843>1977年8月15日俄亥俄州立大学的电波望远镜所收到的电波信号所拟人化的存在。</color>通称“Wow! 信号”，就连是否是妖怪都不确定。对于这个个体的情报是几乎不存在的，只有数件被确认的目击事件，现在知道的就是每当她被目击的瞬间就是所有的时代的转捩点。虽然她的存在对人类而言究竟是敌是友也尚未清楚，唯一可以确定的是“时代会在她的出现的同时产生大幅度的变动”这件事。",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.558609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.291062+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.202166+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "674",
       "image_urls": {
@@ -186156,9 +186880,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-11-18 15:00:00",
+          "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -186220,11 +186944,28 @@
       "description": "<color=#f4e48e>“无论是谁只要做了最好的事情就是幸福的唷。”</color><br/><color=#ef9843>与琼凡尼一同在银河旅行的少女化身的妖怪。</color>个性上是喜欢社交又活泼的受欢迎优等生。她深富同理心，常常打从心底希望能够帮上谁的忙，拉着内向的琼凡尼持续旅行。但是，反过来说那也可说是她的赎罪，是对过去所犯下的过错寻求救赎的行动。虽然她感到与琼凡尼之间有着从内心深处的联系，但那感觉究竟从何而来，这点连她自己也不清楚。",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2026-12-18 15:00:00",
+                "old": "2025-11-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.559608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.293569+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-13T18:21:55.203698+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "675",
       "image_urls": {
@@ -203809,17 +204550,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "estimate": {
-            "confidence": "high",
-            "estimated_date": "2026-12-15",
-            "event_date": "2026-05-17",
-            "event_id": "181",
-            "event_name": "Guild Conquest ーYagyu no Odachiー",
-            "note": "Auctions typically start on the 15th, ~7 months after event"
-          },
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gApple",
+          "end_date": "",
+          "is_time_limited": false,
+          "price_max": 500,
+          "price_min": 30,
+          "start_date": ""
         },
         "currently_available": false,
         "daily": {
@@ -203848,6 +204585,7 @@
           "standard_pool_start": null
         },
         "sources": [
+          "auction",
           "event"
         ],
         "stock_level": "unavailable"
@@ -203923,12 +204661,68 @@
             ],
             "date": "2026-05-25",
             "version": "cbec7f5"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "auction",
+                "old": "event"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gApple",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": false,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 500,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 30,
+                "old": null
+              }
+            ],
+            "date": "2026-12-13",
+            "version": "8742735"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.573653+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-05-25T16:29:45.380039+00:00",
-        "last_modified_version": "cbec7f5"
+        "last_modified": "2026-12-13T18:21:55.320703+00:00",
+        "last_modified_version": "8742735"
       },
       "id": "747",
       "image_urls": {
@@ -209610,5 +210404,5 @@
   },
   "locale": "zh_CN",
   "total_cards": 1063,
-  "version": "8844721"
+  "version": "8742735"
 }
