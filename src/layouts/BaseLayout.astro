@@ -248,6 +248,34 @@ const maintenanceMsg = maintenanceMessages[currentLocale] ?? maintenanceMessages
       </script>
     )}
 
+    <!-- Stale-deploy recovery. HTML is cached with stale-while-revalidate (see
+         public/_headers), and each Cloudflare Pages deploy drops the previous
+         /_astro/*.js hashes, so a page served from cache after a deploy (or a tab
+         left open across one) fails to import its island chunks: Safari says
+         "Importing a module script failed", Chrome "Failed to fetch dynamically
+         imported module", Firefox "error loading dynamically imported module".
+         Reload once to pick up fresh HTML; the 10s guard stops a reload loop if
+         a chunk is genuinely missing. -->
+    <script is:inline>
+      (function () {
+        var KEY = 'otogidb:chunk-reload';
+        function recover(e) {
+          try {
+            var last = +sessionStorage.getItem(KEY) || 0;
+            if (Date.now() - last < 10000) return;
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch (_) { return; }
+          if (e && e.preventDefault) e.preventDefault();
+          location.reload();
+        }
+        window.addEventListener('vite:preloadError', recover);
+        window.addEventListener('unhandledrejection', function (e) {
+          var msg = (e.reason && e.reason.message) || String(e.reason || '');
+          if (/Importing a module script failed|Failed to fetch dynamically imported module|error loading dynamically imported module/i.test(msg)) recover(e);
+        });
+      })();
+    </script>
+
     <!-- PostHog Analytics (direct first, proxy fallback to reduce costs) -->
     <script is:inline>
       (function() {
