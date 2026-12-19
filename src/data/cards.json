@@ -6001,7 +6001,7 @@
         "daily": {
           "available": true,
           "battle_id": "13",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             1,
             4,
@@ -6040,11 +6040,23 @@
       "description": "<color=#f4e48e>\"I'm a man, okay? Get it right or pay the price!\"</color><br/><color=#ef9843>The spirit of the captain of the first unit of the Shinsengumi.</color> He died suddenly of natural causes, so he seems to have left behind a lot of regrets. As a result he tends to immediately notice and point out negative things. In winter he always catches whatever sickness is going around and sleeps a lot, so he and everyone who knows him acknowledge that he doesn't reach his true potential. He is sometimes bewildered at his own form. since it is a representation of how people imagine him to be.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.430277+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.020383+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.485017+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "13",
       "image_urls": {
@@ -14685,7 +14697,7 @@
         "daily": {
           "available": true,
           "battle_id": "14",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             2,
             5,
@@ -14724,11 +14736,23 @@
       "description": "<color=#f4e48e>\"Hey, you're really cute!\"</color><br/><color=#ef9843>The right hand man of Shuten Doji.</color> He is super friendly and has no dignity, in a good way. He's also known as <color=#ef9843>a playboy</color> who is constantly going after girls, which surprisingly doesn't seem to bother most people. So he has lots of connections, which might explain why he's so well liked in the first place. Deep down inside he's honest and hardworking.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.431281+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.021386+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.486650+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "14",
       "image_urls": {
@@ -26663,7 +26687,7 @@
         "daily": {
           "available": true,
           "battle_id": "15",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             3,
             6,
@@ -26702,11 +26726,23 @@
       "description": "<color=#f4e48e>\"S-so hungry tonight... Need food...\"</color><br/><color=#ef9843>The spirit of a sword that is considered as the demon sword. </color>By some mistake most of the legends about her have to do with being unlucky. She never wanted it to be like this... But since that is what everyone expects of her, she uses some kind of quasi-hypnotism to make herself into the demon sword she was meant to be. Apparently she has monster DNA in her.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.431281+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.023085+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.488261+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "15",
       "image_urls": {
@@ -47276,7 +47312,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -47487,12 +47523,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.301489+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-12-13T18:21:55.559537+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:12.179559+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1660",
       "image_urls": {
@@ -47596,7 +47643,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -47807,12 +47854,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.301803+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-12-13T18:21:55.561140+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:12.181535+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1662",
       "image_urls": {
@@ -48720,7 +48778,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -48931,12 +48989,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.302055+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-12-13T18:21:55.562720+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:12.183496+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1665",
       "image_urls": {
@@ -49586,7 +49655,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -49797,12 +49866,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.303885+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-12-13T18:21:55.574567+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:12.197570+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1668",
       "image_urls": {
@@ -49938,7 +50018,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -50149,12 +50229,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-05-21T02:58:50.304142+00:00",
         "first_seen_version": "082fbab",
-        "last_modified": "2026-12-13T18:21:55.576421+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:12.199835+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1669",
       "image_urls": {
@@ -65393,29 +65484,7 @@
               "is_current": false
             }
           ],
-          "reward_tiers": [
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "5"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "5"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "5"
-            }
-          ],
+          "reward_tiers": [],
           "tower_drops": [
             {
               "event_id": "189",
@@ -65547,12 +65616,56 @@
             ],
             "date": "2026-11-18",
             "version": "8642ee6"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "0 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                }
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-11-10T04:12:48.974392+00:00",
         "first_seen_version": "5b5e400",
-        "last_modified": "2026-11-18T04:57:44.862334+00:00",
-        "last_modified_version": "8642ee6"
+        "last_modified": "2026-12-19T07:06:12.351415+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1811",
       "image_urls": {
@@ -66241,43 +66354,7 @@
               "is_current": false
             }
           ],
-          "reward_tiers": [
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 5,
-              "tier": "1"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 4,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 3,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 2,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "4"
-            }
-          ],
+          "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
@@ -66397,12 +66474,78 @@
             ],
             "date": "2026-11-17",
             "version": "cf77c3c"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "0 items",
+                "old": "5 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 5,
+                  "tier": "1"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 4,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 3,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                }
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-11-10T04:12:48.975767+00:00",
         "first_seen_version": "5b5e400",
-        "last_modified": "2026-11-17T09:21:42.412631+00:00",
-        "last_modified_version": "cf77c3c"
+        "last_modified": "2026-12-19T07:06:12.363691+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1819",
       "image_urls": {
@@ -66711,50 +66854,7 @@
               "is_current": false
             }
           ],
-          "reward_tiers": [
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "1"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "4"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "4"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "5"
-            }
-          ],
+          "reward_tiers": [],
           "tower_drops": [
             {
               "event_id": "189",
@@ -66919,12 +67019,89 @@
             ],
             "date": "2026-11-18",
             "version": "8642ee6"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "0 items",
+                "old": "6 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                }
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-11-10T04:12:48.974616+00:00",
         "first_seen_version": "5b5e400",
-        "last_modified": "2026-11-18T04:57:44.864423+00:00",
-        "last_modified_version": "8642ee6"
+        "last_modified": "2026-12-19T07:06:12.353390+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1823",
       "image_urls": {
@@ -67056,50 +67233,7 @@
               "is_current": false
             }
           ],
-          "reward_tiers": [
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "1"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "4"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "5"
-            }
-          ],
+          "reward_tiers": [],
           "tower_drops": [
             {
               "event_id": "189",
@@ -67264,12 +67398,89 @@
             ],
             "date": "2026-11-18",
             "version": "8642ee6"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "0 items",
+                "old": "6 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                }
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-11-10T04:12:48.974825+00:00",
         "first_seen_version": "5b5e400",
-        "last_modified": "2026-11-18T04:57:44.866394+00:00",
-        "last_modified_version": "8642ee6"
+        "last_modified": "2026-12-19T07:06:12.355248+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1824",
       "image_urls": {
@@ -68679,57 +68890,7 @@
               "is_current": false
             }
           ],
-          "reward_tiers": [
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 2,
-              "tier": "1"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 2,
-              "tier": "1"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "2"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "3"
-            },
-            {
-              "event_id": "189",
-              "event_name": "Wondrous World of Weaponry",
-              "is_current": false,
-              "quantity": 1,
-              "tier": "1"
-            }
-          ],
+          "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
@@ -68871,12 +69032,100 @@
             ],
             "date": "2026-11-17",
             "version": "cf77c3c"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "0 items",
+                "old": "7 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "1"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "1"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                }
+              },
+              {
+                "field": "acquisition.event.reward_tiers.6",
+                "new": null,
+                "old": {
+                  "event_id": "189",
+                  "event_name": "Wondrous World of Weaponry",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                }
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2026-11-10T04:12:48.975506+00:00",
         "first_seen_version": "5b5e400",
-        "last_modified": "2026-11-17T09:21:42.408744+00:00",
-        "last_modified_version": "cf77c3c"
+        "last_modified": "2026-12-19T07:06:12.361547+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "1830",
       "image_urls": {
@@ -82118,10 +82367,18 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -82129,19 +82386,45 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-01-05 15:00:00",
+              "is_current": false,
+              "limit": 5,
+              "price": 35,
+              "start": "2026-12-31 15:00:00"
+            }
+          ]
         },
         "gacha": {
-          "featured_banners": [],
+          "featured_banners": [
+            {
+              "end": "2026-12-27 15:00:00",
+              "is_current": true,
+              "pity": 25,
+              "start": "2026-12-18 15:00:00"
+            }
+          ],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "gacha",
+          "exchange",
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102009",
@@ -82158,16 +82441,89 @@
       "description": "<color=#f4e48e>\"Want to get poked by my bamboo? It will bring you good fortune! I'm giving away free pokes to the first five lucky volunteers!\"</color><br/>The ghost of the bamboo part of a traditional Japanese New Year decoration. She loves to curl up with a cat and relax over the New Year holiday. But she likes getting cash even more. Nothing makes her more supremely happy than lining up and admiring all of her New Year tips. <color=#ef9843>And a sharp bamboo stick greets anyone who tries to take them away!</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2026-12-27 15:00:00",
+                  "is_current": true,
+                  "pity": 25,
+                  "start": "2026-12-18 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-01-05 15:00:00",
+                  "is_current": false,
+                  "limit": 5,
+                  "price": 35,
+                  "start": "2026-12-31 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.907171+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.907171+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.375805+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2009",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663957/otogi/android/102009_4f8b32a22b54c8180872eb363c310191.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663964/otogi/cards_hd/102009_hd_c56d1cd68096236acc327316ab9e3fc5.png"
       },
       "meta": {
         "album": true,
@@ -82425,6 +82781,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -82436,8 +82800,50 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
-          "reward_tiers": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
+          "reward_tiers": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 5,
+              "tier": "1"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 4,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 3,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 2,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "4"
+            }
+          ],
           "tower_drops": []
         },
         "exchange": {
@@ -82448,7 +82854,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102010",
@@ -82465,16 +82873,107 @@
       "description": "<color=#f4e48e>\"All right! I'm pulling out all the stops this time!\"</color><br/>Pipe Fox was called in as a special bodyguard in the battle against the giant serpents. But it wasn't through the Guild, so when he saw Sola and her master there, he felt a little unsure of his precise role in things. In the end, however, he was able to play his part and make a good impression, and the Christmas crisis was safely resolved. He didn't let it show at the time, but he was super-psyched to meet Miss Santa. He was just waiting for the right time to ask for her autograph. A few days later, with Sola's help, he received a signed, full-color glossy of Miss Santa. <color=#ef9843>Pipe Fox was so excited to get this special, albeit late, Christmas present, that he did a little happy dance on the spot.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "5 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 5,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 4,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 3,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.909633+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.909633+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.391142+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2010",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663954/otogi/android/102010_8ab704970c9eca10978d52b70ab4a720.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663968/otogi/cards_hd/102010_hd_b2dc6caf60bcc6114a30e6395041f7ad.png"
       },
       "meta": {
         "album": true,
@@ -82627,7 +83126,7 @@
           "featured_banners": [
             {
               "end": "2026-12-19 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 100,
               "start": "2026-12-09 15:00:00"
             }
@@ -82768,10 +83267,18 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -82779,19 +83286,45 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-01-05 15:00:00",
+              "is_current": false,
+              "limit": 5,
+              "price": 35,
+              "start": "2026-12-31 15:00:00"
+            }
+          ]
         },
         "gacha": {
-          "featured_banners": [],
+          "featured_banners": [
+            {
+              "end": "2026-12-27 15:00:00",
+              "is_current": true,
+              "pity": 25,
+              "start": "2026-12-18 15:00:00"
+            }
+          ],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "gacha",
+          "exchange",
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102012",
@@ -82808,16 +83341,89 @@
       "description": "<color=#f4e48e>\"This is not good! Not good, I tell you! Christmas will NEVER end at this rate!\"</color><br/>The ghost of the successor of Santa, a figure loved by children around the world. She hasn't been on the job very long, but she is just as determined as her predecessor to make Christmas the best it can be. She's really looking forward to getting through the Christmas season and then having a big party with all of her friends. <color=#ef9843>But the Christmas cleanup is looking like it will stand in her way this year...</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2026-12-27 15:00:00",
+                  "is_current": true,
+                  "pity": 25,
+                  "start": "2026-12-18 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-01-05 15:00:00",
+                  "is_current": false,
+                  "limit": 5,
+                  "price": 35,
+                  "start": "2026-12-31 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.907493+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.907493+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.377537+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2012",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663952/otogi/android/102012_9b4755139fc1a831f54d9e986c4d9f85.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663963/otogi/cards_hd/102012_hd_c3b6e8b48bbc16df29f1c9057b1e444f.png"
       },
       "meta": {
         "album": true,
@@ -82920,6 +83526,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -82931,9 +83545,71 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
-          "reward_tiers": [],
-          "tower_drops": []
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
+          "reward_tiers": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "1"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "4"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "5"
+            }
+          ],
+          "tower_drops": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "first_seen": "2026-12-19",
+              "floors": [
+                60,
+                70,
+                140,
+                180
+              ],
+              "is_current": false
+            }
+          ]
         },
         "exchange": {
           "entries": []
@@ -82943,7 +83619,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102013",
@@ -82960,16 +83638,139 @@
       "description": "<color=#f4e48e>\"Only children with pure hearts may touch my horn.\"</color><br/>A mythical creature called upon to assist with the sacred Christmas celebrations. Few are ever allowed to touch her horn, but, this time, all of the children had such pure hearts that everyone was given the chance. <color=#ef9843>One would think the Unicorn would be put off by all of this contact, but, surprisingly, she didn't seem to be totally adverse to it. Apparently, she likes children. Who knew?</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.tower_drops",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.tower_drops.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "first_seen": "2026-12-19",
+                  "floors": [
+                    60,
+                    70,
+                    140,
+                    180
+                  ],
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "6 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.908677+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.908677+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.384594+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2013",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663956/otogi/android/102013_e3aeb66a722d784df6917c7db453b23f.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663962/otogi/cards_hd/102013_hd_dad12f190bccaf4f458b962761a3d288.png"
       },
       "meta": {
         "album": true,
@@ -83103,6 +83904,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -83114,8 +83923,64 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
-          "reward_tiers": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
+          "reward_tiers": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 2,
+              "tier": "1"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 2,
+              "tier": "1"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "1"
+            }
+          ],
           "tower_drops": []
         },
         "exchange": {
@@ -83126,7 +83991,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102014",
@@ -83143,16 +84010,129 @@
       "description": "<color=#f4e48e>\"Are you all set? You are? Then let's go!\"</color><br/>A ghost who can be seen flying through the sky with Santa on December nights. She's known the current Claus, Miss Santa, for a long time, and prides herself on their good working relationship. The great thing about Holly is that she'll work under any conditions, suffering any hardship without complaint. <color=#ef9843>All she cares about is making children the world over smile.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "7 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 2,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.6",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.909316+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.909316+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.389045+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2014",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663955/otogi/android/102014_48be31f5b3a2a936513a3739b7d63a6c.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663968/otogi/cards_hd/102014_hd_7979193a3908fe2134e693845ef7b4ad.png"
       },
       "meta": {
         "album": true,
@@ -83307,6 +84287,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -83318,9 +84306,29 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
-          "tower_drops": []
+          "tower_drops": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "first_seen": "2026-12-19",
+              "floors": [
+                80,
+                100,
+                150,
+                175,
+                200
+              ],
+              "is_current": false
+            }
+          ]
         },
         "exchange": {
           "entries": []
@@ -83330,7 +84338,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102015",
@@ -83347,16 +84357,69 @@
       "description": "<color=#f4e48e>\"Ssssss! Ssssss! Sssss!\"</color><br/>An incarnation of the Mizunotomi serpent of Chinese astrology. He is the embodiment of a fantasy, an exaggerated image of what people believe the astrological symbol to be like. He has been brought magically to life and emerged into our world. <color=#ef9843>This extraordinary manner of coming into being could only be possible for a figure of the zodiac.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.tower_drops",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.tower_drops.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "first_seen": "2026-12-19",
+                  "floors": [
+                    80,
+                    100,
+                    150,
+                    175,
+                    200
+                  ],
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.909004+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.909004+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.386849+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2015",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663954/otogi/android/102015_003aca4a14f1be5a3f77e0ea40cfd40d.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663969/otogi/cards_hd/102015_hd_ec95f622a36b79d947b68470bcb6a98e.png"
       },
       "meta": {
         "album": true,
@@ -83702,14 +84765,25 @@
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-02-28 23:59:59",
+              "is_current": false,
+              "limit": 0,
+              "price": 65,
+              "start": "2027-01-01 00:00:00"
+            }
+          ]
         },
         "gacha": {
           "featured_banners": [],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "exchange"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102017",
@@ -83726,16 +84800,50 @@
       "description": "<color=#f4e48e>\"I was told this was just going to be simple guard duty. Ah, well...\"</color><br/>The ghost of a witch from Italian folklore. She is trying to create the new category of \"mature ghost\" by intentionally putting on the air of a gentle, mild-mannered old woman. <color=#ef9843>But she really doesn't need to go to all that trouble, because she is already considered to be over the hill by the other ghosts, to whom she gives advice.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-02-28 23:59:59",
+                  "is_current": false,
+                  "limit": 0,
+                  "price": 65,
+                  "start": "2027-01-01 00:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.911242+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.911242+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.402021+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2017",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663960/otogi/android/102017_7609911a166a70beb9bb6b6240f8aac6.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663969/otogi/cards_hd/102017_hd_1940c4f13806a119567edb58e86ee7dd.png"
       },
       "meta": {
         "album": true,
@@ -83845,6 +84953,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -83856,9 +84972,71 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
-          "reward_tiers": [],
-          "tower_drops": []
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
+          "reward_tiers": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "1"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "2"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "4"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "3"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "4"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "5"
+            }
+          ],
+          "tower_drops": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "first_seen": "2026-12-19",
+              "floors": [
+                40,
+                50,
+                120,
+                160
+              ],
+              "is_current": false
+            }
+          ]
         },
         "exchange": {
           "entries": []
@@ -83868,7 +85046,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102018",
@@ -83885,16 +85065,139 @@
       "description": "<color=#f4e48e>\"Everybody, clear out of the way! Look out!\"</color><br/>A young witch who is a bit of a klutz. Her specialties are flying through the air and minor healing spells. She's particularly confident about her broom spells, and can often be seen hurling her broom around while mouthing short incantations. A devoted follower of others by nature, she likes to get famous ghosts to sign her broom. She claims her most valuable autograph so far is that of a T-rex. <color=#ef9843>(She was probably swindled on that one, but who has the heart to tell her?)</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.tower_drops",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.tower_drops.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "first_seen": "2026-12-19",
+                  "floors": [
+                    40,
+                    50,
+                    120,
+                    160
+                  ],
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "6 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "1"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "2"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.3",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "3"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.4",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "4"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.5",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.908377+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.908377+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.382816+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2018",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663960/otogi/android/102018_2d62e2228b66af19a628b2bedaa5963c.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663966/otogi/cards_hd/102018_hd_440707842f62fdb0cd9494e33524ede6.png"
       },
       "meta": {
         "album": true,
@@ -84189,6 +85492,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -84200,9 +85511,49 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
-          "reward_tiers": [],
-          "tower_drops": []
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
+          "reward_tiers": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "5"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "5"
+            },
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false,
+              "quantity": 1,
+              "tier": "5"
+            }
+          ],
+          "tower_drops": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "first_seen": "2026-12-19",
+              "floors": [
+                10,
+                20,
+                30
+              ],
+              "is_current": false
+            }
+          ]
         },
         "exchange": {
           "entries": []
@@ -84212,7 +85563,9 @@
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102020",
@@ -84229,16 +85582,105 @@
       "description": "<color=#f4e48e>\"A deadline is a deadline! I won't listen to any excuses!\"</color><br/>Because time is always on her mind, she really can't stand anyone who is late. If anyone dares to cross her, she teaches them a violent lesson on punctuality. Oddly enough, if a friend asks her to do them a favor, she doesn't have any compunction at all about arriving late, however. <color=#ef9843>She's hard on others but easy on herself, and that's why she doesn't have many friends.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.tower_drops",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.tower_drops.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "first_seen": "2026-12-19",
+                  "floors": [
+                    10,
+                    20,
+                    30
+                  ],
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.reward_tiers.0",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.1",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.event.reward_tiers.2",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false,
+                  "quantity": 1,
+                  "tier": "5"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "event",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.908087+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.908087+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.380977+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2020",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663958/otogi/android/102020_ea5bd17cd9a10720dc2fbc3c05791803.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663965/otogi/cards_hd/102020_hd_34eae0e79cce0986fc6c08eb5272a3b9.png"
       },
       "meta": {
         "album": true,
@@ -84390,11 +85832,20 @@
           "entries": []
         },
         "gacha": {
-          "featured_banners": [],
-          "in_standard_pool": false,
-          "standard_pool_start": null
+          "featured_banners": [
+            {
+              "end": "2027-01-10 15:00:00",
+              "is_current": false,
+              "pity": 70,
+              "start": "2027-01-03 15:00:00"
+            }
+          ],
+          "in_standard_pool": true,
+          "standard_pool_start": "2027-01-03 15:00:00"
         },
-        "sources": [],
+        "sources": [
+          "gacha"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102021",
@@ -84411,16 +85862,58 @@
       "description": "<color=#f4e48e>\"Hee hee! I finally got over my eggplant issues!\"</color><br/>In Japan, dreaming of eggplants on New Year's Eve is considered lucky. In Lunar Hare's dream, she conquered her aversion to the vegetable and even incorporated it into her outfit. Sadly, though, it was only a dream, and she is still just as icked out by eggplant as ever. In fairness, she IS allergic to it, so I guess it can't be helped... <color=#ef9843>But maybe she'll have better luck in the New Year?</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2027-01-10 15:00:00",
+                  "is_current": false,
+                  "pity": 70,
+                  "start": "2027-01-03 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.standard_pool_start",
+                "new": "2027-01-03 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.in_standard_pool",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.910942+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.910942+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.399981+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2021",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663956/otogi/android/102021_9f5c977de6ee1cad1d9dcfe568289dcf.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663967/otogi/cards_hd/102021_hd_2b148fc92032faa9707c1f5053e95dd5.png"
       },
       "meta": {
         "album": true,
@@ -84586,6 +86079,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -84597,19 +86098,45 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-01-05 15:00:00",
+              "is_current": false,
+              "limit": 1,
+              "price": 140,
+              "start": "2026-12-27 15:00:00"
+            }
+          ]
         },
         "gacha": {
-          "featured_banners": [],
+          "featured_banners": [
+            {
+              "end": "2026-12-31 15:00:00",
+              "is_current": false,
+              "pity": 70,
+              "start": "2026-12-27 15:00:00"
+            }
+          ],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "gacha",
+          "exchange",
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102022",
@@ -84626,16 +86153,89 @@
       "description": "<color=#f4e48e>\"Let's make this another great year (mumble, mumble)... Zzz...\"</color><br/>In Japan, dreaming of Mt. Fuji on New Year's Eve is considered lucky. In Dojigiri's dream, she greeted her friends under a clear winter sky, with Mt. Fuji in the distance. She can hardly contain her excitement at this auspicious start to the new year: <color=#ef9843>\"Something big is going to happen this year. I can just feel it!\"</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2026-12-31 15:00:00",
+                  "is_current": false,
+                  "pity": 70,
+                  "start": "2026-12-27 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-01-05 15:00:00",
+                  "is_current": false,
+                  "limit": 1,
+                  "price": 140,
+                  "start": "2026-12-27 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.909952+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.909952+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.393674+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2022",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663953/otogi/android/102022_b0f3d0186181fad0349fd0e46712bc21.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663965/otogi/cards_hd/102022_hd_7ed9f0ac83926ada9546508422f2e8c0.png"
       },
       "meta": {
         "album": true,
@@ -84779,6 +86379,14 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
@@ -84790,19 +86398,45 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-01-05 15:00:00",
+              "is_current": false,
+              "limit": 1,
+              "price": 140,
+              "start": "2026-12-27 15:00:00"
+            }
+          ]
         },
         "gacha": {
-          "featured_banners": [],
+          "featured_banners": [
+            {
+              "end": "2027-01-03 15:00:00",
+              "is_current": false,
+              "pity": 70,
+              "start": "2026-12-31 15:00:00"
+            }
+          ],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "gacha",
+          "exchange",
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102023",
@@ -84819,16 +86453,89 @@
       "description": "<color=#f4e48e>\"Oh! An adventure in the sky! How curious!\"</color><br/>In Japan, dreaming of a hawk on New Year's Eve is considered lucky. In Alice's dream, she became a soaring hawk and flew around the world on a journey filled with adventure. She thought she would enjoy flying, but she reports that the sense of floating unfettered by gravity actually made her feel nauseous. <color=#ef9843>It seems Alice could have an exciting adventure just about anywhere...</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2027-01-03 15:00:00",
+                  "is_current": false,
+                  "pity": 70,
+                  "start": "2026-12-31 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-01-05 15:00:00",
+                  "is_current": false,
+                  "limit": 1,
+                  "price": 140,
+                  "start": "2026-12-27 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.910250+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.910250+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.395682+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2023",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663958/otogi/android/102023_5decf958989483aaddb3c0081590cca3.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663961/otogi/cards_hd/102023_hd_d69a99666b9a01b5cc31fdd0ee7da994.png"
       },
       "meta": {
         "album": true,
@@ -84927,10 +86634,18 @@
       "acquisition": {
         "auction": {
           "available": false,
+          "estimate": {
+            "confidence": "high",
+            "estimated_date": "2027-07-15",
+            "event_date": "2026-12-23",
+            "event_id": "191",
+            "event_name": "Neverending Christmas",
+            "note": "Auctions typically start on the 15th, ~7 months after event"
+          },
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -84938,19 +86653,45 @@
           "schedule": []
         },
         "event": {
-          "from_description": [],
+          "from_description": [
+            {
+              "event_id": "191",
+              "event_name": "Neverending Christmas",
+              "is_current": false
+            }
+          ],
           "reward_tiers": [],
           "tower_drops": []
         },
         "exchange": {
-          "entries": []
+          "entries": [
+            {
+              "currency": "gApple",
+              "end": "2027-01-05 15:00:00",
+              "is_current": false,
+              "limit": 5,
+              "price": 35,
+              "start": "2026-12-31 15:00:00"
+            }
+          ]
         },
         "gacha": {
-          "featured_banners": [],
+          "featured_banners": [
+            {
+              "end": "2026-12-27 15:00:00",
+              "is_current": true,
+              "pity": 25,
+              "start": "2026-12-18 15:00:00"
+            }
+          ],
           "in_standard_pool": false,
           "standard_pool_start": null
         },
-        "sources": [],
+        "sources": [
+          "gacha",
+          "exchange",
+          "event"
+        ],
         "stock_level": "unavailable"
       },
       "asset_id": "102024",
@@ -84967,16 +86708,89 @@
       "description": "<color=#f4e48e>\"The New Year has arrived. I must begin the preparations...\"</color><br/>As Ohina's personal carer, the New Year is anything but peaceful for Kin Byobu. That's because he must start getting ready during this time for the great festival in March. <color=#ef9843>He hopes Ohina and Odairi's banquet will go off without a hitch this year, but he has a bad premonition.</color>",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.event.from_description",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.event.from_description.191",
+                "new": {
+                  "event_id": "191",
+                  "event_name": "Neverending Christmas",
+                  "is_current": false
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.gacha.featured_banners",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.gacha.featured_banners.0",
+                "new": {
+                  "end": "2026-12-27 15:00:00",
+                  "is_current": true,
+                  "pity": 25,
+                  "start": "2026-12-18 15:00:00"
+                },
+                "old": null
+              },
+              {
+                "field": "acquisition.sources",
+                "new": "3 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.sources.0",
+                "new": "gacha",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "exchange",
+                "old": null
+              },
+              {
+                "field": "acquisition.sources.2",
+                "new": "event",
+                "old": null
+              },
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "1 items",
+                "old": "0 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.0",
+                "new": {
+                  "currency": "gApple",
+                  "end": "2027-01-05 15:00:00",
+                  "is_current": false,
+                  "limit": 5,
+                  "price": 35,
+                  "start": "2026-12-31 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2026-12-09T10:17:00.907777+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-09T10:17:00.907777+00:00",
-        "last_modified_version": "8844721"
+        "last_modified": "2026-12-19T07:06:12.379259+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "2024",
       "image_urls": {
-        "android": null,
-        "hd": null
+        "android": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663952/otogi/android/102024_6502ba4b18a3c96aafef821c6b3fbcdc.png",
+        "hd": "https://res.cloudinary.com/dn3j8sqcc/image/upload/v1797663961/otogi/cards_hd/102024_hd_0052a7086138e0c9efeb78b56e4ffa06.png"
       },
       "meta": {
         "album": true,
@@ -91624,7 +93438,7 @@
         "daily": {
           "available": true,
           "battle_id": "106",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             6
           ]
@@ -91662,11 +93476,23 @@
       "description": "<color=#f4e48e>\"You mean there is someone stronger than me?\"</color><br/><color=#ef9843>A great hero known as one of the Four Heavenly Kings of Raiko who saved the capital from evil. </color>The spirit's trademark is his height. His reputation comes from his <color=#ef9843>superhuman strength</color>. He can wield a hundred class war axe with one hand. He was an orphan and grew up in the woods with animals. But his former home is now all gone, and his friends have migrated to other places.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.432280+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-15T14:47:12.717502+00:00",
-        "last_modified_version": "fa11c2b"
+        "last_modified": "2026-12-19T07:06:10.499741+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "22",
       "image_urls": {
@@ -110603,7 +112429,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -110640,6 +112466,14 @@
               "limit": 1,
               "price": 2000,
               "start": "2025-12-23 15:00:00"
+            },
+            {
+              "currency": "pvpPt",
+              "end": "2027-01-05 23:59:59",
+              "is_current": true,
+              "limit": 1,
+              "price": 2000,
+              "start": "2026-12-18 15:00:00"
             }
           ]
         },
@@ -110658,11 +112492,35 @@
       "description": "<color=#ef9843>Possesses the ability to tap into latent power.</color><br/>Filled with a peculiar energy that binds itself to the spirit essence of those who touch it, pushing their power to the next level. Use this orb when enhancing a daemon to <color=#ef9843>Limit Break</color> it.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "4 items",
+                "old": "3 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.3",
+                "new": {
+                  "currency": "pvpPt",
+                  "end": "2027-01-05 23:59:59",
+                  "is_current": true,
+                  "limit": 1,
+                  "price": 2000,
+                  "start": "2026-12-18 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.593678+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.774865+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:12.449140+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "30000",
       "image_urls": {
@@ -110707,7 +112565,7 @@
           "price_max": null,
           "price_min": null
         },
-        "currently_available": false,
+        "currently_available": true,
         "daily": {
           "available": false,
           "battle_id": null,
@@ -110728,6 +112586,14 @@
               "limit": 2,
               "price": 800,
               "start": ""
+            },
+            {
+              "currency": "pvpPt",
+              "end": "2027-01-05 23:59:59",
+              "is_current": true,
+              "limit": 1,
+              "price": 400,
+              "start": "2026-12-18 15:00:00"
             }
           ]
         },
@@ -110746,11 +112612,35 @@
       "description": "<color=#ef9843>Possesses the ability to tap into latent power.</color><br/>Filled with a peculiar energy that binds itself to the spirit essence of those who touch it, pushing their power to the next level. Use this orb when enhancing a daemon to <color=#ef9843>Limit Break</color> it.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.exchange.entries",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.exchange.entries.1",
+                "new": {
+                  "currency": "pvpPt",
+                  "end": "2027-01-05 23:59:59",
+                  "is_current": true,
+                  "limit": 1,
+                  "price": 400,
+                  "start": "2026-12-18 15:00:00"
+                },
+                "old": null
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.593678+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:58.775869+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:12.450200+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "30004",
       "image_urls": {
@@ -121645,7 +123535,7 @@
         "daily": {
           "available": true,
           "battle_id": "100",
-          "drop_rate": 6.0,
+          "drop_rate": 12.0,
           "schedule": [
             1,
             2,
@@ -121689,11 +123579,23 @@
       "description": "<color=#f4e48e>\"Heh, heh... No need to be afraid.\"</color><br/><color=#ef9843>The spirit of a knife made to cut through thick things. </color>Both a wandering chef and an assassin, her dishes have a unique and unusual taste... At least, it would be interesting if that were true. Actually, she is neither a chef nor an assassin.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 12.0,
+                "old": 6.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.434786+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.053190+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.517849+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "35",
       "image_urls": {
@@ -149062,7 +150964,7 @@
         "daily": {
           "available": true,
           "battle_id": "98",
-          "drop_rate": 6.0,
+          "drop_rate": 12.0,
           "schedule": []
         },
         "event": {
@@ -149098,11 +151000,23 @@
       "description": "<color=#f4e48e>\"Make fun of my size, will ya!\"</color><br/><color=#ef9843>A pint-sized spirit from the northern provinces.</color> Feisty with a capital \"F,\" he hunts opponents twice his size camouflaging himself in burdock leaves to get the jump on prey. He's somewhat of a burdock leaf connoisseur, in fact, and will talk the ears off anyone foolish enough to raise the subject.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 12.0,
+                "old": 6.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.436288+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.074263+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.537886+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "49",
       "image_urls": {
@@ -177822,7 +179736,7 @@
         "daily": {
           "available": true,
           "battle_id": "101",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             1
           ]
@@ -177860,11 +179774,23 @@
       "description": "<color=#f4e48e>\"Oh, stop being such a snivel baby!\"</color><br/><color=#ef9843>The spirit of a young girl who died before making her mark on the world.</color> Legend has it her final act was single-handedly stopping six trucks in a valiant effort to save a defenseless kitty from a flattened feline fate. True or not, it's certainly done wonders for her street cred.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.439291+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.094303+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.556282+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "63",
       "image_urls": {
@@ -184813,7 +186739,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -184901,12 +186827,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.187974+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.663079+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "665",
       "image_urls": {
@@ -185010,7 +186947,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -185098,12 +187035,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.189486+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.665057+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "666",
       "image_urls": {
@@ -185206,7 +187154,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -185294,12 +187242,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.557608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.190957+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.666978+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "667",
       "image_urls": {
@@ -185744,7 +187703,7 @@
         "daily": {
           "available": true,
           "battle_id": "103",
-          "drop_rate": 6.0,
+          "drop_rate": 12.0,
           "schedule": [
             3
           ]
@@ -185782,11 +187741,23 @@
       "description": "<color=#f4e48e>\"I'm baaaack!\"</color><br/><color=#ef9843>Captain of the famous black-painted American naval vessels that were the first to visit Japan's shores.</color> A dyed-in-the-wool Japanophile, he's been making the journey even more regularly since becoming A spirit. The locals used to call him a <color=#ef9843>demon</color>, a title he's taken to with strange enthusiasm—he rarely even leaves home without his comedy horn headband these days.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 12.0,
+                "old": 6.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.440292+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.100819+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.563281+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "67",
       "image_urls": {
@@ -186443,7 +188414,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -186531,12 +188502,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.558609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.200175+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.679241+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "673",
       "image_urls": {
@@ -186677,7 +188659,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -186765,12 +188747,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.558609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.202166+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.681655+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "674",
       "image_urls": {
@@ -186880,7 +188873,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-18 15:00:00",
           "is_time_limited": true,
@@ -186960,12 +188953,23 @@
             ],
             "date": "2026-12-13",
             "version": "8742735"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.559608+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-13T18:21:55.203698+00:00",
-        "last_modified_version": "8742735"
+        "last_modified": "2026-12-19T07:06:11.683528+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "675",
       "image_urls": {
@@ -191683,7 +193687,7 @@
         "daily": {
           "available": true,
           "battle_id": "105",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             5
           ]
@@ -191721,11 +193725,23 @@
       "description": "<color=#f4e48e>\"What am I drinking, you ask? Why, that'd be telling.\"</color><br/><color=#ef9843>A rare spirit said to produce rice wine with the mysterious ability to weaken demons.</color> Rumor has it the sake itself isn't what's magical, so much as the magic with which this skillful vintner imbues the mix. She's said to be particularly effective at expunging spells. Oh, and the \"S\" in her name stands for \"sake.\"",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.441293+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.104336+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.567537+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "70",
       "image_urls": {
@@ -193852,7 +195868,7 @@
         "daily": {
           "available": true,
           "battle_id": "104",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             4
           ]
@@ -193890,11 +195906,23 @@
       "description": "<color=#f4e48e>\"Pretty clothes make everything better!\"</color><br/>This <color=#ef9843>beautiful fairy queen</color> is crazy about fashion, and chooses her outfits for maximum compliment-receiving potential. Unsurprisingly, she lacks much in the way of inner confidence, and secretly worries that her passion for fashion might be a sign of some deeper-seated desire for approval.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.441293+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.106847+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.569240+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "71",
       "image_urls": {
@@ -198902,7 +200930,7 @@
         "daily": {
           "available": true,
           "battle_id": "107",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             7
           ]
@@ -198940,11 +200968,23 @@
       "description": "<color=#f4e48e>\"Heads up!\"</color><br/><color=#ef9843>Legendary blade that beheaded ruler of demons Shuten Doji.</color> Despite being feared by demons far and wide, Yasutsuna has an unlikely fan in Shuten Doji himself, who was drawn to her bloodlust to end his time as A spirit. Their bad blood forgotten, the two have since developed a deep connection, though some say that Yasutsuna is a sucker for her former enemy's capacity to empathize with the less fortunate.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.441293+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.110861+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.573442+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "73",
       "image_urls": {
@@ -205167,7 +207207,7 @@
         "daily": {
           "available": true,
           "battle_id": "102",
-          "drop_rate": 5.0,
+          "drop_rate": 10.0,
           "schedule": [
             2
           ]
@@ -205205,11 +207245,23 @@
       "description": "<color=#f4e48e>\"Me? A split personality? Get outta town!\"</color><br/><color=#ef9843>This Anima of a perfectly preserved pistol is no stranger to frontline action.</color> She might look sweet, but with a weapon in her hand this girl puts the \"miss\" in \"missile.\" Although lacking official training, she's a master in military affairs, and can go head to head with multiple trained soldiers and emerge with nary a scratch. Her only weak point is her slight lack in the stature department.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 10.0,
+                "old": 5.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.442293+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.114377+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-19T07:06:10.576452+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "75",
       "image_urls": {
@@ -207981,7 +210033,7 @@
         "daily": {
           "available": true,
           "battle_id": "99",
-          "drop_rate": 6.0,
+          "drop_rate": 12.0,
           "schedule": []
         },
         "event": {
@@ -208045,12 +210097,23 @@
             ],
             "date": "2026-02-25",
             "version": "ad1b1af"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.daily.drop_rate",
+                "new": 12.0,
+                "old": 6.0
+              }
+            ],
+            "date": "2026-12-19",
+            "version": "7fc2914"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.443291+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-15T14:47:12.789591+00:00",
-        "last_modified_version": "fa11c2b"
+        "last_modified": "2026-12-19T07:06:10.591312+00:00",
+        "last_modified_version": "7fc2914"
       },
       "id": "86",
       "image_urls": {
@@ -210403,5 +212466,5 @@
     }
   },
   "total_cards": 1063,
-  "version": "8742735"
+  "version": "7fc2914"
 }

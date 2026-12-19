@@ -1,18 +1,75 @@
 {
-  "generated_at": "2026-12-13T18:21:43Z",
-  "events": [],
+  "generated_at": "2026-12-19T07:05:16Z",
+  "events": [
+    {
+      "type": "conquest",
+      "event_id": "191",
+      "start": "2026-12-20T07:00:00Z",
+      "end": "2027-01-03T07:00:00Z",
+      "name": "Neverending Christmas",
+      "half": "2026-12-27T07:00:00Z",
+      "kill": "2027-01-05T07:00:00Z",
+      "boss_card": {
+        "id": "2015"
+      }
+    }
+  ],
   "banners": [
     {
       "type": "featured_banner",
-      "banner_id": "323",
-      "start": "2026-12-09T07:00:00Z",
-      "end": "2026-12-19T07:00:00Z",
+      "banner_id": "325",
+      "start": "2026-12-18T07:00:00Z",
+      "end": "2026-12-27T07:00:00Z",
       "cards": [
         {
-          "id": "2011"
+          "id": "2009"
+        },
+        {
+          "id": "2024"
+        },
+        {
+          "id": "2012"
         }
       ],
-      "pity_step": 100
+      "pity_step": 25
+    },
+    {
+      "type": "featured_banner",
+      "banner_id": "326",
+      "start": "2026-12-27T07:00:00Z",
+      "end": "2026-12-31T07:00:00Z",
+      "cards": [
+        {
+          "id": "2022"
+        }
+      ],
+      "pity_step": 70,
+      "group_id": "326"
+    },
+    {
+      "type": "featured_banner",
+      "banner_id": "327",
+      "start": "2026-12-31T07:00:00Z",
+      "end": "2027-01-03T07:00:00Z",
+      "cards": [
+        {
+          "id": "2023"
+        }
+      ],
+      "pity_step": 70,
+      "group_id": "326"
+    },
+    {
+      "type": "featured_banner",
+      "banner_id": "328",
+      "start": "2027-01-03T07:00:00Z",
+      "end": "2027-01-10T07:00:00Z",
+      "cards": [
+        {
+          "id": "2021"
+        }
+      ],
+      "pity_step": 70
     }
   ],
   "exchanges": [
@@ -43,6 +100,79 @@
       }
     },
     {
+      "type": "event_exchange",
+      "exchange_id": "2009",
+      "currency": "gApple",
+      "price": 35,
+      "limit": 5,
+      "start": "2026-12-31T07:00:00Z",
+      "end": "2027-01-05T07:00:00Z",
+      "card": {
+        "id": "2009"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "2012",
+      "currency": "gApple",
+      "price": 35,
+      "limit": 5,
+      "start": "2026-12-31T07:00:00Z",
+      "end": "2027-01-05T07:00:00Z",
+      "card": {
+        "id": "2012"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "2024",
+      "currency": "gApple",
+      "price": 35,
+      "limit": 5,
+      "start": "2026-12-31T07:00:00Z",
+      "end": "2027-01-05T07:00:00Z",
+      "card": {
+        "id": "2024"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "2022",
+      "currency": "gApple",
+      "price": 140,
+      "limit": 1,
+      "start": "2026-12-27T07:00:00Z",
+      "end": "2027-01-05T07:00:00Z",
+      "card": {
+        "id": "2022"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "2023",
+      "currency": "gApple",
+      "price": 140,
+      "limit": 1,
+      "start": "2026-12-27T07:00:00Z",
+      "end": "2027-01-05T07:00:00Z",
+      "card": {
+        "id": "2023"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "2017",
+      "currency": "gApple",
+      "price": 65,
+      "limit": 0,
+      "start": "2026-12-31T16:00:00Z",
+      "end": "2027-02-28T15:59:59Z",
+      "price_add": 15,
+      "card": {
+        "id": "2017"
+      }
+    },
+    {
       "type": "permanent_exchange",
       "exchange_id": "30000",
       "currency": "pvpPt",
@@ -53,11 +183,35 @@
       }
     },
     {
+      "type": "event_exchange",
+      "exchange_id": "300003",
+      "currency": "pvpPt",
+      "price": 2000,
+      "limit": 1,
+      "start": "2026-12-18T07:00:00Z",
+      "end": "2027-01-05T15:59:59Z",
+      "card": {
+        "id": "30000"
+      }
+    },
+    {
       "type": "permanent_exchange",
       "exchange_id": "30004",
       "currency": "pvpPt",
       "price": 800,
       "limit": 2,
+      "card": {
+        "id": "30004"
+      }
+    },
+    {
+      "type": "event_exchange",
+      "exchange_id": "300041",
+      "currency": "pvpPt",
+      "price": 400,
+      "limit": 1,
+      "start": "2026-12-18T07:00:00Z",
+      "end": "2027-01-05T15:59:59Z",
       "card": {
         "id": "30004"
       }
@@ -567,6 +721,12 @@
       "event_name": "Wondrous World of Weaponry",
       "event_date": "2026-11-18",
       "estimated_date": "2027-06-15"
+    },
+    {
+      "event_id": "191",
+      "event_name": "Neverending Christmas",
+      "event_date": "2026-12-23",
+      "estimated_date": "2027-07-15"
     }
   ]
 }
