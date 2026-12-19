@@ -60,6 +60,9 @@ export function getImageUrl(card: Card, variant: ImageVariant): string | null {
   // Try image_urls first (Cloudinary URLs from pipeline)
   const existingUrl = card.image_urls?.[variant];
   if (existingUrl) return existingUrl;
+  // An explicit null means the pipeline found no image (e.g. LB orbs, fodder): a
+  // constructed URL would 404 instead of falling back to the HD circle.
+  if (card.image_urls && variant in card.image_urls) return null;
 
   // Fallback: construct URL from asset_id if available
   if (card.asset_id) {
