@@ -266,6 +266,10 @@ const maintenanceMsg = maintenanceMessages[currentLocale] ?? maintenanceMessages
             sessionStorage.setItem(KEY, String(Date.now()));
           } catch (_) { return; }
           if (e && e.preventDefault) e.preventDefault();
+          // PostHog's own unhandledrejection listener still sees this error;
+          // before_send drops it while this flag is set. Errors that hit the
+          // 10s guard above are real missing chunks and still get reported.
+          window.__otogidbChunkReloading = true;
           location.reload();
         }
         window.addEventListener('vite:preloadError', recover);
@@ -314,6 +318,9 @@ const maintenanceMsg = maintenanceMessages[currentLocale] ?? maintenanceMessages
                 var value = ((list[i] && list[i].value) || '').trim();
                 if (/ResizeObserver loop/.test(value)) return null;
                 if (/^Script error\.?$/.test(value)) return null;
+                // Stale-deploy chunk failure already being recovered by reload.
+                if (window.__otogidbChunkReloading &&
+                    /Importing a module script failed|Failed to fetch dynamically imported module|error loading dynamically imported module/i.test(value)) return null;
               }
             }
             return event;
