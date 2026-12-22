@@ -651,7 +651,7 @@ const jsonLd = {
             {card.skill.tags && card.skill.tags.length > 0 && (
               <div class="flex flex-wrap gap-1 sm:gap-1.5 mt-2">
                 {card.skill.tags.map(tag => (
-                  <span title={TAG_HINTS[tag]} class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300">
+                  <span title={TAG_HINTS[tag]} data-hint={TAG_HINTS[tag]} class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300">
                     {tag}
                   </span>
                 ))}
@@ -724,7 +724,7 @@ const jsonLd = {
                   {ability.tags && ability.tags.length > 0 && (
                     <div class="flex flex-wrap gap-1 sm:gap-1.5 mt-1.5">
                       {ability.tags.map(tag => (
-                        <span title={TAG_HINTS[tag]} class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300">
+                        <span title={TAG_HINTS[tag]} data-hint={TAG_HINTS[tag]} class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300">
                           {tag}
                         </span>
                       ))}
