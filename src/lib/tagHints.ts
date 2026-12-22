@@ -25,11 +25,9 @@ export const TAG_HINTS: Record<string, string> = {
   Divina: 'Only affects Divina units',
   Anima: 'Only affects Anima units',
   Phantasma: 'Only affects Phantasma units',
-  Neutral: 'Only affects Neutral units',
   Melee: 'Only affects Melee units',
   Ranged: 'Only affects Ranged units',
   Healer: 'Only affects Healer units',
-  Assist: 'Only affects Assist units',
 
   // When an ability fires
   'Wave Start': 'Fires at the start of each wave',
