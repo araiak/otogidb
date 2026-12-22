@@ -146,6 +146,7 @@ export default function GroupedTagDropdown({
               return (
                 <label
                   key={tag}
+                  title={TAG_HINTS[tag]}
                   ref={el => { optionRefs.current[currentIndex] = el; }}
                   tabIndex={focusedIndex === currentIndex ? 0 : -1}
                   role="option"
@@ -162,7 +163,7 @@ export default function GroupedTagDropdown({
                     className="rounded"
                     tabIndex={-1}
                   />
-                  <span className={`text-sm ${category.colorClass}`} title={TAG_HINTS[tag]}>{tag}</span>
+                  <span className={`text-sm ${category.colorClass}`}>{tag}</span>
                 </label>
               );
             });
