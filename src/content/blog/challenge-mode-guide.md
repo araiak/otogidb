@@ -85,11 +85,11 @@ Let's identify required cards that cover these niches. This assumes they have th
 
 ##### Attack Speed Down
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### Damage Down
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### Buffers (Damage Reduction)
 
@@ -231,11 +231,11 @@ So let's make a few teams focusing on cards that are available now, or only rely
 
 ##### ATK速度ダウン
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### ダメージダウン
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### バッファー（ダメージ軽減）
 
@@ -377,11 +377,11 @@ So let's make a few teams focusing on cards that are available now, or only rely
 
 ##### 공격 속도 감소
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### 피해량 감소
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### 버퍼 (피해 감소)
 
@@ -523,11 +523,11 @@ Boss还有额外倍率加成。
 
 ##### 攻击速度降低
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### 伤害降低
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### 增益类（伤害减免）
 
@@ -669,11 +669,11 @@ Boss还有额外倍率加成。
 
 ##### 攻擊速度降低
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### 傷害降低
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### 增益型（傷害減免）
 
@@ -815,11 +815,11 @@ Identifiquemos las cartas necesarias que cubren estos nichos. Esto asume que tie
 
 ##### Reducción de Velocidad de Ataque
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### Reducción de Daño Enemigo
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### Bufferos (Reducción de Daño)
 

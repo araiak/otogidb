@@ -634,6 +634,34 @@ const maintenanceMsg = maintenanceMessages[currentLocale] ?? maintenanceMessages
         }
       });
 
+      // Tap hints: touch devices never show `title` tooltips, so tapping an
+      // element with data-hint (tag chips, tag filter rows) or an explanatory
+      // `.cursor-help[title]` badge shows the text in a small popup above it.
+      // Any next tap or scroll dismisses it. Hover devices keep the native title.
+      if (window.matchMedia('(hover: none)').matches) {
+        let hintEl: HTMLDivElement | null = null;
+        const hideHint = () => { hintEl?.remove(); hintEl = null; };
+        document.addEventListener('click', (e) => {
+          const target = (e.target as Element | null)?.closest<HTMLElement>('[data-hint], .cursor-help[title]');
+          hideHint();
+          const text = target?.dataset.hint || target?.title;
+          if (!target || !text) return;
+          hintEl = document.createElement('div');
+          hintEl.className = 'popup text-xs';
+          hintEl.setAttribute('role', 'tooltip');
+          hintEl.style.cssText = 'position:fixed;padding:6px 10px;max-width:240px;pointer-events:none';
+          hintEl.textContent = text;
+          document.body.appendChild(hintEl);
+          const r = target.getBoundingClientRect();
+          const w = hintEl.offsetWidth, h = hintEl.offsetHeight;
+          const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
+          const top = r.top - h - 6 >= 8 ? r.top - h - 6 : r.bottom + 6;
+          hintEl.style.left = `${left}px`;
+          hintEl.style.top = `${top}px`;
+        });
+        window.addEventListener('scroll', hideHint, { passive: true, capture: true });
+      }
+
       // Register Service Worker for image caching (reduces Cloudinary bandwidth)
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('/sw.js').catch((error) => {

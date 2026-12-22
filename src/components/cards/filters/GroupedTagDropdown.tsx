@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
+import { TAG_HINTS } from '../../../lib/tagHints';
 
 export interface TagCategory {
   name: string;
@@ -145,6 +146,8 @@ export default function GroupedTagDropdown({
               return (
                 <label
                   key={tag}
+                  title={TAG_HINTS[tag]}
+                  data-hint={TAG_HINTS[tag]}
                   ref={el => { optionRefs.current[currentIndex] = el; }}
                   tabIndex={focusedIndex === currentIndex ? 0 : -1}
                   role="option"

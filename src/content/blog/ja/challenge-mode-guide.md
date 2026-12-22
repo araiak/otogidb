@@ -78,11 +78,11 @@ locale: "ja"
 
 ##### 攻撃速度ダウン
 
-:filter["?ability=Wave+Start%2CSlow"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
 
 ##### ダメージダウン
 
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 #### バッファー（ダメージ軽減）
 
