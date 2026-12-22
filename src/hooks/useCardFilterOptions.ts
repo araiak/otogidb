@@ -81,7 +81,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     sortedBondTypes.push('gives_special', 'receives_special');
 
     // Sort skill tags: effect types first, then status effects, then secondary effects
-    const tagOrder = ['DMG', 'Heal', 'Buff', 'Debuff', 'Single', 'Multi', 'AoE', 'Team', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Slow', 'DEF Down', 'DMG Up', 'DMG Down', 'Cleanse'];
+    const tagOrder = ['DMG', 'Heal', 'DMG Boost', 'Single', 'Multi', 'AoE', 'Team', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Slow', 'DEF Down', 'DMG Amp', 'DMG Down', 'Cleanse'];
     const sortedSkillTags = Array.from(skillTags).sort((a, b) => {
       const aIndex = tagOrder.indexOf(a);
       const bIndex = tagOrder.indexOf(b);
@@ -137,7 +137,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     return [
       {
         name: 'Effect',
-        tags: ['DMG', 'Heal', 'DMG Boost', 'Debuff'].filter(t => available.has(t)),
+        tags: ['DMG', 'Heal'].filter(t => available.has(t)),
         colorClass: 'text-yellow-500'
       },
       {
@@ -152,12 +152,12 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
       },
       {
         name: 'Buffs',
-        tags: ['DEF Up', 'Speed Up', 'Crit Rate', 'DMG Reduction', 'Cleanse'].filter(t => available.has(t)),
+        tags: ['DMG Boost', 'DEF Up', 'Speed Up', 'Crit Rate', 'DMG Reduction', 'Cleanse'].filter(t => available.has(t)),
         colorClass: 'text-green-600 dark:text-green-400'
       },
       {
         name: 'Debuffs',
-        tags: ['Slow', 'DEF Down', 'DMG Up', 'DMG Down', 'Dispel'].filter(t => available.has(t)),
+        tags: ['Slow', 'DEF Down', 'DMG Amp', 'DMG Down', 'Dispel'].filter(t => available.has(t)),
         colorClass: 'text-purple-600 dark:text-purple-400'
       },
     ];

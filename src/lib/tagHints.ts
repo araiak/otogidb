@@ -14,13 +14,11 @@ export const TAG_HINTS: Record<string, string> = {
 
   // Damage modifiers (skill and ability tags name the same effects differently)
   'DMG Boost': 'Raises DMG dealt',
-  'DMG Up': 'Targets take more DMG (same as DMG Amp)',
   'DMG Amp': 'Target takes more DMG (a drawback when on self)',
   'DMG Down': 'Enemies deal less DMG (same as Enemy DMG Down)',
   'Enemy DMG Down': 'Enemies deal less DMG',
   'DMG Reduction': 'Takes less DMG',
   'Speed Up': 'Attacks faster (same as ATK Speed)',
-  Debuff: 'Applies any harmful effect to enemies',
 
   // Ability conditions and specials
   Conditional: 'Only active below an HP threshold',
