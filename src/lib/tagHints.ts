@@ -17,8 +17,8 @@ export const TAG_HINTS: Record<string, string> = {
   // Target
   Self: 'Only this card. On abilities it can also be a battle-wide bonus it provides (EXP, drops, Soulstones, time limit)',
   Single: 'Affects 1 unit: the current target, or one ally or enemy picked by a stat',
-  Multi: 'Affects 2–4 units (allies or enemies), often picked by stat or role',
-  AoE: 'Affects 5+ units: a whole side, a row or an area',
+  Multi: 'Affects up to 2–4 units (allies or enemies), often picked by stat or role',
+  AoE: 'Affects up to 5 units (the max): a whole side, a row or an area',
   Team: 'Targets allies: the whole team, or ones picked by attribute, role, stat or specific cards',
 
   // Who an ability applies to (attribute / role filters)
