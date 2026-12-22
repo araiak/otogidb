@@ -635,21 +635,22 @@ const maintenanceMsg = maintenanceMessages[currentLocale] ?? maintenanceMessages
       });
 
       // Tap hints: touch devices never show `title` tooltips, so tapping an
-      // element with data-hint (tag chips, tag filter rows) shows it in a small
-      // popup above it. Any next tap or scroll dismisses it. Hover devices keep
-      // the native title tooltip.
+      // element with data-hint (tag chips, tag filter rows) or an explanatory
+      // `.cursor-help[title]` badge shows the text in a small popup above it.
+      // Any next tap or scroll dismisses it. Hover devices keep the native title.
       if (window.matchMedia('(hover: none)').matches) {
         let hintEl: HTMLDivElement | null = null;
         const hideHint = () => { hintEl?.remove(); hintEl = null; };
         document.addEventListener('click', (e) => {
-          const target = (e.target as Element | null)?.closest<HTMLElement>('[data-hint]');
+          const target = (e.target as Element | null)?.closest<HTMLElement>('[data-hint], .cursor-help[title]');
           hideHint();
-          if (!target?.dataset.hint) return;
+          const text = target?.dataset.hint || target?.title;
+          if (!target || !text) return;
           hintEl = document.createElement('div');
           hintEl.className = 'popup text-xs';
           hintEl.setAttribute('role', 'tooltip');
           hintEl.style.cssText = 'position:fixed;padding:6px 10px;max-width:240px;pointer-events:none';
-          hintEl.textContent = target.dataset.hint;
+          hintEl.textContent = text;
           document.body.appendChild(hintEl);
           const r = target.getBoundingClientRect();
           const w = hintEl.offsetWidth, h = hintEl.offsetHeight;

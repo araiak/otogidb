@@ -329,6 +329,17 @@
     max-width: 320px;
   }
 
+  /* Anything with a hover/tap hint: tags (src/lib/tagHints.ts) and the
+     explanatory badges already marked cursor-help + title. The dotted
+     underline shows which ones explain themselves. */
+  [data-hint],
+  .cursor-help[title] {
+    text-decoration: underline dotted;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    cursor: help;
+  }
+
   /* Filter chip */
   .filter-chip {
     @apply inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs;
