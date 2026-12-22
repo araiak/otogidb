@@ -1,14 +1,16 @@
-// Hover text for skill/ability tags. Target thresholds mirror
-// scripts/lib/tag_extractor.py (skill ts/tn, ability count<N>). Status hints
-// are from play captures; Freeze/Sleep/Petrify are unverified, so no hint.
-// ponytail: native title tooltips; swap for a floating popup if touch users need them.
+// Hover text for skill/ability tags. Target hints follow the raw `ts` field in
+// scripts/lib/tag_extractor.py: `self_ime` = this card alone (Self),
+// `self;...` = the allied side (Team on abilities), `enemy;...` /
+// `current_target` = enemies. Single/Multi/AoE are counts on either side.
+// Status hints are from play captures; Freeze/Sleep/Petrify are unverified.
+// ponytail: one map for skills and abilities, so each hint must hold for both.
 export const TAG_HINTS: Record<string, string> = {
   // Target
-  Self: 'Targets this card (some effects then cover the team)',
-  Single: 'Hits 1 target',
-  Multi: 'Hits 2–4 targets',
-  AoE: 'Hits 5+ targets, a whole row, or an area',
-  Team: 'Buffs allies filtered by attribute, role or top stat',
+  Self: 'Only this card. On abilities it can also be a battle-wide bonus it provides (EXP, drops, Soulstones, time limit)',
+  Single: 'Affects 1 unit: the current target, or one ally or enemy picked by a stat',
+  Multi: 'Affects 2–4 units (allies or enemies), often picked by stat or role',
+  AoE: 'Affects 5+ units: a whole side, a row or an area',
+  Team: 'Targets allies, narrowed by attribute, role, stat or specific cards',
 
   // Damage modifiers (skill and ability tags name the same effects differently)
   'DMG Boost': 'Raises DMG dealt',
