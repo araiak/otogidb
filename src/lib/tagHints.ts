@@ -4,7 +4,8 @@
 // Single/Multi/AoE are counts on either side.
 // Sources: Stun/Silence/Paralysis and DoT from play captures; DEF flat and the
 // SHIELD caps from captures (docs/battle/ASSUMPTIONS.md V21, CAPS.md);
-// Freeze/Sleep/Petrify break chances from game config (docs/battle/BUFFS.md).
+// Freeze/Sleep/Petrify from game config only (docs/battle/BUFFS.md), not seen
+// in play, so no numbers.
 // ponytail: one map for skills and abilities, so each hint must hold for both.
 export const TAG_HINTS: Record<string, string> = {
   // What a skill does
@@ -66,8 +67,8 @@ export const TAG_HINTS: Record<string, string> = {
   Stun: 'Stops all actions; skill cost stops dropping',
   Silence: 'Blocks skill casting; auto-attacks continue',
   Paralysis: 'Auto-attacks can fizzle; skills still cast and skill cost keeps dropping',
-  Freeze: "Can't act; each hit taken has a 10% chance to break it",
-  Sleep: "Can't act; each hit taken has a 15% chance to wake it",
+  Freeze: "Can't act; each hit taken has a chance to break it",
+  Sleep: "Can't act; each hit taken has a chance to wake it",
   Petrify: "Can't act and takes less DMG until it wears off",
   Poison: 'Damage over time. With Immunity, it means immune to Poison instead',
   Burn: 'Damage over time',
