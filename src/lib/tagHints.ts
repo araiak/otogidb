@@ -9,7 +9,7 @@
 // ponytail: one map for skills and abilities, so each hint must hold for both.
 export const TAG_HINTS: Record<string, string> = {
   // What a skill does
-  DMG: 'Deals damage',
+  DMG: 'Deals DMG',
   Heal: 'Restores HP, at once or over time',
   Cleanse: 'Removes debuffs from allies',
   Dispel: 'Removes buffs from enemies',
@@ -46,8 +46,8 @@ export const TAG_HINTS: Record<string, string> = {
 
   // DMG Amp and DMG Reduction are one stat (SHIELD) with opposite signs,
   // summed additively before it multiplies damage taken.
-  'DMG Amp': 'Target takes more DMG (a drawback when on self). Opposite of DMG Reduction: both add into the same multiplier, so they cancel out. Caps at +75%',
-  'DMG Reduction': 'Takes less DMG. Opposite of DMG Amp: both add into the same multiplier, so they cancel out. Caps at 85%',
+  'DMG Amp': 'Target takes more DMG (a drawback when on self). Adds into the same multiplier as DMG Reduction. Caps at +75%',
+  'DMG Reduction': 'Takes less DMG. Adds into the same multiplier as DMG Amp. Caps at 85%',
 
   // Defence and sustain
   'Max HP': 'Raises max HP',
@@ -68,8 +68,8 @@ export const TAG_HINTS: Record<string, string> = {
   Freeze: "Can't act; each hit taken has a chance to break it",
   Sleep: "Can't act; each hit taken has a chance to wake it",
   Petrify: "Can't act and takes less DMG until it wears off",
-  Poison: 'Damage over time. With Immunity, it means immune to Poison instead',
-  Burn: 'Damage over time',
+  Poison: 'DMG over time. With Immunity, it means immune to Poison instead',
+  Burn: 'DMG over time',
 
   // Out-of-battle and battle-wide bonuses
   'Level Boost': "Raises this card's level in battle",
