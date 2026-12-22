@@ -46,7 +46,7 @@ export const TAG_HINTS: Record<string, string> = {
 
   // DMG Amp and DMG Reduction are one stat (SHIELD) with opposite signs,
   // summed additively before it multiplies damage taken.
-  'DMG Amp': 'Target takes more DMG (a drawback when on this card). Stacks additively with DMG Reduction. Caps at +75% in some content.',
+  'DMG Amp': 'Target takes more DMG. Stacks additively with DMG Reduction. Caps at +75% in some content.',
   'DMG Reduction': 'Takes less DMG. Stacks additively with DMG Amp. Caps at 85%.',
 
   // Defence and sustain
