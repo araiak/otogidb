@@ -81,7 +81,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     sortedBondTypes.push('gives_special', 'receives_special');
 
     // Sort skill tags: effect types first, then status effects, then secondary effects
-    const tagOrder = ['DMG', 'Heal', 'Buff', 'Debuff', 'Single', 'Multi', 'AoE', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Slow', 'DEF Down', 'DMG Up', 'DMG Down', 'Cleanse'];
+    const tagOrder = ['DMG', 'Heal', 'Buff', 'Debuff', 'Single', 'Multi', 'AoE', 'Team', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Slow', 'DEF Down', 'DMG Up', 'DMG Down', 'Cleanse'];
     const sortedSkillTags = Array.from(skillTags).sort((a, b) => {
       const aIndex = tagOrder.indexOf(a);
       const bIndex = tagOrder.indexOf(b);
@@ -142,7 +142,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
       },
       {
         name: 'Target',
-        tags: ['Self', 'Single', 'Multi', 'AoE'].filter(t => available.has(t)),
+        tags: ['Self', 'Single', 'Multi', 'AoE', 'Team'].filter(t => available.has(t)),
         colorClass: 'text-blue-600 dark:text-blue-400'
       },
       {

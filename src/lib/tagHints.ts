@@ -10,7 +10,7 @@ export const TAG_HINTS: Record<string, string> = {
   Single: 'Affects 1 unit: the current target, or one ally or enemy picked by a stat',
   Multi: 'Affects 2–4 units (allies or enemies), often picked by stat or role',
   AoE: 'Affects 5+ units: a whole side, a row or an area',
-  Team: 'Targets allies, narrowed by attribute, role, stat or specific cards',
+  Team: 'Targets allies: the whole team, or ones picked by attribute, role, stat or specific cards',
 
   // Damage modifiers (skill and ability tags name the same effects differently)
   'DMG Boost': 'Raises DMG dealt',
