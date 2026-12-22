@@ -329,15 +329,16 @@
     max-width: 320px;
   }
 
-  /* Anything with a hover/tap hint: tags (src/lib/tagHints.ts) and the
-     explanatory badges already marked cursor-help + title. The dotted
-     underline shows which ones explain themselves. */
-  [data-hint],
+  /* Every tag has a hint (src/lib/tagHints.ts), so tags only get the help
+     cursor. Explanatory badges (cursor-help + title) sit among badges that
+     have none, so they keep a dotted underline to mark which ones explain. */
+  [data-hint] {
+    cursor: help;
+  }
   .cursor-help[title] {
     text-decoration: underline dotted;
     text-decoration-thickness: 1px;
     text-underline-offset: 2px;
-    cursor: help;
   }
 
   /* Filter chip */
