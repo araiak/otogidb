@@ -16,9 +16,9 @@ export const TAG_HINTS: Record<string, string> = {
 
   // Target
   Self: 'Affects only this card. Also used for battle-wide bonuses (EXP, drops, Soulstones, time limit).',
-  Single: 'Affects 1 card: the current target, or one ally or enemy picked by a stat.',
-  Multi: 'Affects up to 2–4 cards (allies or enemies), often picked by a stat or role.',
-  AoE: 'Affects up to 5 cards: a whole side, a row or an area.',
+  Single: 'Affects 1 valid target: the current one, or an ally or enemy picked by a stat.',
+  Multi: 'Affects between 2 and 4 valid targets (allies or enemies), often picked by a stat or role.',
+  AoE: 'Affects up to 5 valid targets: a whole side, a row or an area.',
   Team: 'Affects allies: the whole team, or ones picked by attribute, role, stat or specific cards.',
 
   // Who an ability applies to (attribute / role filters)
