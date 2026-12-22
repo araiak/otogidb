@@ -45,8 +45,8 @@ locale: "ko"
 
 #### 디버퍼
 
-:filter["?ability=Wave+Start%2CSlow"]
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 ## 샘플 팀
 

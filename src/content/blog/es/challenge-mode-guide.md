@@ -45,8 +45,8 @@ Tres requisitos clave de habilidades para completar Endless:
 
 #### Debuffers
 
-:filter["?ability=Wave+Start%2CSlow"]
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 ## Equipos de Ejemplo
 

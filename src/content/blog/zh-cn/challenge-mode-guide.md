@@ -45,8 +45,8 @@ locale: "zh-cn"
 
 #### 减益者
 
-:filter["?ability=Wave+Start%2CSlow"]
-:filter["?ability=Wave+Start%2CEnemy+DMG+Down"]
+:filter["?ability=Wave+Start%2CSpeed+Down"]
+:filter["?ability=Wave+Start%2CDMG+Down"]
 
 ## 示例队伍
 

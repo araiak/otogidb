@@ -81,7 +81,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     sortedBondTypes.push('gives_special', 'receives_special');
 
     // Sort skill tags: effect types first, then status effects, then secondary effects
-    const tagOrder = ['DMG', 'Heal', 'DMG Boost', 'Single', 'Multi', 'AoE', 'Team', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Slow', 'DEF Down', 'DMG Amp', 'DMG Down', 'Cleanse'];
+    const tagOrder = ['DMG', 'Heal', 'DMG Boost', 'Single', 'Multi', 'AoE', 'Team', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Speed Down', 'DEF Down', 'DMG Amp', 'DMG Down', 'Cleanse'];
     const sortedSkillTags = Array.from(skillTags).sort((a, b) => {
       const aIndex = tagOrder.indexOf(a);
       const bIndex = tagOrder.indexOf(b);
@@ -92,7 +92,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     });
 
     // Sort ability tags: buff effects first, then defensive, then status, then scope
-    const abilityTagOrder = ['DMG Boost', 'Crit Rate', 'Crit DMG', 'ATK Speed', 'Skill DMG', 'Max HP', 'DMG Reduction', 'Lifesteal', 'Heal', 'Slow', 'DMG Amp', 'Enemy DMG Down', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Immunity', 'Team', 'Divina', 'Anima', 'Phantasma', 'Melee', 'Ranged', 'Healer', 'Leader', 'Wave Start', 'Final Wave', 'Drop Rate', 'Time Limit', 'EXP Boost', 'Soulstone Boost'];
+    const abilityTagOrder = ['DMG Boost', 'Crit Rate', 'Crit DMG', 'Speed Up', 'Skill DMG', 'Max HP', 'DMG Reduction', 'Lifesteal', 'Heal', 'Speed Down', 'DMG Amp', 'DMG Down', 'Stun', 'Poison', 'Burn', 'Freeze', 'Sleep', 'Silence', 'Paralysis', 'Petrify', 'Immunity', 'Team', 'Divina', 'Anima', 'Phantasma', 'Melee', 'Ranged', 'Healer', 'Leader', 'Wave Start', 'Final Wave', 'Drop Rate', 'Time Limit', 'EXP Boost', 'Soulstone Boost'];
     const sortedAbilityTags = Array.from(abilityTags).sort((a, b) => {
       const aIndex = abilityTagOrder.indexOf(a);
       const bIndex = abilityTagOrder.indexOf(b);
@@ -157,7 +157,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
       },
       {
         name: 'Debuffs',
-        tags: ['Slow', 'DEF Down', 'DMG Amp', 'DMG Down', 'Dispel'].filter(t => available.has(t)),
+        tags: ['Speed Down', 'DEF Down', 'DMG Amp', 'DMG Down', 'Dispel'].filter(t => available.has(t)),
         colorClass: 'text-purple-600 dark:text-purple-400'
       },
     ];
@@ -169,7 +169,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
     return [
       {
         name: 'Offensive',
-        tags: ['DMG Boost', 'Crit Rate', 'Crit DMG', 'ATK Speed', 'Skill DMG'].filter(t => available.has(t)),
+        tags: ['DMG Boost', 'Crit Rate', 'Crit DMG', 'Speed Up', 'Skill DMG'].filter(t => available.has(t)),
         colorClass: 'text-yellow-500'
       },
       {
@@ -179,7 +179,7 @@ export function useCardFilterOptions(cards: Card[]): UseCardFilterOptionsResult 
       },
       {
         name: 'Debuffs',
-        tags: ['Slow', 'DMG Amp', 'Enemy DMG Down'].filter(t => available.has(t)),
+        tags: ['Speed Down', 'DMG Amp', 'DMG Down'].filter(t => available.has(t)),
         colorClass: 'text-purple-600 dark:text-purple-400'
       },
       {

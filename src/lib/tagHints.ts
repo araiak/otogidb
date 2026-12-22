@@ -17,10 +17,9 @@ export const TAG_HINTS: Record<string, string> = {
   'DMG Boost': 'Raises DMG dealt',
   'DMG Amp': 'Target takes more DMG (a drawback when on self). Opposite of DMG Reduction: both add into the same multiplier, so they cancel out',
   'DMG Reduction': 'Takes less DMG. Opposite of DMG Amp: both add into the same multiplier, so they cancel out',
-  'DMG Down': 'Enemies deal less DMG (skill name for Enemy DMG Down)',
-  'Enemy DMG Down': 'Enemies deal less DMG (ability name for DMG Down)',
-  'Speed Up': 'Attacks faster (skill name for ATK Speed)',
-  'ATK Speed': 'Attacks faster (ability name for Speed Up)',
+  'DMG Down': 'Enemies deal less DMG',
+  'Speed Up': 'Raises speed: attacks and animations both run faster. Opposite of Speed Down',
+  'Speed Down': 'Lowers speed: attacks and animations both run slower. Opposite of Speed Up',
 
   // Ability conditions and specials
   Conditional: 'Only active below an HP threshold',
