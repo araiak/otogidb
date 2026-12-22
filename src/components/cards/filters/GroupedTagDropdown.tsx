@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
+import { TAG_HINTS } from '../../../lib/tagHints';
 
 export interface TagCategory {
   name: string;
@@ -161,7 +162,7 @@ export default function GroupedTagDropdown({
                     className="rounded"
                     tabIndex={-1}
                   />
-                  <span className={`text-sm ${category.colorClass}`}>{tag}</span>
+                  <span className={`text-sm ${category.colorClass}`} title={TAG_HINTS[tag]}>{tag}</span>
                 </label>
               );
             });
