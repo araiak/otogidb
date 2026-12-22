@@ -12,13 +12,15 @@ export const TAG_HINTS: Record<string, string> = {
   AoE: 'Affects 5+ units: a whole side, a row or an area',
   Team: 'Targets allies: the whole team, or ones picked by attribute, role, stat or specific cards',
 
-  // Damage modifiers (skill and ability tags name the same effects differently)
+  // Damage modifiers. DMG Amp and DMG Reduction are one stat (SHIELD) with
+  // opposite signs, summed additively before it multiplies damage taken.
   'DMG Boost': 'Raises DMG dealt',
-  'DMG Amp': 'Target takes more DMG (a drawback when on self)',
-  'DMG Down': 'Enemies deal less DMG (same as Enemy DMG Down)',
-  'Enemy DMG Down': 'Enemies deal less DMG',
-  'DMG Reduction': 'Takes less DMG',
-  'Speed Up': 'Attacks faster (same as ATK Speed)',
+  'DMG Amp': 'Target takes more DMG (a drawback when on self). Opposite of DMG Reduction: both add into the same multiplier, so they cancel out',
+  'DMG Reduction': 'Takes less DMG. Opposite of DMG Amp: both add into the same multiplier, so they cancel out',
+  'DMG Down': 'Enemies deal less DMG (skill name for Enemy DMG Down)',
+  'Enemy DMG Down': 'Enemies deal less DMG (ability name for DMG Down)',
+  'Speed Up': 'Attacks faster (skill name for ATK Speed)',
+  'ATK Speed': 'Attacks faster (ability name for Speed Up)',
 
   // Ability conditions and specials
   Conditional: 'Only active below an HP threshold',
