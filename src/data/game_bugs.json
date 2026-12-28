@@ -2998,6 +2998,40 @@
           "game_version": "9a1f22a"
         }
       ]
+    },
+    {
+      "id": "BUG-076",
+      "card_id": 1445,
+      "card_name": "Vanilla [New Year]",
+      "affected_field": "ability",
+      "affected_id": "144502",
+      "category": "description",
+      "severity": "visual",
+      "summary": "Max HP percentage mismatch (15% vs 4%)",
+      "details": {
+        "description_says": "Increases 15% of Max HP to Anima team members at the start of each wave.",
+        "de_field": "HP<4.00%,0%>",
+        "description_percentage": 15.0,
+        "actual_percentage": 4.0
+      },
+      "analysis": "Description says 15% but the data applies 4%. The text changed from 4% to 15% in game version 8194262 (2026-10-14); the effect data stayed at 4%.",
+      "affects_gameplay": false,
+      "visual_only": true,
+      "source": "manual",
+      "status": "open",
+      "first_detected": "2026-12-28",
+      "resolution_check": {
+        "field": "de",
+        "condition": "value_equals",
+        "effect_type": "HP",
+        "expected_value": 15.0
+      },
+      "description_check": {
+        "condition": "contains",
+        "value": "4%"
+      },
+      "last_checked": "2026-12-28",
+      "check_history": []
     }
   ],
   "categories": {
