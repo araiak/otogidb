@@ -19388,7 +19388,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -19561,12 +19561,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-13T08:47:27.257886+00:00",
         "first_seen_version": "3d06ec7",
-        "last_modified": "2026-12-23T12:16:58.170311+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:07.079412+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1437",
       "image_urls": {
@@ -26245,7 +26256,8 @@
                 "301",
                 "341",
                 "476",
-                "1786"
+                "1786",
+                "2022"
               ],
               "mns_type": "OR"
             },
@@ -26275,7 +26287,8 @@
             "301",
             "341",
             "476",
-            "1786"
+            "1786",
+            "2022"
           ],
           "tags": [
             "Self",
@@ -26540,12 +26553,48 @@
             ],
             "date": "2026-08-07",
             "version": "730c39f"
+          },
+          {
+            "changes": [
+              {
+                "field": "abilities.0.synergy_partners",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.synergy_partners.9",
+                "new": "2022",
+                "old": null
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids.9",
+                "new": "2022",
+                "old": null
+              },
+              {
+                "field": "synergies",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "synergies.9",
+                "new": "2022",
+                "old": null
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.584677+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-08-07T03:56:33.006385+00:00",
-        "last_modified_version": "730c39f"
+        "last_modified": "2026-12-29T10:46:07.047457+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1498",
       "image_urls": {
@@ -26625,7 +26674,8 @@
         "301",
         "341",
         "476",
-        "1786"
+        "1786",
+        "2022"
       ]
     },
     "15": {
@@ -62109,7 +62159,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -62197,12 +62247,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.464315+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.540861+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:05.812002+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "178",
       "image_urls": {
@@ -63503,7 +63564,8 @@
                 "301",
                 "341",
                 "476",
-                "1498"
+                "1498",
+                "2022"
               ],
               "mns_type": "OR"
             },
@@ -63533,7 +63595,8 @@
             "301",
             "341",
             "476",
-            "1498"
+            "1498",
+            "2022"
           ],
           "tags": [
             "Self",
@@ -63782,12 +63845,48 @@
             ],
             "date": "2026-08-07",
             "version": "730c39f"
+          },
+          {
+            "changes": [
+              {
+                "field": "abilities.0.synergy_partners",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.synergy_partners.9",
+                "new": "2022",
+                "old": null
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids.9",
+                "new": "2022",
+                "old": null
+              },
+              {
+                "field": "synergies",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "synergies.9",
+                "new": "2022",
+                "old": null
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2026-07-29T07:07:01.511135+00:00",
         "first_seen_version": "0b19dc5",
-        "last_modified": "2026-08-07T03:56:33.198214+00:00",
-        "last_modified_version": "730c39f"
+        "last_modified": "2026-12-29T10:46:07.331846+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1786",
       "image_urls": {
@@ -63867,7 +63966,8 @@
         "301",
         "341",
         "476",
-        "1498"
+        "1498",
+        "2022"
       ]
     },
     "1787": {
@@ -69328,7 +69428,7 @@
       "abilities": [],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -69408,12 +69508,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.465312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.546934+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:05.824001+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "185",
       "image_urls": {
@@ -69712,7 +69823,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -69808,12 +69919,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.465312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.549102+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:05.828317+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "187",
       "image_urls": {
@@ -76626,7 +76748,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -76732,12 +76854,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-13T08:47:27.257886+00:00",
         "first_seen_version": "3d06ec7",
-        "last_modified": "2026-12-23T12:16:58.173605+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:07.085897+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1991",
       "image_urls": {
@@ -76872,7 +77005,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -77045,12 +77178,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-13T08:47:27.257886+00:00",
         "first_seen_version": "3d06ec7",
-        "last_modified": "2026-12-23T12:16:58.174808+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:07.088322+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1992",
       "image_urls": {
@@ -77427,7 +77571,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -77600,12 +77744,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-13T08:47:27.258887+00:00",
         "first_seen_version": "3d06ec7",
-        "last_modified": "2026-12-23T12:16:58.176801+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:07.092596+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "1994",
       "image_urls": {
@@ -82472,7 +82627,7 @@
           "featured_banners": [
             {
               "end": "2026-12-27 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 25,
               "start": "2026-12-18 15:00:00"
             }
@@ -83373,7 +83528,7 @@
           "featured_banners": [
             {
               "end": "2026-12-27 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 25,
               "start": "2026-12-18 15:00:00"
             }
@@ -86055,7 +86210,8 @@
                 "301",
                 "341",
                 "476",
-                "1498"
+                "1498",
+                "1786"
               ],
               "mns_type": "OR"
             },
@@ -86085,7 +86241,8 @@
             "301",
             "341",
             "476",
-            "1498"
+            "1498",
+            "1786"
           ],
           "tags": [
             "Self",
@@ -86169,7 +86326,7 @@
             {
               "currency": "gApple",
               "end": "2027-01-05 15:00:00",
-              "is_current": false,
+              "is_current": true,
               "limit": 1,
               "price": 140,
               "start": "2026-12-27 15:00:00"
@@ -86180,7 +86337,7 @@
           "featured_banners": [
             {
               "end": "2026-12-31 15:00:00",
-              "is_current": false,
+              "is_current": true,
               "pity": 70,
               "start": "2026-12-27 15:00:00"
             }
@@ -86281,12 +86438,48 @@
             ],
             "date": "2026-12-19",
             "version": "7fc2914"
+          },
+          {
+            "changes": [
+              {
+                "field": "abilities.0.synergy_partners",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.synergy_partners.9",
+                "new": "1786",
+                "old": null
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "abilities.0.parsed.conditions.mns_ids.9",
+                "new": "1786",
+                "old": null
+              },
+              {
+                "field": "synergies",
+                "new": "10 items",
+                "old": "9 items"
+              },
+              {
+                "field": "synergies.9",
+                "new": "1786",
+                "old": null
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2026-12-09T10:17:00.909952+00:00",
         "first_seen_version": "8844721",
-        "last_modified": "2026-12-19T07:06:12.393674+00:00",
-        "last_modified_version": "7fc2914"
+        "last_modified": "2026-12-29T10:46:07.461724+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "2022",
       "image_urls": {
@@ -86366,7 +86559,8 @@
         "301",
         "341",
         "476",
-        "1498"
+        "1498",
+        "1786"
       ]
     },
     "2023": {
@@ -86469,7 +86663,7 @@
             {
               "currency": "gApple",
               "end": "2027-01-05 15:00:00",
-              "is_current": false,
+              "is_current": true,
               "limit": 1,
               "price": 140,
               "start": "2026-12-27 15:00:00"
@@ -86734,7 +86928,7 @@
           "featured_banners": [
             {
               "end": "2026-12-27 15:00:00",
-              "is_current": true,
+              "is_current": false,
               "pity": 25,
               "start": "2026-12-18 15:00:00"
             }
@@ -96102,7 +96296,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "estimate": {
@@ -96230,12 +96424,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2026-08-29T07:03:34.579277+00:00",
         "first_seen_version": "d2d2c18",
-        "last_modified": "2026-12-23T12:16:58.309302+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:07.359238+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "2248",
       "image_urls": {
@@ -130368,7 +130573,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -130456,12 +130661,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.501450+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.738164+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:06.214386+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "384",
       "image_urls": {
@@ -174888,7 +175104,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -175003,12 +175219,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.546560+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.957392+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:06.649913+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "605",
       "image_urls": {
@@ -175317,7 +175544,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -175432,12 +175659,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.546560+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.959440+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:06.653959+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "607",
       "image_urls": {
@@ -176557,7 +176795,7 @@
       ],
       "acquisition": {
         "auction": {
-          "available": true,
+          "available": false,
           "currency": "gold",
           "end_date": "2026-12-28 15:00:00",
           "is_time_limited": true,
@@ -176672,12 +176910,23 @@
             ],
             "date": "2026-12-23",
             "version": "777ca63"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": false,
+                "old": true
+              }
+            ],
+            "date": "2026-12-29",
+            "version": "9252bee"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.547560+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-12-23T12:16:57.965369+00:00",
-        "last_modified_version": "777ca63"
+        "last_modified": "2026-12-29T10:46:06.665838+00:00",
+        "last_modified_version": "9252bee"
       },
       "id": "613",
       "image_urls": {
@@ -212533,5 +212782,5 @@
   },
   "locale": "ko_KR",
   "total_cards": 1063,
-  "version": "777ca63"
+  "version": "9252bee"
 }
