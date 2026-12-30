@@ -20431,9 +20431,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2027-01-04 15:00:00",
+          "is_time_limited": true,
+          "price_max": 100000,
+          "price_min": 1000,
+          "start_date": ""
         },
         "currently_available": true,
         "daily": {
@@ -20463,7 +20467,8 @@
           "standard_pool_start": "2026-02-08 15:00:00"
         },
         "sources": [
-          "gacha"
+          "gacha",
+          "auction"
         ],
         "stock_level": "unavailable"
       },
@@ -20492,12 +20497,63 @@
             ],
             "date": "2026-01-23",
             "version": "ffd99c6"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "auction",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 100000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 1000,
+                "old": null
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2026-01-16T02:26:52.003945+00:00",
         "first_seen_version": "6ba4beb",
-        "last_modified": "2026-03-13T06:07:58.657496+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-30T09:50:54.385708+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "1442",
       "image_urls": {
@@ -20645,9 +20701,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2027-01-04 15:00:00",
+          "is_time_limited": true,
+          "price_max": 100000,
+          "price_min": 1000,
+          "start_date": ""
         },
         "currently_available": true,
         "daily": {
@@ -20677,7 +20737,8 @@
           "standard_pool_start": null
         },
         "sources": [
-          "gacha"
+          "gacha",
+          "auction"
         ],
         "stock_level": "unavailable"
       },
@@ -20695,11 +20756,63 @@
       "description": "<color=#f4e48e>\"새해 복 많이 받으세요! 모두가 저와 춤추며 또 한 해를 즐겁게 보내기를 바라요!\"</color><br/>특별한 <color=#ef9843>예술적 재능을 가진</color> 여신. 새해에는 춤으로 음양사를 즐겁게 하고 싶어서 특별한 의상도 준비했어요. 항상 당신에게 감동을 주기 위해 연습해요!",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "auction",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 100000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 1000,
+                "old": null
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
+          }
+        ],
         "first_seen": "2026-01-16T02:26:52.004198+00:00",
         "first_seen_version": "6ba4beb",
-        "last_modified": "2026-03-13T06:07:58.659602+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-30T09:50:54.387859+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "1443",
       "image_urls": {
@@ -20831,9 +20944,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-08-18 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -21026,12 +21139,28 @@
             ],
             "date": "2026-08-18",
             "version": "d5739d7"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-08-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2026-01-16T02:26:52.003661+00:00",
         "first_seen_version": "6ba4beb",
-        "last_modified": "2026-08-18T15:40:28.739014+00:00",
-        "last_modified_version": "d5739d7"
+        "last_modified": "2026-12-30T09:50:54.383557+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "1444",
       "image_urls": {
@@ -21168,9 +21297,13 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
-          "price_max": null,
-          "price_min": null
+          "available": true,
+          "currency": "gold",
+          "end_date": "2027-01-04 15:00:00",
+          "is_time_limited": true,
+          "price_max": 100000,
+          "price_min": 1000,
+          "start_date": ""
         },
         "currently_available": true,
         "daily": {
@@ -21200,7 +21333,8 @@
           "standard_pool_start": "2026-02-08 15:00:00"
         },
         "sources": [
-          "gacha"
+          "gacha",
+          "auction"
         ],
         "stock_level": "unavailable"
       },
@@ -21251,12 +21385,63 @@
             ],
             "date": "2026-10-14",
             "version": "8194262"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.sources",
+                "new": "2 items",
+                "old": "1 items"
+              },
+              {
+                "field": "acquisition.sources.1",
+                "new": "auction",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_max",
+                "new": 100000,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.start_date",
+                "new": "",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.is_time_limited",
+                "new": true,
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.currency",
+                "new": "gold",
+                "old": null
+              },
+              {
+                "field": "acquisition.auction.price_min",
+                "new": 1000,
+                "old": null
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2026-01-16T02:26:52.004465+00:00",
         "first_seen_version": "6ba4beb",
-        "last_modified": "2026-10-14T15:15:57.721785+00:00",
-        "last_modified_version": "8194262"
+        "last_modified": "2026-12-30T09:50:54.389995+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "1445",
       "image_urls": {
@@ -70068,9 +70253,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-01-04 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -70133,11 +70318,28 @@
       "description": "<color=#f4e48e>\"얘, 다음엔 어딜 데려가 줄 거야!?\"</color><br/><color=#ef9843>수려한 용모를 지닌 요정의 여왕.</color> 전부터 관심이 있었던 일본의 새해 맞이를 동료들과 함께 즐기고 있는 모습으로, 처음으로 정월 놀이를 경험했다. 후쿠와라이를 할 때는 눈가리개를 하지 않고 눈코입을 맞춘 게 아닌가 싶을 정도로 반듯한 얼굴을 만들었다. 아름다움에 대한 집착이 강하기 때문일까… 하네츠키에서는 규칙을 몰라서 볼에 낙서를 당하자 삐쳐서 어딘가로 가 버렸다고. 하지만 모처럼 맞은 새해이므로 1시간 만에 알아서 돌아왔다.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-01-04 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.465312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-15T14:47:12.930098+00:00",
-        "last_modified_version": "fa11c2b"
+        "last_modified": "2026-12-30T09:50:53.137490+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "188",
       "image_urls": {
@@ -70238,9 +70440,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-01-04 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -70311,11 +70513,28 @@
       "description": "<color=#f4e48e>\"좀 더, 좀 더! 다 함께 놀자!\"</color><br/><color=#ef9843>정월 놀이 정령의 아야카시.</color> 정월이 되면 여섯 개의 놀이를 각각 담당하는 아야카시들과 함께 전국 각지에서 아이들이 정월 놀이를 하게끔 유도한다. 공원에 놀러 온 아이들 앞에 몰래 도구를 두고 가면 아이들은 그걸로 놀아 준다고. 만약 공원에 정월 놀이 도구가 떨어져 있다면 그가 두고 간 것이라 생각해도 좋을 것이다.<br/><color=#94b5fe>[특별 결속] 티타니아 <color=#f4e48e>새해</color>의 치명타율을 증가시킨다</color>",
       "gives_special_bond": true,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-01-04 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.465312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.316151+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-30T09:50:53.139566+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "189",
       "image_urls": {
@@ -70628,9 +70847,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2025-12-28 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -70692,11 +70911,28 @@
       "description": "<color=#f4e48e>\"Zz… Zz… 좋은 꿈이네요~\"</color><br/><color=#ef9843>새해가 밝은 뒤 제일 처음 꾸는 꿈의 아야카시.</color> 하루 중 대부분을 자면서 보낸다. 일어나 있을 때도 어딘가 종잡을 수 없는 성격. 그녀로 인해 꾸게 되는 꿈에는 신비한 효과가 있으며, 꿈의 내용에 따라 그 꿈을 꾼 자의 운세가 바뀌기도 한다고. 그런 그녀를 강하게 만들어 주는 건 행운의 3인방이라 불리는 아야카시의 활약 덕택이다. 그들이 각각 활약해 줄 때마다 그녀도 힘을 얻고 있다.",
       "gives_special_bond": false,
       "history": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2025-12-28 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
+          }
+        ],
         "first_seen": "2025-12-12T23:26:10.465312+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-03-13T06:07:57.317653+00:00",
-        "last_modified_version": "df010ec"
+        "last_modified": "2026-12-30T09:50:53.141404+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "190",
       "image_urls": {
@@ -178468,9 +178704,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-09-18 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -178567,12 +178803,28 @@
             ],
             "date": "2026-09-22",
             "version": "a1cc4af"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-09-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.548561+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-09-22T07:30:07.611990+00:00",
-        "last_modified_version": "a1cc4af"
+        "last_modified": "2026-12-30T09:50:53.959945+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "621",
       "image_urls": {
@@ -178674,9 +178926,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-09-18 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 50000,
           "price_min": 500,
@@ -178773,12 +179025,28 @@
             ],
             "date": "2026-09-22",
             "version": "a1cc4af"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-09-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.549609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-09-22T07:30:07.613937+00:00",
-        "last_modified_version": "a1cc4af"
+        "last_modified": "2026-12-30T09:50:53.961910+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "622",
       "image_urls": {
@@ -180284,9 +180552,9 @@
       ],
       "acquisition": {
         "auction": {
-          "available": false,
+          "available": true,
           "currency": "gold",
-          "end_date": "2026-09-18 15:00:00",
+          "end_date": "2027-01-04 15:00:00",
           "is_time_limited": true,
           "price_max": 100000,
           "price_min": 1000,
@@ -180383,12 +180651,28 @@
             ],
             "date": "2026-09-22",
             "version": "a1cc4af"
+          },
+          {
+            "changes": [
+              {
+                "field": "acquisition.auction.available",
+                "new": true,
+                "old": false
+              },
+              {
+                "field": "acquisition.auction.end_date",
+                "new": "2027-01-04 15:00:00",
+                "old": "2026-09-18 15:00:00"
+              }
+            ],
+            "date": "2026-12-30",
+            "version": "5552838"
           }
         ],
         "first_seen": "2025-12-12T23:26:10.550609+00:00",
         "first_seen_version": "f044a9d",
-        "last_modified": "2026-09-22T07:30:07.629905+00:00",
-        "last_modified_version": "a1cc4af"
+        "last_modified": "2026-12-30T09:50:53.977382+00:00",
+        "last_modified_version": "5552838"
       },
       "id": "630",
       "image_urls": {
@@ -212782,5 +213066,5 @@
   },
   "locale": "ko_KR",
   "total_cards": 1063,
-  "version": "9252bee"
+  "version": "5552838"
 }
