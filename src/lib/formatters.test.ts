@@ -21,6 +21,12 @@ describe('getSkillPlaceholderValues', () => {
     }
   });
 
+  it('keeps scaling past max level for level boosts', () => {
+    // 1300 + 38 * (105 - 1) = 5252; 15 + 0.43 * 104 = 59.72%
+    expect(getSkillPlaceholderValues(skill, 5, 105)).toMatchObject({ value: '5,252', probability: '59.72%' });
+    expect(getSkillPlaceholderValues(skill, 5)).toEqual(getSkillPlaceholderValues(skill, 5, 90));
+  });
+
   it('returns nothing without skill data', () => {
     expect(getSkillPlaceholderValues(null)).toEqual({});
   });

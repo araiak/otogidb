@@ -201,6 +201,7 @@ describe('levelStatOptions', () => {
     expect(opts[1]).toMatchObject({ atk: 10143, hp: 11694 });
     // internal ATK 1014 + round((850-283)/69 * 15) = 1014 + 123; HP 11694 + round(6535/69 * 15)
     expect(opts[4]).toMatchObject({ atk: 11370, hp: 13115 });
+    expect(opts.map(o => o.level).slice(0, 3)).toEqual([70, 90, 95]);
   });
 
   it('is empty when base stats are missing', () => {
