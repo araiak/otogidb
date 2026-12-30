@@ -170,7 +170,12 @@ const mlbStatsResult = computeMlbStats(card.stats);
 const mlbAtk = mlbStatsResult?.mlb_atk ?? card.stats.max_atk;
 const mlbHp = mlbStatsResult?.mlb_hp ?? card.stats.max_hp;
 // Level picker: LB0 / MLB / MLB + level boosts (Mira, Sola, bonds...). Formatted at build time.
-const levelOptions = levelStatOptions(card.stats).map(o => ({ label: o.label, atk: formatNumber(o.atk), hp: formatNumber(o.hp) }));
+// Skill values scale with the same level (effective level drives skill damage/effects past max).
+const levelOptions = levelStatOptions(card.stats).map(o => ({
+  label: o.label, atk: formatNumber(o.atk), hp: formatNumber(o.hp),
+  skillHtml: card.skill ? formatSkillDescription(card.skill.description, skillData, card.stats.rarity, o.level) : '',
+  skillVals: getSkillPlaceholderValues(skillData, card.stats.rarity, o.level),
+}));
 
 // Compute skill value range (LB0 → MLB)
 const lb0Level = card.stats.max_level;
@@ -633,7 +638,7 @@ const jsonLd = {
         <!-- Skill -->
         {card.skill && (
           <div class="card p-3 sm:p-4">
-            <h2 class="font-semibold mb-1.5 sm:mb-2 text-sm sm:text-base">Skill</h2>
+            <h2 class="font-semibold mb-1.5 sm:mb-2 text-sm sm:text-base">Skill{levelOptions.length > 0 && skillData && <span class="text-xs font-normal text-secondary"> (<span data-stat-label>MLB</span>)</span>}</h2>
             <div class="text-base sm:text-lg font-medium mb-1" style="color: var(--color-accent);" data-i18n="skill-name">
               {card.skill.name || 'Unknown Skill'}
             </div>
@@ -1262,12 +1267,18 @@ const jsonLd = {
       document.querySelectorAll('[data-stat-atk]').forEach(function(el) { el.textContent = o.atk; });
       document.querySelectorAll('[data-stat-hp]').forEach(function(el) { el.textContent = o.hp; });
       document.querySelectorAll('[data-stat-label]').forEach(function(el) { el.textContent = o.label.replace(/^Lv \d+ \((.*)\)$/, '$1'); });
+      var sd = document.querySelector('[data-i18n="skill-description"]');
+      if (sd && o.skillHtml) {
+        // A locale patch leaves its template on the element; refill that, else swap the English render.
+        if (sd.dataset.template) sd.textContent = sd.dataset.template.replace(/\{(\w+)\}/g, function(m, k) { return o.skillVals[k] || m; });
+        else sd.innerHTML = o.skillHtml;
+      }
     });
   });
   </script>
 
   <!-- Client-side i18n: patch translatable fields without rebuilding pages -->
-  <script is:inline define:vars={{ cardId: card.id, localeIndexPaths, skillPlaceholders }}>
+  <script is:inline define:vars={{ cardId: card.id, localeIndexPaths, skillPlaceholders, levelOptions }}>
   (function() {
     const SUPPORTED = ['ja', 'ko', 'zh-cn', 'zh-tw', 'es'];
 
@@ -1300,9 +1311,12 @@ const jsonLd = {
         if (sn && skill.name) sn.textContent = skill.name;
         const sd = document.querySelector('[data-i18n="skill-description"]');
         if (sd && skill.description) {
-          // Locale templates keep {value}/{probability}/{delay1}; fill them like the English render.
+          // Locale templates keep {value}/{probability}/{delay1}; fill them at the picked level.
+          var lvSel = document.querySelector('[data-stat-level]');
+          var vals = (lvSel && levelOptions[lvSel.value] && levelOptions[lvSel.value].skillVals) || skillPlaceholders;
+          sd.dataset.template = skill.description;
           sd.textContent = skill.description.replace(/\{(\w+)\}/g, function(m, k) {
-            return skillPlaceholders[k] || m;
+            return vals[k] || m;
           });
         }
       }

@@ -265,16 +265,18 @@ export function parseDelay(de: string, level: number = 1): string | null {
 }
 
 /**
- * Max-level values for a skill's {value}, {probability}, and {delay1} placeholders.
+ * Values for a skill's {value}, {probability}, and {delay1} placeholders at
+ * `level` (default: MLB max level). Level boosts past max keep scaling.
  * Shared by the English render and the client-side locale patch.
  */
 export function getSkillPlaceholderValues(
   skillData?: SkillData | null,
-  rarity: number = 5 // Default to 5★ for max values
+  rarity: number = 5, // Default to 5★ for max values
+  level?: number
 ): Record<string, string> {
   const values: Record<string, string> = {};
   if (!skillData) return values;
-  const maxLevel = getMaxLevelForRarity(rarity);
+  const maxLevel = level ?? getMaxLevelForRarity(rarity);
   const value = parseValue(skillData.ie, maxLevel);
   if (value) values.value = value;
   const probability = parseProbability(skillData.de, maxLevel);
@@ -291,12 +293,13 @@ export function getSkillPlaceholderValues(
 export function formatSkillDescription(
   description: string,
   skillData?: SkillData | null,
-  rarity: number = 5 // Default to 5★ for max values
+  rarity: number = 5, // Default to 5★ for max values
+  level?: number
 ): string {
   if (!description) return '';
 
   let formatted = description;
-  for (const [key, val] of Object.entries(getSkillPlaceholderValues(skillData, rarity))) {
+  for (const [key, val] of Object.entries(getSkillPlaceholderValues(skillData, rarity, level))) {
     formatted = formatted.replaceAll(`{${key}}`, val);
   }
 
