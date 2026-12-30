@@ -19,7 +19,7 @@ The New Year auction is up until Jan 4, and I'm only covering the 5★ cards.
 
 :card[188] is more or less power crept by :card[1442], and she's old enough that there may not be much supply.  :card[189] is also very power crept.  **Skip** both unless you're a collector.
 
-Players recently noticed that :card[1445] is bugged.  Her 15% max HP is obviously a typo, it's 4% just like :card[2373].  Where she shines is endless.  The 4% HP per wave is the important part, it's required to clear endless, and it needs MLB, so 5 copies.  The 12% damage reduction is icing on the cake, since it scales directly with that HP, which lets you focus more of your team on scaling more quickly.  Otherwise she's not very notable, but if you already have her she works as a very defensive healer in other content.  **Buy for endless** — the 4% HP per wave is what clears endless, and the 12% damage reduction scales with it.
+Players recently noticed that :card[1445] is bugged.  Her 15% max HP is obviously a typo, it's 4% just like :card[2373].  Where she shines is endless.  The 4% HP per wave is the important part, it's required to clear all 100 floors of endless, and it needs MLB, so 5 copies.  The 12% damage reduction is icing on the cake, since it scales directly with that HP, which lets you focus more of your team on scaling more quickly.  That said, clearing 100 floors isn't required to max the SE from endless, you can get it by partially clearing multiple times, so this is mostly a fun goal rather than a real progression goal.  Otherwise she's not very notable, but if you already have her she works as a very defensive healer in other content.  **Buy for endless** — the 4% HP per wave is what clears all 100 floors, and the 12% damage reduction scales with it, but it's a fun goal, not needed for the SE.
 
 :card[630] was strong in her time, but she's been power crept.  **Skip** — strong in her time, but power crept.
 
@@ -38,7 +38,7 @@ The one catch is at the highest end.  Teams there are running into damage caps, 
 - :card[1442] — **Ok Phantasma leader** — a builder for newer players without :card[1650] or :card[734]
 - :card[188] — **Skip** — power crept by :card[1442], collectors only
 - :card[189] — **Skip** — power crept, collectors only
-- :card[1445] — **Buy for endless** — 4% HP per wave (5 copies) plus 12% damage reduction, max HP is really 4% not 15%
+- :card[1445] — **Buy for endless** — 4% HP per wave (5 copies) plus 12% damage reduction for clearing all 100 floors, a fun goal since the SE doesn't need it, max HP is really 4% not 15%
 - :card[630] — **Skip** — strong in her time, power crept
 - :card[1443] — **Solid farming assist** — only Divina 10% damage per wave (5 copies), plus drop rate, build, seal and resell
 - :card[1444] — **Buy** — 75% skill and crit damage (5 copies for the skill damage), worth keeping in case the meta shifts back, but weigh the cost
