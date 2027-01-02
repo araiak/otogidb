@@ -453,7 +453,7 @@ export default function TeamSimulator() {
           />
         </label>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
           {shareNote && <span className="text-xs text-secondary">{shareNote}</span>}
           {SAVE_SLOTS.map((n) => (
             <span key={n} className="flex items-center rounded border border-border">
@@ -575,7 +575,7 @@ export default function TeamSimulator() {
         ))}
       </div>
 
-      <div className="grid gap-3 xl:grid-cols-[17rem_minmax(0,1fr)_18rem]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-3 xl:grid-cols-[17rem_minmax(0,1fr)_18rem]">
         {/* ---------- team ---------- */}
         <section
           className={`${step === 'team' ? 'flex' : 'hidden'} xl:flex flex-col gap-2`}
