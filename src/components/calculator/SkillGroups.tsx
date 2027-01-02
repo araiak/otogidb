@@ -287,7 +287,7 @@ export function SkillGroups({
             <div className="text-xs font-medium text-primary">Group {i + 1}</div>
             <div className="text-[10px] text-secondary">{i === 0 ? 'fires first' : 'then'}</div>
           </div>
-          <div className="flex gap-2 flex-grow min-w-0 overflow-x-auto">
+          <div className="flex flex-wrap gap-2 flex-grow min-w-0">
             {g.map((s, j) => circle(s, j, i))}
             {g.length === 0 && (
               <span className="text-[10px] text-secondary/60 self-center">Drop a card here</span>
@@ -321,7 +321,7 @@ export function SkillGroups({
         }`}
       >
         <div className="w-16 shrink-0 text-xs text-secondary">Do not cast</div>
-        <div className="flex gap-2 flex-grow min-w-0 overflow-x-auto">
+        <div className="flex flex-wrap gap-2 flex-grow min-w-0">
           {unassigned.map((s) => circle(s, -1, -1))}
           {unassigned.length === 0 && (
             <span className="text-[10px] text-secondary/60 self-center">
